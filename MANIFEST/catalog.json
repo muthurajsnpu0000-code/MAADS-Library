@@ -106,6 +106,20 @@
       "licence": "MAADS-Original+PolyHaven-CC0",
       "manifest": "MANIFEST/packs/maads.blr.bcb/1.0.0/pack.json",
       "size_bytes": 451778754
+    },
+    {
+      "id": "maads.blr.vehicles",
+      "version": "1.0.0",
+      "min_mcg": "0.1.0",
+      "status": "published",
+      "name": "Bengaluru Vehicles - rigged cars (CC-BY)",
+      "city": "Bengaluru",
+      "categories": [
+        "VEHICLE-CAR"
+      ],
+      "licence": "Sketchfab-CC-BY",
+      "manifest": "MANIFEST/packs/maads.blr.vehicles/1.0.0/pack.json",
+      "size_bytes": 93415614
     }
   ],
   "assets": [
@@ -23136,7 +23150,64 @@
       ],
       "version": 1,
       "thumbnail": "PACKS/maads.blr.bcb/1.0.0/thumbnails/MCG-BCB15-019.png"
+    },
+    {
+      "id": "MCG-BLR-VH-001",
+      "pack": "maads.blr.vehicles",
+      "name": "Maruti Suzuki Baleno 2022",
+      "type": "VEHICLE",
+      "category": "VEHICLE-CAR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "VEHICLE-CAR"
+      ],
+      "dimensions_cm": [
+        403.0,
+        186.3,
+        141.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.vehicles/1.0.0/thumbnails/MCG-BLR-VH-001.png"
+    },
+    {
+      "id": "MCG-BLR-VH-002",
+      "pack": "maads.blr.vehicles",
+      "name": "Mahindra Scorpio-N 2022",
+      "type": "VEHICLE",
+      "category": "VEHICLE-CAR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "VEHICLE-CAR"
+      ],
+      "dimensions_cm": [
+        435.5,
+        202.8,
+        172.1
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.vehicles/1.0.0/thumbnails/MCG-BLR-VH-002.png"
+    },
+    {
+      "id": "MCG-BLR-VH-003",
+      "pack": "maads.blr.vehicles",
+      "name": "Tata Tiago",
+      "type": "VEHICLE",
+      "category": "VEHICLE-CAR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "VEHICLE-CAR"
+      ],
+      "dimensions_cm": [
+        401.5,
+        207.7,
+        184.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.vehicles/1.0.0/thumbnails/MCG-BLR-VH-003.png"
     }
   ],
-  "generated": "2026-11-30T17:10:28+00:00"
+  "generated": "2026-11-30T17:16:34+00:00"
 }

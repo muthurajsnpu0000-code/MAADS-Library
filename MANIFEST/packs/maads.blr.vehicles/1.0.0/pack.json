@@ -1,0 +1,1060 @@
+{
+  "schema": "maads.pack/1",
+  "id": "maads.blr.vehicles",
+  "version": "1.0.0",
+  "min_mcg": "0.1.0",
+  "name": "Bengaluru Vehicles - rigged cars (CC-BY)",
+  "changelog": "First release: Baleno, Scorpio-N, Tiago on the MCG car rig. Credits in CREDITS.md.",
+  "licence": {
+    "id": "Sketchfab-CC-BY",
+    "redistributable": true
+  },
+  "assets": [
+    "MCG-BLR-VH-001",
+    "MCG-BLR-VH-002",
+    "MCG-BLR-VH-003"
+  ],
+  "depends": [],
+  "payloads": {
+    "ue5.8": {
+      "mount": "/MCGPack_BlrVehicles",
+      "files": [
+        {
+          "path": "CREDITS.md",
+          "size": 900,
+          "sha256": "c16cf274f1e5bc7ce83d4ba517596fa9700c106649cd8814847d1a7b9039fa88"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/BP_MCG_Baleno2022.uasset",
+          "size": 34482,
+          "sha256": "0a40fd908c5e8539dbc37ec3b7f768e7ce9a48d26f17c8c561f3f384af677a79"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_bulbindf_5.uasset",
+          "size": 4520,
+          "sha256": "3bdff7d2a47609d76f8fa2a70eed896edd38e9c6387a593d4fe424947f13f43d"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_carry_7.uasset",
+          "size": 9066,
+          "sha256": "72a44ef94151875a109f9fa1f19864ba340416f535f49bf8d425fe0ae637b2fd"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_carry_8.uasset",
+          "size": 4500,
+          "sha256": "207ab7f20aa26f1ce4323b5dab08c7a7b8235fb28a23e89b6393d86c4bf9a310"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_carry_9.uasset",
+          "size": 4494,
+          "sha256": "d9e90e28eeee9bccf831066aee90461482b4150546103fc6cc76ab00139cf1e7"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_change_7.uasset",
+          "size": 4506,
+          "sha256": "c5c869f53049281d2eec172e1e6db0e8801cced44f252f4277896f640f846f64"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_chavi_5.uasset",
+          "size": 4502,
+          "sha256": "9049b234b29618332a98b2eec64bde8baa7effab8bf3cdf77e761668bf0cc29a"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_door_10.uasset",
+          "size": 4500,
+          "sha256": "72cd83b9ad781c1ea741a52011a8ac7ccfd73ef8ca3aad584cfe6b164284242b"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_glass.uasset",
+          "size": 4498,
+          "sha256": "434a345611142c054fe4e0b9eb951455363d0ec78b19816cb4cba6c8438aeeaa"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_glass_001.uasset",
+          "size": 4522,
+          "sha256": "daff423594880304fb42c2aadbf823f64cc812f761471da0e348f89a65f7b8f0"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_glass_002.uasset",
+          "size": 4518,
+          "sha256": "1178993a7f512914721fb23066ae92ee853577d356d9fb879fe2151a8fac8d50"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_glass_003.uasset",
+          "size": 4518,
+          "sha256": "96b07a1fcd2fc0c84f77be99c86cb4df165f7536fb6154bd67ccadadcfafbb7a"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_glass_004.uasset",
+          "size": 4522,
+          "sha256": "aea9e47703ce2ad771b681ba708280dd43c738ca2f61f09b77bdf2e51c7fd994"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_grain_1.uasset",
+          "size": 7737,
+          "sha256": "4d9b262e6c8f3fa842588765945b4615b80753141e71761b61e0b7bea06566c6"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_grain_2.uasset",
+          "size": 4490,
+          "sha256": "4b024f3a26e8fc762bd422397c4ecc36d8776296eedf2805bae2db602daad20a"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_grain_4.uasset",
+          "size": 4484,
+          "sha256": "69cdfc11b5a6ed99878c966dd0a541d8074b58cb5cf32200ac587a8630ee44da"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_grain_5.uasset",
+          "size": 4494,
+          "sha256": "9dea9c48810b49a7324ced3d190b5e501f764184d3098b22898d986a6c13387b"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_grain_8.uasset",
+          "size": 4500,
+          "sha256": "dc2093cf69e8a7587d617ee8778fb5b7bde78e6d3cf23deaaa74e4833eed385b"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_grill2_2.uasset",
+          "size": 4508,
+          "sha256": "04d8f6b19af9a56370ad512658cfd4cf455b009c5ee23dac09131332ba203cec"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_grill_2.uasset",
+          "size": 4490,
+          "sha256": "c551629e3b24a861d0e6ac62f4277c406415693e34a65819d19bc7a2544a2eba"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_hd_6.uasset",
+          "size": 4484,
+          "sha256": "dc4c9f031ed039d6888e88ee79f71f9e953723e80c845a08ed3de627f7aa9402"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_hd_7.uasset",
+          "size": 4484,
+          "sha256": "b1343c0d27884007bb179888add40d183a4aa956f1ddf9ce490dc53c182a7a93"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_ingk_5.uasset",
+          "size": 8978,
+          "sha256": "b064b4b0f6764c128b9edf83b199751de447c5ad370e2404b4bd5d2819f82748"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_introof_3.uasset",
+          "size": 4514,
+          "sha256": "9a902ed304198350aa7a0e758488cfe40d305610186bb33b87526289ae357ba3"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_introof_4.uasset",
+          "size": 4506,
+          "sha256": "ba4c230cc081bb8aff4fda2683e186c2484a8fab6c6575d8170718749781180f"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_introof_5.uasset",
+          "size": 4510,
+          "sha256": "34aebd4d443a15d78fe5541697780f3b11384a5ae8c541991c95ab9b2d9d87e3"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_left_front_light.uasset",
+          "size": 4570,
+          "sha256": "0588b22746fd4588386d38d78b09969105ed10ad8ad365e258ef9cfbc895278c"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_left_rear_light.uasset",
+          "size": 4564,
+          "sha256": "2bfe2ad993ae92060b8a8901e4894c4855e14adb5b63914f4511de6193c35930"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_mirhanl_7.uasset",
+          "size": 4514,
+          "sha256": "fbd1d1b19c2d30652cdfcacff62cf87a2c2033a36616af4a3a438643785b9e15"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_misc_1.uasset",
+          "size": 4486,
+          "sha256": "7959f702e8a444c162a287bafe0101ba8f7e7e852161cb3dac6376fd31a1332a"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_phone_5.uasset",
+          "size": 4508,
+          "sha256": "6a19d7138628fdc234ad6a63a6e2c518c1deaab40569c999748eef3b84209f3d"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_piller_1.uasset",
+          "size": 4496,
+          "sha256": "3ce495a65869c736089dcdd34bcd9ccd3a3710e3af4a515af8ad975b1090341a"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_primary.uasset",
+          "size": 4506,
+          "sha256": "1c3e360f7947bb0d415334cea70d53ad9a8f01e84aef4cf78d83ec6e9b9c7b2b"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_reflector_0.uasset",
+          "size": 4514,
+          "sha256": "4acf7b176b9c211bcc4e7d0582bc3f7f2362427b9913c348d42207995811da9e"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_reflector_1.uasset",
+          "size": 4530,
+          "sha256": "ae75079fc605793dfdec1ee037f15205cc703602297d6c2bb9478eb3797416b5"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_reflector_2.uasset",
+          "size": 8947,
+          "sha256": "bf70b27764b4a8d4d22eef39c366a11a8682e96812120793441b2d9b78d033bf"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_reflector_3.uasset",
+          "size": 4512,
+          "sha256": "c559fe8a0cc462fed8c28695c887c2c8570d7c2c63f9301eb75a6edcc0569069"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_reflector_4.uasset",
+          "size": 4518,
+          "sha256": "e6f914c135930a659eb27536256477d29dd8f874daaab2c988710b7b693bb07e"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_reflector_5.uasset",
+          "size": 4514,
+          "sha256": "ee216b136040db54606a730bef89fc2be0702d7dc596aca2c0557525efdcf1be"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_revsf_4.uasset",
+          "size": 4502,
+          "sha256": "3e5edc890a13b96860452ff8557c4d4bfe5cf005ecf466bb57f66e35e0b981dc"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_right_front_light.uasset",
+          "size": 4576,
+          "sha256": "1ce508d43e1a7608cb4291bc93cf3812f950dfe668498168f5e91401bd7d75c3"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_right_rear_light.uasset",
+          "size": 4570,
+          "sha256": "81458cd6c485a528ce2aaf37dd5ec858fd463ae3c74d659c65b1a9b66061b5c2"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_seat_4.uasset",
+          "size": 4494,
+          "sha256": "74bd5815e832f74d20a26565fb3bcac6fa1cff9290d4186f130a062a35002ed6"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_sell_3.uasset",
+          "size": 4496,
+          "sha256": "9adace4988f359cd749a5fd8013bd79b8a7122e38c3b0bd84f81c037fd63a331"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_sell_4.uasset",
+          "size": 4486,
+          "sha256": "61702d0434a0a821b20ccdb107248912e97077480f31cdd511860226fdb1adbe"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_tailght_1.uasset",
+          "size": 4514,
+          "sha256": "e5e9d850932cd278e171cf5b62547a77b8d985136f4a14b891865e1c3ed79d0e"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_wheel_4.uasset",
+          "size": 4504,
+          "sha256": "92380e3d189d1e33fd6930dd01aac1b7bbfbce18f24b8203ad15fa20e6d3dea2"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Materials/MI_wheel_5.uasset",
+          "size": 4500,
+          "sha256": "6bcbecd1c7a9b08ee9f42f3ad09cad2b5202fed6f044819aab805a577311719b"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/SM_Baleno2022_Body.uasset",
+          "size": 20072670,
+          "sha256": "b244d26bf06c2df8f2c20331fd637db11340a334a9c53ee40dbff00780dce317"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/SM_Baleno2022_Door_FL.uasset",
+          "size": 1277831,
+          "sha256": "52f29aa23f63cb432e093664c71e9f8f4d41774c4ac1b0d911745c8c743369b4"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/SM_Baleno2022_Door_RL.uasset",
+          "size": 783598,
+          "sha256": "6214efcd70b74d77c051950863fdfb71547ee30bd28b70b7a87c6818146c7ca9"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/SM_Baleno2022_Door_RR.uasset",
+          "size": 772426,
+          "sha256": "6a10314eaa4a97b61f20e851ddd8dd285f13f7a181688b2f57ebb601b5a8551c"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/SM_Baleno2022_Wheel_FL.uasset",
+          "size": 448950,
+          "sha256": "90319588a46303eef258e0b1d136730adbb7929448d81b16ea0c2eb121a7188e"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/SM_Baleno2022_Wheel_FR.uasset",
+          "size": 469016,
+          "sha256": "539ceb258412b270b77fa2ea9c23c2b31fb5ad35158a4faba8cb4821b9b242da"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/SM_Baleno2022_Wheel_RL.uasset",
+          "size": 454928,
+          "sha256": "53a5aeeea7833e0f7f6b9124f810bc3fdd2334492462e6032894319d8bd1fabb"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/SM_Baleno2022_Wheel_RR.uasset",
+          "size": 475438,
+          "sha256": "8c628d60db4bd0f6283963ec342a37c2bc27e848349d242da5c161c1136b6190"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_03.uasset",
+          "size": 10576,
+          "sha256": "e8411b4afda4254df92e408865a3c30ccb725504a5d6e1a9e02ae7124d312545"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_airmior.uasset",
+          "size": 444354,
+          "sha256": "fedf4e90c6a4242512fdf492d1ed6dad3902e49d3f939e539b3cdf83a9aa9c30"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_baleno_decals.uasset",
+          "size": 735102,
+          "sha256": "2015d0d862f128aea87510640c0d8528ec54b73c442288bbf59c9d22116193d2"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_blaak.uasset",
+          "size": 10697,
+          "sha256": "457b512b059fe013a569c1b39c6f48ff70e40a6395a9ba3d7160e844f51b7d75"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_black.uasset",
+          "size": 10690,
+          "sha256": "8f42f30bb90e048ea295e79eace65f6cc8a715e07f6140c401c758696ad6dc4d"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_cream.uasset",
+          "size": 10661,
+          "sha256": "77e70efb1bc3197bf8b9d6c1600b0fdce2a14c44b5489328432759c9d11868ca"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_glass__trans_.uasset",
+          "size": 16664,
+          "sha256": "9d9906cbdab28e46bae698f1edacf2f49476a8bfc55e286117e38a40b7c9e217"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_graze.uasset",
+          "size": 10661,
+          "sha256": "3f0ac6e5fad1c1f71e9590fabbaae176572a1a1fd446ca4b04131ad79c74e12d"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_in_floor_d.uasset",
+          "size": 235115,
+          "sha256": "a201fef54c3ac3a6d206dd124ff9f842786d2f6cb1487ee0142520c3f7fcd7de"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_in_roof_d.uasset",
+          "size": 286989,
+          "sha256": "67f2e28c1cb7e4ef750692ee9fc19249b793b32588c68c998c2b15c834beedb1"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_indica.uasset",
+          "size": 10701,
+          "sha256": "2134a34385bf513908aac14649371f0fab2f42296539b8dba0e2e2475a49c048"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_indigo.uasset",
+          "size": 10688,
+          "sha256": "9573c77fa00ba76094e23b572003e699fb5376f5a14ae0e1b2d6cdc26c81c08d"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_leather_black1.uasset",
+          "size": 129062,
+          "sha256": "f2203df3eabd2d69aed696cdab7a5333818b37efb7db45db3334584a10bf774a"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_manrd.uasset",
+          "size": 10661,
+          "sha256": "41e0bea280e9d218fb88c7c316d399ed163f919c691ecd110225a045be0bfc68"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_middleseat.uasset",
+          "size": 508955,
+          "sha256": "f89c5eeed0426370757ce9204c8e4ad62315479a4edc962cd0aba09c592c01f9"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_pirpule.uasset",
+          "size": 48649,
+          "sha256": "674c7ef0432bc08ad31967049399201c122c8fe48532008b2dd782e3e79d1e41"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_plastic.uasset",
+          "size": 10888,
+          "sha256": "c2ea7d06f15f62b45996eee27ef68230857417120b7f05667fc466220af4c095"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_seatbelt_d.uasset",
+          "size": 372049,
+          "sha256": "50fe142da70de9d8bd2493533e71804dbf8fc69b3323bf629262487828505a38"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_sliver4.uasset",
+          "size": 10729,
+          "sha256": "8e89b6cad0819a7e1aea8f89aa0b3d6c2dd0a979cadf2338e2f7de439e499dfb"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_stitches_d.uasset",
+          "size": 95419,
+          "sha256": "8b71bd9fc00d9871fc62051f87ca3280b9e9e22b6d8cb3a42e2373eea576d5e6"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_tire_tread.uasset",
+          "size": 1015909,
+          "sha256": "5b7260162d8b6db1fe883a4362251d10bf9f38715bb2d54b574559ee643c7869"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_tyre.uasset",
+          "size": 10634,
+          "sha256": "7a6f3f9bffd6f3e0f08e1688b2eb9fffcc363115467aa623992e5121cb02ab78"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_vehiclelights128.uasset",
+          "size": 361125,
+          "sha256": "736e742a79e591df102f6fa1f332af845c477c80776b9cefc9b3740965e8996d"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Baleno2022/Textures/T_wheel_tyre_d.uasset",
+          "size": 182989,
+          "sha256": "4f538cb2fc1d2157d567c1030ec27c8a28d8a1edce64d49005da8fdd67b11579"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/BP_MCG_ScorpioN2022.uasset",
+          "size": 34957,
+          "sha256": "44ee68da612ff3b3eeeedb52291e62dcfbf922723cab1ed872972fcdbe172a33"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_boot_5.uasset",
+          "size": 4378,
+          "sha256": "884653c61bf19cb7225b51861c6ba67f3978f7f3789b7544a5bf373d389f7176"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_breaklight_l.uasset",
+          "size": 4428,
+          "sha256": "0a08635fd21a8d93666e65a0077be57e10e880026c4b1082dd810a01b18c7227"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_breaklight_r.uasset",
+          "size": 4428,
+          "sha256": "fb2aec6e96c89f02f18627849c91019beb40e64fd2043074fe9f71473d57abda"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_foglight_l.uasset",
+          "size": 4416,
+          "sha256": "f3de6bef2e93877ed031145df33779bda49e2f52322d74e3b3943e30a2ece26d"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_foglight_m_0.uasset",
+          "size": 4402,
+          "sha256": "b6eb10ccffdb17003a3b1ad689633eb797d46639477d7929b58d1c2f3e77a868"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_foglight_r.uasset",
+          "size": 4416,
+          "sha256": "d5dfb228c231211c99fd11f6a2eb785c628718660292d32e610cbd97643eee38"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_glass.uasset",
+          "size": 4368,
+          "sha256": "2328ccd0a7565954071e11188947ac6dd9eba1b5ea587626eca139b1476e066d"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_glass_001.uasset",
+          "size": 4522,
+          "sha256": "8b42a1fe5b3c8bf24221eb006073dd66c3a8cd471b9cdf3d65f6886fd464054a"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_glass_002.uasset",
+          "size": 4388,
+          "sha256": "ff0fcc72af89f4ab9423b3f5aaa7020ef155e4e9e53baf7baeff449754099010"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_glass_003.uasset",
+          "size": 4384,
+          "sha256": "52e03e66e985882a5176241b36ac68013432d186b001d9454c71319c90f1ec5c"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_glass_004.uasset",
+          "size": 4522,
+          "sha256": "0cd2b5c5a3db3689ba27ff2c63d33ada3ba96e4957dc897dedc516237c2ef600"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_headlight_f_2.uasset",
+          "size": 4414,
+          "sha256": "a57c991128573827805277429864c1bac0a950e6676672dcb5cf2dd5d418df4f"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_headlight_f_3.uasset",
+          "size": 4410,
+          "sha256": "73a266b39ce322c1969340cb94904194cd1500ddda902e747538b72fb233b1c6"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_indicator_lf.uasset",
+          "size": 4428,
+          "sha256": "15472492e46dc01d4b3e79c95682fbcc859f1aa3e8ea0174f76242ac47fc0fec"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_indicator_lm.uasset",
+          "size": 4428,
+          "sha256": "f88fc2fdad9e4b92b9888ea3a6620cfcab020a2135fcefa079d60044da5194dd"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_indicator_lr.uasset",
+          "size": 4428,
+          "sha256": "9a7751653114b745ac45abb13f29a32208a6ad5dfca58a7faa31e0c0dac954ec"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_indicator_rf.uasset",
+          "size": 4428,
+          "sha256": "d4abaedcc0b200b37ec1cf105418949d28a8123ee3759cf0a40773e4b0bd524b"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_indicator_rm.uasset",
+          "size": 4428,
+          "sha256": "2e2dcc9e9006e70e769651a7b01fdd688c0156512867242bb398a4a26e98c69d"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_indicator_rr.uasset",
+          "size": 4428,
+          "sha256": "b4c1a6407fcae51f272a9f82fda73bf82ac7edd6fdc0e9472bbf597628c16d87"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_movsteer_1_0_3.uasset",
+          "size": 4436,
+          "sha256": "3a63b68eee0d0a99e9c0adb3439e810893bb956cbefa9e728b76cbb61c042573"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_movsteer_1_0_4.uasset",
+          "size": 4448,
+          "sha256": "3b1a0192bd0ea28a08423ea2eed5fa75c94e6c49441528983a1204ca169da065"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_movsteer_1_0_5.uasset",
+          "size": 4430,
+          "sha256": "a68ec19e499718996673754a75d1ae138ec28fd5430d0a2db2419c233748082d"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_primary.uasset",
+          "size": 4376,
+          "sha256": "493fc77fa56e19e67d0fad91fcb74b2cee746ed568ca57ff4409a3706470a62e"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_revlight_L.uasset",
+          "size": 4416,
+          "sha256": "0b4c92f42783232472037467f7f07f83a342eae4cf6e9d573f398d26c2fc25c2"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_revlight_r.uasset",
+          "size": 4416,
+          "sha256": "d720232b68b3de5d9494acd9069615d3578311b4fee8c5a036971db8f6742c8d"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_right_front_light.uasset",
+          "size": 4458,
+          "sha256": "edf251847851c632be13f13940e687bdafb0f46449a583b18bd4ea512852c504"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_right_rear_light.uasset",
+          "size": 4452,
+          "sha256": "82a91be2a9238d7d289c0d0a9e00378546500a5d901f6afe4619469ab8201381"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_scorpio_n_ext_1_2.uasset",
+          "size": 4440,
+          "sha256": "e1cc35bea8da315b440b1125dd845107e6d933c4381ed2b3fffb604c9c475fa4"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_scorpio_n_ext_chassis_3.uasset",
+          "size": 4602,
+          "sha256": "bd0a83cbfd5df8592840485c0e35459776b8776e80768416fbba142756c874e0"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_scorpio_n_int_body_1.uasset",
+          "size": 4474,
+          "sha256": "3cea605f950e329cd80a9ec512f40f4e74d1a14bb9b8a2909dc94678f37e1533"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_scorpio_n_int_body_2.uasset",
+          "size": 4466,
+          "sha256": "255de4da784d8262b5eb892710152da2ae55a94c2b56fedc221e4a1f93430e0e"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_scorpio_n_int_dashboard_6.uasset",
+          "size": 4496,
+          "sha256": "076fe361d80920c471a6517138e84e2d32677eb416d51642857bbaaeb5a0036b"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_scorpio_n_int_roof_4.uasset",
+          "size": 4450,
+          "sha256": "9e22ba4243bc739ae07bbfa396894078ecf24b76d7e42c07c9b157ee24fc46c6"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_scorpio_n_int_seats_stiches_0.uasset",
+          "size": 4516,
+          "sha256": "6b08753f1c1f5a6712f9eda782ba9b119022edf1d74787cfbe9a6b847de5324e"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_scorpio_n_int_sidewall_7.uasset",
+          "size": 4488,
+          "sha256": "9c08cb5cff29737c8278acfc45c506ecd1af5e3d1cadfedf43cd09c95a81651f"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_sunroof_m_1.uasset",
+          "size": 4406,
+          "sha256": "c93f7572299e684e00bd7062d1c502274de49b22782f3036cf5c151cae79a3da"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_taillight_r_5.uasset",
+          "size": 4542,
+          "sha256": "ce32db141516c611c3e1cbeae729d542507fe7d75a9dbf0c4c46d6c518b9aa04"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_taillight_r_6.uasset",
+          "size": 4542,
+          "sha256": "07ffd5519e9ed2248cae538175dbf4dc030d8da4d462162c4ed69391ff151b4b"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_taillight_r_7.uasset",
+          "size": 4542,
+          "sha256": "e02360914eb3b11e3a0d46174456dd00b98bbde19c58425cf03cb6849076fd2e"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_wheel_rf_0.uasset",
+          "size": 4396,
+          "sha256": "b81e845c263f25c571c51e26b04efb344723b0c34daf24376ab7f38ad18e2548"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_wheel_rf_1.uasset",
+          "size": 4388,
+          "sha256": "886fdac671bb2f44913b632693e9cfa0be2c3e4f4503aadc1f226b04ec7e9588"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_wheel_rf_2.uasset",
+          "size": 4390,
+          "sha256": "0126cb4afa6933e7ab988d949ebc8ed9885a6cb4efe9ce155dc022b976698f06"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Materials/MI_wheel_rf_3.uasset",
+          "size": 4386,
+          "sha256": "fde9566662d34be6091982c11c7c14d8c3cf2a787c32acc4a4a29f99ef7376da"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/SM_ScorpioN2022_Body.uasset",
+          "size": 29837488,
+          "sha256": "294e804a8fa654faa0e18b1ed4419b1902f4d8712a7ce1783394822d126c4fdb"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/SM_ScorpioN2022_Door_FL.uasset",
+          "size": 2559885,
+          "sha256": "6fe5a1e4eec666cd2e9fe1c871a972a62ea5ad74aa176d33ae5cb755e0165dd8"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/SM_ScorpioN2022_Door_FR.uasset",
+          "size": 2734420,
+          "sha256": "c678fcf2b037e7a6d17d00c1b7e7da3465cda1b732d0d16ea9dbd8435d387c49"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/SM_ScorpioN2022_Door_RL.uasset",
+          "size": 2291892,
+          "sha256": "c66b995f1ff1d96257fe96069b809a361efa8053c40242136bce16b5e3e69237"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/SM_ScorpioN2022_Door_RR.uasset",
+          "size": 2349118,
+          "sha256": "c38c4c6d02d39096322fd451002aa9d114502c3b7dee5d8fded5a5a448fe7559"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/SM_ScorpioN2022_Wheel_FL.uasset",
+          "size": 601305,
+          "sha256": "f0f8b6f08c0ba1b107703bbd888eb00d43ea001e0c6ebe9165ae8b57c6355471"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/SM_ScorpioN2022_Wheel_FR.uasset",
+          "size": 591398,
+          "sha256": "e1028b000e6dd62a952baffab061ae4eabb9aca7b70d3de89dd1b90fe6443125"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/SM_ScorpioN2022_Wheel_RL.uasset",
+          "size": 564692,
+          "sha256": "a5dd164b59a58ed81043c7f94d5658ed42d52824490d2ff0a37db6f22c8a4b47"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/SM_ScorpioN2022_Wheel_RR.uasset",
+          "size": 559407,
+          "sha256": "9a7f807c1e5086686e85b0499035457e2c7365b628da98fcdd85946c33d9cdbe"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_artm_cream.uasset",
+          "size": 12320,
+          "sha256": "9d11154335e055eb33b6439a5d907dd4a189dc79d747993513042826f4e2f40f"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_artm_cream21.uasset",
+          "size": 12374,
+          "sha256": "8ba15c4124fbe72edd9142f88ffb7bcf25eab363c200c05cba739e75b51931b6"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_artm_orange.uasset",
+          "size": 11177,
+          "sha256": "50271b948265095edbd6dcf60396421dcfaa5d59e2b3923408a40c0a7f98e57d"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_atermal.uasset",
+          "size": 169560,
+          "sha256": "c873a2c96751ea692268cda74ab41824e6c971945b957f564b5d50e0647c0709"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_black.uasset",
+          "size": 10721,
+          "sha256": "825ee818dc2a57983209574cbafdad873db2d3fcf03f8fcd0a8f2c0a9800acd2"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_darkleather21.uasset",
+          "size": 578474,
+          "sha256": "25ddd4100c63e0c3b165703f753dbbab7b784fbf5e20b7580cb7b90ae479485e"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_floor_carpet_diff.uasset",
+          "size": 314859,
+          "sha256": "4015e41a98cfa78c7f51b69d83677368fb911fde1374f19fc5722df4db425b50"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_grey.uasset",
+          "size": 10664,
+          "sha256": "06299c4ba4d51b969e0bf06a4c229f94ebf4cf33fd6c7d33b32b0cff1540e02f"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_leatherreddfs.uasset",
+          "size": 1877034,
+          "sha256": "f6f6003f5dfa0fd4aa565041c22b9ae410fdcee84d5660dffd67bce7a861d4f6"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_nameboard.uasset",
+          "size": 56789,
+          "sha256": "8bbd34431706eab26cb24d32db0c95a1282f520f3aedaf7946c31c36f544c55e"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_red.uasset",
+          "size": 10654,
+          "sha256": "4721b96f489e76eca9b6558e4b5725b80f272d28f7ad616013654826079a4bd4"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_scorpio_in_decal.uasset",
+          "size": 1328209,
+          "sha256": "d58e863b90b26ecedb57fc77d070931a509ee83def5481c6062385d95ed44e7f"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_seatbelt_diff.uasset",
+          "size": 79681,
+          "sha256": "7f9defac6020b4d3375b9ef690d1ed13bbff7f49239130e03ff33c27eb913044"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_silver94.uasset",
+          "size": 10767,
+          "sha256": "df73ec793c263b5e7912af87556a7a5c7175878effa28a172fbb1b1dd58ba78c"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_sliver54.uasset",
+          "size": 10767,
+          "sha256": "eef67d6ab56ced20adbeacc74332ca65991e36bc04a5b16a66dd84d2c1a65698"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_steering_stitches_diff.uasset",
+          "size": 64766,
+          "sha256": "51f543df29812ebe8de2caf03589b9151d44d1139a2661cb3a83332b960f7095"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_stitch_diff.uasset",
+          "size": 24367,
+          "sha256": "1fc15fc1f6bfe9ff13669eec8dac6e685b151aeaf34ca5317bf1952017492f4a"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_stolb.uasset",
+          "size": 564140,
+          "sha256": "46e9819d66322f8c4fb384a49ba6ff544b9eb1eb8a26b365f812dc84b20f7c06"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_vehiclelights128.uasset",
+          "size": 1159964,
+          "sha256": "eaf2ad60e789b16f026bef5f516403cc57159139c62bb7bd0af3cfc6846df21a"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_white.uasset",
+          "size": 10690,
+          "sha256": "30a8f97b72b3d885f8dcab1aa160918f169a4824d96fe4b3d4be53d179a73ec6"
+        },
+        {
+          "path": "Content/MCG_Vehicles/ScorpioN2022/Textures/T_yellow.uasset",
+          "size": 11009,
+          "sha256": "320d8e4778a35ab30b94e57529202bb66f787dec5d7ad3c9b1a52b005a56dcbc"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/BP_MCG_Tiago.uasset",
+          "size": 32791,
+          "sha256": "149cf4b151dafc05a286b8c02a7a3fddddbb2234253248f9908ee5c534bc2406"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_boot_2.uasset",
+          "size": 8450,
+          "sha256": "3dfd00bad5261bb11da3cab78174e0778c81a3e0a6777e3765f98e3b8f9165a3"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_chassis_1.uasset",
+          "size": 7681,
+          "sha256": "ed08b7dbd04c2c60571e99cbbf166a671fe48868736c6e4ed34bf396b9754929"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_chassis_2.uasset",
+          "size": 8855,
+          "sha256": "45052777dd1be114d252884c93ae7c73ea84a4e3561fe9da835290392de6f0bb"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_door_7.uasset",
+          "size": 4486,
+          "sha256": "c79329c69865be6f63b7805abc83f2012586b66a7eb476dbefe4e307151499b0"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_glass.uasset",
+          "size": 4484,
+          "sha256": "4b8f69a04e0b9b4b8b6c505fc6435333eed296018d632f41ce96d2d22963e58e"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_glass_001.uasset",
+          "size": 4508,
+          "sha256": "e1f84c3e5886b191cc992d255c0f43fe630bb19cf2765bb6d98daf6ed43f25f3"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_int_4.uasset",
+          "size": 4480,
+          "sha256": "8ff940e92adc4a55e30b26637b7601bb34a3a505037d08dd6a3150f09966adab"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_int_5.uasset",
+          "size": 9734,
+          "sha256": "43a8a97f2352164d72a99cea65c6a63f3d5d0de2a890e8bb79383877933a1da6"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_int_6.uasset",
+          "size": 9296,
+          "sha256": "423ecdb3b78be27cf7586e9eb2ed4d8c3972d22599d38f5e7a1b86cabd904c23"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_int_7.uasset",
+          "size": 12329,
+          "sha256": "643f71343017cfeb06c7034fc1e903dc4955013f746fa97a2412d9a650892fe0"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_int_8.uasset",
+          "size": 8853,
+          "sha256": "c70a2aa5ec1c05fec11d234ff737b454a9e2d36c800db7358c698999c38eba54"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_int_9.uasset",
+          "size": 9574,
+          "sha256": "4da4a108dc297d53643b63e5f052e627387a2b5eaec698888c0176b2c7f23402"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_ints_5.uasset",
+          "size": 8513,
+          "sha256": "dd166991cbe0e4a010820ade9b6466e05354dce6701072922a1b60a9a235015d"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_left_front_light.uasset",
+          "size": 13889,
+          "sha256": "361bf0e9da87234d1846a4bc5e7deb061159fae83926f0f9a217c58ab57509d4"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_left_rear_light.uasset",
+          "size": 13883,
+          "sha256": "3e3a43fcf781dfd37a115191496e54ae3ea234e2d8e229cafbec2afa765393f2"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_primary.uasset",
+          "size": 4496,
+          "sha256": "56fc9e8f28f69184136f29db206443777e40ff502b2477690de8bcc14aa866e4"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_right_front_light.uasset",
+          "size": 13895,
+          "sha256": "47d089bdb3654a6acf1a695431a127b44b63ff374ec449e3176924d0a49e8386"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_right_rear_light.uasset",
+          "size": 13889,
+          "sha256": "6a652d8dac450f2ade6fa8f3589865edf21ad86f219ede0db081601b467fb581"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_ste_2.uasset",
+          "size": 4480,
+          "sha256": "fd5f3884f2f7f8b260c535076ce20a0cea5d383892c9f6150930f26c753b889d"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_ste_3.uasset",
+          "size": 8444,
+          "sha256": "753e4b46176bf4c9b77a7d159c1bdcd4d33845ab4e286dc57be37d25da672515"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_stea_5.uasset",
+          "size": 14793,
+          "sha256": "4f7f73386c6b423c6ca12fc930a2bc504aac559ceaae35d3f8e74c9b90510d0b"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_stea_6.uasset",
+          "size": 12991,
+          "sha256": "c12cd0e0d4f819cf78c881d5dfb8b86cb78fb5378ff14b9d2bca437b656000eb"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_stea_7.uasset",
+          "size": 7646,
+          "sha256": "5f93eed92161e47f8479b13942b3481e588a8929308cbe5dd1c3a9ffba8ba020"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_stea_8.uasset",
+          "size": 7663,
+          "sha256": "5e66f54059c11dfd29b39c70b50a9ea1d2547bf133a323c06df11c9667f444aa"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_stea_9.uasset",
+          "size": 7820,
+          "sha256": "97a31cb898ab8aa2c49710f1f8970d98bd6e94ac7ff7cf7eb03f8dcfcd6c5574"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_steering_2.uasset",
+          "size": 8974,
+          "sha256": "777b2029ba70b281d5c3db46c0f4c7bf95759ea47911a906128ba3d76ae46cd1"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_steq_1.uasset",
+          "size": 4486,
+          "sha256": "b598d7b1551fbd09f61fad9606b43b3bf42e3a190b2ab07e9e08c75629f1d4c0"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_steq_3.uasset",
+          "size": 4486,
+          "sha256": "211171432588ce6bd5244bb15ad7d289a8431b599e9b6c050ab0dbed46df2b99"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Materials/MI_tank_2.uasset",
+          "size": 8732,
+          "sha256": "1c741b4abc158369c783abb0db5b8a322da07f194af1df9b6ad4a853beb63f45"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/SM_Tiago_Body.uasset",
+          "size": 10916300,
+          "sha256": "13bb27cb601249c89fcfab1cc6c04381afa8dfc606f889ff894e30d1ba1d0bbc"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/SM_Tiago_Wheel_FL.uasset",
+          "size": 461268,
+          "sha256": "c75611d20b8961cb9ba2dce393a44806704d6e6ccc879b29b21fdd64d1aea4bb"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/SM_Tiago_Wheel_FR.uasset",
+          "size": 461295,
+          "sha256": "8de3e4b0a0c500b874073cc625ae75f5d4a45aa4cf5325ad26b5ec108ced381f"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/SM_Tiago_Wheel_RL.uasset",
+          "size": 461664,
+          "sha256": "15d7232930b6d121ba916438440df3aa36ffc16d80123ecc6ca7cf6acc94ff94"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/SM_Tiago_Wheel_RR.uasset",
+          "size": 461598,
+          "sha256": "553e70b88120948721fbfdd6e0646269e1364c595438ec79b3ac5197b5e74dfd"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_blaak.uasset",
+          "size": 10628,
+          "sha256": "e3f7f6fe40fae51b5a3e81476832e6c5456a068e8b985b16271c24ab49dc81d1"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_black.uasset",
+          "size": 10623,
+          "sha256": "c500037dd68a93a29051071f92593414d878c89c66bb0f62836eec5fca62f769"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_chrome_1.uasset",
+          "size": 12199,
+          "sha256": "23ba9592c69d23ae8c466180e072ae4da2361fe13cbf5dcc5f26685ea9c782c0"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_cream.uasset",
+          "size": 10592,
+          "sha256": "179ece743a4942ac137b7988576f63b33c858fc4f22ff1c830ad404cc84e72a4"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_graze.uasset",
+          "size": 10591,
+          "sha256": "9557376e75261bfdd507bd3443f338bf39b280baaa1e9380734443b183345160"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_image16.uasset",
+          "size": 265569,
+          "sha256": "55c102e074172e6c4480dce6ced8220e59555fba5226229755b7d46c102e83fd"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_images.uasset",
+          "size": 325709,
+          "sha256": "5a7675b2324d94020ffd7a9b9139cece89d13945c1294b73426753beff2822cf"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_images__1_.uasset",
+          "size": 213403,
+          "sha256": "02c04361b015a2a69d09aae39010747d3c69283c3893da7ebc7acac50df1a579"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_infloord.uasset",
+          "size": 234748,
+          "sha256": "c377dff29e21081e0aaa938c15e170b94bd3c7a6b4d336d0b65e17c471869244"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_inroofd.uasset",
+          "size": 286905,
+          "sha256": "3219b7bcf17b98cf9e8966b436255921551f34075a83065012541e246c9d05be"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_leathrc.uasset",
+          "size": 295600,
+          "sha256": "56257911b392f101fdbb30a9cab8787f66fc48cf8c187a532a3a3103cbbd1b6e"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_manrd.uasset",
+          "size": 10592,
+          "sha256": "8f2a6de12d9f77472ea4e7cd9f3e71c6650b65b0a6ef1f0ef5e90427f4440020"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_seatbltd.uasset",
+          "size": 98958,
+          "sha256": "6c94c894233f53d6703301deaea5bca64760aa31ecba2ab97b7585380c90d742"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_sliver4.uasset",
+          "size": 10660,
+          "sha256": "332beac64b9627cf613035b209040996217aaa7d28a028849b49889aaaf58e32"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_tyre.uasset",
+          "size": 10565,
+          "sha256": "34fc7a1a36282826b61d7d4fe88ecc389220a81c8363558f610af54e19ad0523"
+        },
+        {
+          "path": "Content/MCG_Vehicles/Tiago/Textures/T_vehiclelights128.uasset",
+          "size": 347739,
+          "sha256": "416a9ebcf8b92b6bdc0cab273bca07117302c5a2934ce7746ff1ec31795513e3"
+        },
+        {
+          "path": "MCGPack_BlrVehicles.uplugin",
+          "size": 387,
+          "sha256": "a907938098b7895d1e9b87ca35f5826b2dfb616a0ba82711df7d1892d0be417b"
+        }
+      ]
+    }
+  }
+}
