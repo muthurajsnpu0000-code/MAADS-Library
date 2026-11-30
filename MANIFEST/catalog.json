@@ -1,0 +1,473 @@
+{
+  "schema": "maads.catalog/1",
+  "packs": [
+    {
+      "id": "maads.blr.street",
+      "version": "1.0.0",
+      "min_mcg": "0.1.0",
+      "status": "published",
+      "name": "Bengaluru Street - Roads, Medians, Footpaths",
+      "city": "Bengaluru",
+      "categories": [
+        "STREET-ROAD",
+        "STREET-MEDIAN",
+        "STREET-FOOTPATH"
+      ],
+      "licence": "MAADS-Original+PolyHaven-CC0",
+      "manifest": "MANIFEST/packs/maads.blr.street/1.0.0/pack.json",
+      "size_bytes": 46620561
+    },
+    {
+      "id": "maads.blr.flyover",
+      "version": "1.0.0",
+      "min_mcg": "0.1.0",
+      "status": "published",
+      "name": "Bengaluru Flyover - piers, spans, curves, ramps",
+      "city": "Bengaluru",
+      "categories": [],
+      "licence": "MAADS-Original+PolyHaven-CC0",
+      "manifest": "MANIFEST/packs/maads.blr.flyover/1.0.0/pack.json",
+      "size_bytes": 17381467
+    }
+  ],
+  "assets": [
+    {
+      "id": "MCG-BLR-ST-001",
+      "pack": "maads.blr.street",
+      "name": "Footpath Paver",
+      "type": "STREET_PROP",
+      "category": "STREET-FOOTPATH",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-FOOTPATH"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        240.5,
+        46.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.street/1.0.0/thumbnails/MCG-BLR-ST-001.png"
+    },
+    {
+      "id": "MCG-BLR-ST-002",
+      "pack": "maads.blr.street",
+      "name": "Footpath Paver Broken",
+      "type": "STREET_PROP",
+      "category": "STREET-FOOTPATH",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-FOOTPATH"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        240.5,
+        46.1
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.street/1.0.0/thumbnails/MCG-BLR-ST-002.png"
+    },
+    {
+      "id": "MCG-BLR-ST-003",
+      "pack": "maads.blr.street",
+      "name": "Kerb Low Concrete",
+      "type": "STREET_PROP",
+      "category": "STREET-FOOTPATH",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-FOOTPATH"
+      ],
+      "dimensions_cm": [
+        999.6,
+        15.9,
+        19.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.street/1.0.0/thumbnails/MCG-BLR-ST-003.png"
+    },
+    {
+      "id": "MCG-BLR-ST-004",
+      "pack": "maads.blr.street",
+      "name": "Median Kerb Railing",
+      "type": "STREET_PROP",
+      "category": "STREET-MEDIAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MEDIAN"
+      ],
+      "dimensions_cm": [
+        1006.0,
+        265.5,
+        150.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.street/1.0.0/thumbnails/MCG-BLR-ST-004.png"
+    },
+    {
+      "id": "MCG-BLR-ST-005",
+      "pack": "maads.blr.street",
+      "name": "Median TallKerb YB",
+      "type": "STREET_PROP",
+      "category": "STREET-MEDIAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MEDIAN"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        67.8,
+        46.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.street/1.0.0/thumbnails/MCG-BLR-ST-005.png"
+    },
+    {
+      "id": "MCG-BLR-ST-006",
+      "pack": "maads.blr.street",
+      "name": "Railing MS",
+      "type": "STREET_PROP",
+      "category": "STREET-MEDIAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MEDIAN"
+      ],
+      "dimensions_cm": [
+        1006.0,
+        10.1,
+        105.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.street/1.0.0/thumbnails/MCG-BLR-ST-006.png"
+    },
+    {
+      "id": "MCG-BLR-ST-007",
+      "pack": "maads.blr.street",
+      "name": "Road Concrete 2Lane",
+      "type": "STREET_PROP",
+      "category": "STREET-ROAD",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MODULE"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        700.0,
+        26.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.street/1.0.0/thumbnails/MCG-BLR-ST-007.png"
+    },
+    {
+      "id": "MCG-BLR-ST-008",
+      "pack": "maads.blr.street",
+      "name": "Road Concrete 3Lane",
+      "type": "STREET_PROP",
+      "category": "STREET-ROAD",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MODULE"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        1050.0,
+        26.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.street/1.0.0/thumbnails/MCG-BLR-ST-008.png"
+    },
+    {
+      "id": "MCG-BLR-ST-009",
+      "pack": "maads.blr.street",
+      "name": "Road Concrete Damaged",
+      "type": "STREET_PROP",
+      "category": "STREET-ROAD",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MODULE"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        700.0,
+        25.9
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.street/1.0.0/thumbnails/MCG-BLR-ST-009.png"
+    },
+    {
+      "id": "MCG-BLR-FL-001",
+      "pack": "maads.blr.flyover",
+      "name": "FL Approach Lower 15to0",
+      "type": "STREET_PROP",
+      "category": "FLYOVER-RAMP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "FLYOVER-RAMP"
+      ],
+      "dimensions_cm": [
+        3002.0,
+        852.0,
+        240.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-001.png"
+    },
+    {
+      "id": "MCG-BLR-FL-002",
+      "pack": "maads.blr.flyover",
+      "name": "FL Approach Upper 35to15",
+      "type": "STREET_PROP",
+      "category": "FLYOVER-RAMP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "FLYOVER-RAMP"
+      ],
+      "dimensions_cm": [
+        4004.0,
+        852.0,
+        440.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-002.png"
+    },
+    {
+      "id": "MCG-BLR-FL-003",
+      "pack": "maads.blr.flyover",
+      "name": "FL Pier Portal Deck80",
+      "type": "STREET_PROP",
+      "category": "FLYOVER-PIER",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "FLYOVER-PIER"
+      ],
+      "dimensions_cm": [
+        320.0,
+        960.0,
+        630.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-003.png"
+    },
+    {
+      "id": "MCG-BLR-FL-004",
+      "pack": "maads.blr.flyover",
+      "name": "FL Pier Single Deck35",
+      "type": "STREET_PROP",
+      "category": "FLYOVER-PIER",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "FLYOVER-PIER"
+      ],
+      "dimensions_cm": [
+        320.0,
+        720.0,
+        305.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-004.png"
+    },
+    {
+      "id": "MCG-BLR-FL-005",
+      "pack": "maads.blr.flyover",
+      "name": "FL Pier Single Deck50",
+      "type": "STREET_PROP",
+      "category": "FLYOVER-PIER",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "FLYOVER-PIER"
+      ],
+      "dimensions_cm": [
+        320.0,
+        720.0,
+        330.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-005.png"
+    },
+    {
+      "id": "MCG-BLR-FL-006",
+      "pack": "maads.blr.flyover",
+      "name": "FL Pier Single Deck65",
+      "type": "STREET_PROP",
+      "category": "FLYOVER-PIER",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "FLYOVER-PIER"
+      ],
+      "dimensions_cm": [
+        320.0,
+        720.0,
+        480.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-006.png"
+    },
+    {
+      "id": "MCG-BLR-FL-007",
+      "pack": "maads.blr.flyover",
+      "name": "FL Pier Single Deck80",
+      "type": "STREET_PROP",
+      "category": "FLYOVER-PIER",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "FLYOVER-PIER"
+      ],
+      "dimensions_cm": [
+        320.0,
+        720.0,
+        630.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-007.png"
+    },
+    {
+      "id": "MCG-BLR-FL-008",
+      "pack": "maads.blr.flyover",
+      "name": "FL Span CurveDown R60",
+      "type": "STREET_PROP",
+      "category": "FLYOVER-RAMP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "FLYOVER-RAMP"
+      ],
+      "dimensions_cm": [
+        3247.5,
+        1609.9,
+        1345.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-008.png"
+    },
+    {
+      "id": "MCG-BLR-FL-009",
+      "pack": "maads.blr.flyover",
+      "name": "FL Span CurveLeft R60",
+      "type": "STREET_PROP",
+      "category": "FLYOVER-SPAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "FLYOVER-SPAN"
+      ],
+      "dimensions_cm": [
+        3247.5,
+        1609.9,
+        1195.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-009.png"
+    },
+    {
+      "id": "MCG-BLR-FL-010",
+      "pack": "maads.blr.flyover",
+      "name": "FL Span CurveRight R60",
+      "type": "STREET_PROP",
+      "category": "FLYOVER-SPAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "FLYOVER-SPAN"
+      ],
+      "dimensions_cm": [
+        3247.5,
+        1609.9,
+        1195.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-010.png"
+    },
+    {
+      "id": "MCG-BLR-FL-011",
+      "pack": "maads.blr.flyover",
+      "name": "FL Span Down 50to35",
+      "type": "STREET_PROP",
+      "category": "FLYOVER-RAMP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "FLYOVER-RAMP"
+      ],
+      "dimensions_cm": [
+        3070.0,
+        922.0,
+        1345.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-011.png"
+    },
+    {
+      "id": "MCG-BLR-FL-012",
+      "pack": "maads.blr.flyover",
+      "name": "FL Span Down 65to50",
+      "type": "STREET_PROP",
+      "category": "FLYOVER-RAMP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "FLYOVER-RAMP"
+      ],
+      "dimensions_cm": [
+        3070.0,
+        922.0,
+        1345.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-012.png"
+    },
+    {
+      "id": "MCG-BLR-FL-013",
+      "pack": "maads.blr.flyover",
+      "name": "FL Span Down 80to65",
+      "type": "STREET_PROP",
+      "category": "FLYOVER-RAMP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "FLYOVER-RAMP"
+      ],
+      "dimensions_cm": [
+        3070.0,
+        922.0,
+        1345.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-013.png"
+    },
+    {
+      "id": "MCG-BLR-FL-014",
+      "pack": "maads.blr.flyover",
+      "name": "FL Span Straight 30m",
+      "type": "STREET_PROP",
+      "category": "FLYOVER-SPAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "FLYOVER-SPAN"
+      ],
+      "dimensions_cm": [
+        3070.0,
+        922.0,
+        1195.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-014.png"
+    }
+  ],
+  "generated": "2026-11-30T15:41:21+00:00"
+}

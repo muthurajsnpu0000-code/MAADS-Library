@@ -1,0 +1,13 @@
+﻿{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "MCG Pack - Bengaluru Street",
+  "Description": "MAADS City Generator content pack maads.blr.street: concrete roads, medians, kerbs, footpaths. Content only, no code.",
+  "Category": "MAADS",
+  "CreatedBy": "MAADS",
+  "CanContainContent": true,
+  "IsBetaVersion": false,
+  "Installed": false,
+  "Plugins": [ { "Name": "MAADSCityGenerator", "Enabled": true } ]
+}
