@@ -1,0 +1,1956 @@
+{
+  "schema": "maads.pack/1",
+  "id": "maads.blr.modular",
+  "version": "1.0.0",
+  "min_mcg": "0.1.0",
+  "name": "Bengaluru Modular Components - structure, facades, openings, decals",
+  "changelog": "First release.",
+  "licence": {
+    "id": "MAADS-Original+PolyHaven-CC0+Sketchfab-CC-BY",
+    "redistributable": true
+  },
+  "assets": [
+    "MCG-BLR-MOD-001",
+    "MCG-BLR-MOD-002",
+    "MCG-BLR-MOD-003",
+    "MCG-BLR-MOD-004",
+    "MCG-BLR-MOD-005",
+    "MCG-BLR-MOD-006",
+    "MCG-BLR-MOD-007",
+    "MCG-BLR-MOD-008",
+    "MCG-BLR-MOD-009",
+    "MCG-BLR-MOD-010",
+    "MCG-BLR-MOD-011",
+    "MCG-BLR-MOD-012",
+    "MCG-BLR-MOD-013",
+    "MCG-BLR-MOD-014",
+    "MCG-BLR-MOD-015",
+    "MCG-BLR-MOD-016",
+    "MCG-BLR-MOD-017",
+    "MCG-BLR-MOD-018",
+    "MCG-BLR-MOD-019",
+    "MCG-BLR-MOD-020",
+    "MCG-BLR-MOD-021",
+    "MCG-BLR-MOD-022",
+    "MCG-BLR-MOD-023",
+    "MCG-BLR-MOD-024",
+    "MCG-BLR-MOD-025",
+    "MCG-BLR-MOD-026",
+    "MCG-BLR-MOD-027",
+    "MCG-BLR-MOD-028",
+    "MCG-BLR-MOD-029",
+    "MCG-BLR-MOD-030",
+    "MCG-BLR-MOD-031",
+    "MCG-BLR-MOD-032",
+    "MCG-BLR-MOD-033",
+    "MCG-BLR-MOD-034",
+    "MCG-BLR-MOD-035",
+    "MCG-BLR-MOD-036",
+    "MCG-BLR-MOD-037",
+    "MCG-BLR-MOD-038",
+    "MCG-BLR-MOD-039",
+    "MCG-BLR-MOD-040",
+    "MCG-BLR-MOD-041",
+    "MCG-BLR-MOD-042",
+    "MCG-BLR-MOD-043",
+    "MCG-BLR-MOD-044",
+    "MCG-BLR-MOD-045",
+    "MCG-BLR-MOD-046",
+    "MCG-BLR-MOD-047",
+    "MCG-BLR-MOD-048",
+    "MCG-BLR-MOD-049",
+    "MCG-BLR-MOD-050",
+    "MCG-BLR-MOD-051",
+    "MCG-BLR-MOD-052",
+    "MCG-BLR-MOD-053",
+    "MCG-BLR-MOD-054",
+    "MCG-BLR-MOD-055",
+    "MCG-BLR-MOD-056",
+    "MCG-BLR-MOD-057",
+    "MCG-BLR-MOD-058",
+    "MCG-BLR-MOD-059",
+    "MCG-BLR-MOD-060",
+    "MCG-BLR-MOD-061",
+    "MCG-BLR-MOD-062",
+    "MCG-BLR-MOD-063",
+    "MCG-BLR-MOD-064",
+    "MCG-BLR-MOD-065",
+    "MCG-BLR-MOD-066",
+    "MCG-BLR-MOD-067",
+    "MCG-BLR-MOD-068",
+    "MCG-BLR-MOD-069",
+    "MCG-BLR-MOD-070",
+    "MCG-BLR-MOD-071",
+    "MCG-BLR-MOD-072",
+    "MCG-BLR-MOD-073",
+    "MCG-BLR-MOD-074",
+    "MCG-BLR-MOD-075",
+    "MCG-BLR-MOD-076",
+    "MCG-BLR-MOD-077",
+    "MCG-BLR-MOD-078",
+    "MCG-BLR-MOD-079",
+    "MCG-BLR-MOD-080",
+    "MCG-BLR-MOD-081",
+    "MCG-BLR-MOD-082",
+    "MCG-BLR-MOD-083",
+    "MCG-BLR-MOD-084",
+    "MCG-BLR-MOD-085",
+    "MCG-BLR-MOD-086",
+    "MCG-BLR-MOD-087",
+    "MCG-BLR-MOD-088",
+    "MCG-BLR-MOD-089",
+    "MCG-BLR-MOD-090",
+    "MCG-BLR-MOD-091",
+    "MCG-BLR-MOD-092",
+    "MCG-BLR-MOD-093",
+    "MCG-BLR-MOD-094",
+    "MCG-BLR-MOD-095",
+    "MCG-BLR-MOD-096",
+    "MCG-BLR-MOD-097",
+    "MCG-BLR-MOD-098",
+    "MCG-BLR-MOD-099",
+    "MCG-BLR-MOD-100",
+    "MCG-BLR-MOD-101",
+    "MCG-BLR-MOD-102",
+    "MCG-BLR-MOD-103",
+    "MCG-BLR-MOD-104"
+  ],
+  "depends": [],
+  "payloads": {
+    "ue5.8": {
+      "mount": "/MCGPack_BlrModular",
+      "files": [
+        {
+          "path": "CREDITS.md",
+          "size": 3001,
+          "sha256": "59ec5156d91169a30e56767e16f6a7da84adc9b0e7e68a373411e698cf217e09"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_MOD_AWNING.uasset",
+          "size": 1744,
+          "sha256": "a29255c3db0758b88326f7c93be949ecf861d77d07119df3bbd96fdad25b67ac"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_MOD_BALCONY.uasset",
+          "size": 1753,
+          "sha256": "32b91837ee915d23ac6e1eaff38affc1b7d78aa5e78457b5b28b8523a5a5d168"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_MOD_DECAL.uasset",
+          "size": 1735,
+          "sha256": "52e14effea1f9220de76a4400a6daceda7aeb73eea801f23912a9c1b2d9ac26b"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_MOD_FACADE.uasset",
+          "size": 1744,
+          "sha256": "6f0a3a4405b3a0ff4b010d6e2020833f6effcf584ca7395865c77af9a89661f3"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_MOD_OPENING.uasset",
+          "size": 1753,
+          "sha256": "c44fa2ee2ae5741409470e51456ffbec2dc3d539ded5ff517294fc0563571d61"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_MOD_ROOF.uasset",
+          "size": 1726,
+          "sha256": "09adc978180aff67f611ea65dc240c368566598c99afbcc2da338a24ebf85c9e"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_MOD_SIGN.uasset",
+          "size": 1726,
+          "sha256": "50e8413fdefee48f5bf0bc9b80341bbb6fbf45b7d7714aae66032c1132bbba1c"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_MOD_STREETPROP.uasset",
+          "size": 1780,
+          "sha256": "4b90524cee97d1c956a2f108c02b0f765898a212b4ebbb2ab516b9a33e69f837"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_MOD_STRUCTURE.uasset",
+          "size": 1771,
+          "sha256": "c3bc204817407b017d387dfef9d437e920d43ed8338341d3cfed8ba2956f9a09"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_PROP_ROOF.uasset",
+          "size": 1734,
+          "sha256": "bb41ee3b4e8d0614d5176d225ea7487069f8295ab37505143312e7e07f4fcf71"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_Root.uasset",
+          "size": 1577,
+          "sha256": "05808041c605096180d0396ff5f189ae3b0946a9839ab5da5ab59f0e20750c25"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Awning_FabricSolid.uasset",
+          "size": 4061,
+          "sha256": "48746adf20c7ea904130719086070b653cc1fe0f750ad245ff9e2848aa4df755"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Awning_MetalSheet.uasset",
+          "size": 4133,
+          "sha256": "166c3b8bd2be289c0f1ac45bbc8bdbd8185c10348ec93684b63540f9586786b2"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Awning_Polycarbonate.uasset",
+          "size": 4088,
+          "sha256": "21c2945235263edf95cc57c69e2b33ec7c5eeae5cd9f4d3a7c37983dc19afdfc"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Awning_Retractable.uasset",
+          "size": 4156,
+          "sha256": "b6cb5e17389329b843a7136a3da2bcec942eadc4022207df635c5128bd2faf09"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Balcony_Enclosed.uasset",
+          "size": 4235,
+          "sha256": "5e90f6008c717ce0b97dc599bffd9420c1de9375543a3aaf3e3ff61eb1f8a96b"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Balcony_GlassRailing.uasset",
+          "size": 4377,
+          "sha256": "c320a322da87d16ff67267c0b7844ea47b908884f71fe20306053756d90ccd5d"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Balcony_GrillCage.uasset",
+          "size": 4150,
+          "sha256": "35cf2831d38ed7df991281add8e30c65f70b5fc3ffd0914b7615fb370243df45"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Balcony_MSRailing.uasset",
+          "size": 4150,
+          "sha256": "30cff295c563841501b36e67122e1b8523d816acb3899df2cef4fa8317e0d5d8"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Balcony_RCC.uasset",
+          "size": 3980,
+          "sha256": "2d938e4120a4c700b910ca1fd68bbf21da985b99d37f4972df0087281c2af7ae"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Balcony_SSRailing.uasset",
+          "size": 4150,
+          "sha256": "51fa1f866acc6ad0178f999aa69db28eae45acb9998aa060785b8218f7e9e93a"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Base_Plinth_4m.uasset",
+          "size": 4018,
+          "sha256": "0b5eac5d7ebaf81c541525aaf7a080ba3766725470c35ca1fc838cc10b000d88"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Beam_4m.uasset",
+          "size": 3934,
+          "sha256": "2c9b175acc2f6cb0e1acf9e075aa593027258c4a15480b14788a53015c92c95d"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Canopy_FlatMS.uasset",
+          "size": 3994,
+          "sha256": "29c21ffccf7ea07c48955c9b2bf3cdf7433ad4761d6a5fb9b54cf852f79b0f3f"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Column_300.uasset",
+          "size": 3864,
+          "sha256": "3dfec0142656e50e3b3f289ed06729a33d74d1fc21697fcdacc8b4d95c092079"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_grime_paan.uasset",
+          "size": 3931,
+          "sha256": "6640a96021a418b2f9143fc4c0fd958c2f4be2a973c14accfa5353160b825cad"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_grime_rust_streaks.uasset",
+          "size": 4045,
+          "sha256": "a47c2c72c065a2668a81041d6c6755676c52af74eae76541418c720768e5a81c"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_grime_wall_base.uasset",
+          "size": 4005,
+          "sha256": "92956f4e9045eb144ff2a4f48658e5c2362af991f5e6f3bb47ce1901ea17bb9a"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_grime_window_streaks.uasset",
+          "size": 4073,
+          "sha256": "383b738cbdd532c91c85fec3258d3dac22aacdbdf6ad6c36b43fe18b56a3d0c0"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_plate_bbmp.uasset",
+          "size": 3931,
+          "sha256": "fcf0c58361dc45746ffd473893aadda2b0603163eae95f1754ddd6ebad84f9bb"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_plate_bescom.uasset",
+          "size": 3959,
+          "sha256": "24bc19b8232a5fe1172c2ecdeb9e1ae914e7c9a4ce73e0f388543168cc3a61e9"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_plate_bwssb.uasset",
+          "size": 3945,
+          "sha256": "83b804fda83887990d1ac6d907bb9b6954d5f4329a026d06bed7d0403f0e792f"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_plate_door.uasset",
+          "size": 3931,
+          "sha256": "97d6a8a95cf3b6e4359593be0279814f00661a542f097afdf1154af6cc85341b"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_poster_film.uasset",
+          "size": 3945,
+          "sha256": "a4c4c16426b96dd9f7fba4269574cc590dd6cddfbefd97c50ec39ff48b1f4e84"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_poster_job.uasset",
+          "size": 3931,
+          "sha256": "3cb0a1c1c28c9775a181e2d44d8ca159016c07a02742cdf86457aca028f83726"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_poster_rent.uasset",
+          "size": 3945,
+          "sha256": "1d2302e10e5f20953585b105b10426181f85d9757cd950fbed5ba1aac039501a"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_poster_tuition.uasset",
+          "size": 3987,
+          "sha256": "e5123f1e030973c6afa44ef4df343102425c4f0167e9bb4d715cc90f3dd23885"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_poster_wall.uasset",
+          "size": 3949,
+          "sha256": "db1a3eab4b6385e821269a3101cbc69c772f87c6aa9b8b93f94993f82c16d866"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_poster_yoga.uasset",
+          "size": 3945,
+          "sha256": "86821590ae11f43f6b5f340ece224aa5a6d62a62503082cc14ddfe3b68e0f9a5"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_wall_nobills.uasset",
+          "size": 3961,
+          "sha256": "ae06467717d0946e3bf24c723f9cb7f5b2c2630473ee287be3b46649ff5d5d8e"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_wall_nogarbage.uasset",
+          "size": 3989,
+          "sha256": "47f0de447ebe263a2f4ca77061621fbb4ef81f55e24b1c21f7fbe4b6631cf8d3"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_wall_noparking.uasset",
+          "size": 3989,
+          "sha256": "f9278e55e1a0ea212d3d4e89b752f05b8a1b071596aa6473855f7a310ff367b2"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Decal_wallart_namma.uasset",
+          "size": 3977,
+          "sha256": "1319052e37fb1caa2a892d1540aeb88f1eac2ce301943d0017b578f19c335eba"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Door_Glass.uasset",
+          "size": 3959,
+          "sha256": "1c8dc086f3f4ea004b56c3b7a4d0ef22deb49f5960a4c36e3b39c9c634ec9af8"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Door_Metal.uasset",
+          "size": 4051,
+          "sha256": "b9cdbb7c2af2abdd6151365136855cde27a0fcadb736bcaf6ec65ff709fdc8cb"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Door_Wooden.uasset",
+          "size": 3969,
+          "sha256": "785442747248031a4bf3351dda2e35f9c2116a00bf515f332439f229525413dc"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Facade_ACP.uasset",
+          "size": 3947,
+          "sha256": "735fef062d0c9be33617d4d3e49d1c371d8b7d8bf0e61f237a9feb89242c9405"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Facade_BrickExposed.uasset",
+          "size": 3982,
+          "sha256": "9063cc2079fc86520490615a595c7bcfcd63ba592538a6f235e73a06add69eba"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Facade_GlassCurtain.uasset",
+          "size": 4163,
+          "sha256": "439db7861505bb7200d989b600805e4108f196dd9b05b62978aa79320a8388a7"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Facade_Jali.uasset",
+          "size": 3872,
+          "sha256": "ba9a42650b19e62b352254a7399e027252c4d3f6b4b8b192175b1b086bb8097b"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Facade_PlasterBrokenBrick.uasset",
+          "size": 4062,
+          "sha256": "88bb6ff79d54f2bb7a040c8a1134e7086783aa3e085d9a970c4bb78509091a80"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Facade_Plaster_Blue.uasset",
+          "size": 3978,
+          "sha256": "7c4d638338ec41fadcb02302949d2e9eccf77c3bc70091124edcaa7ef7e4b989"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Facade_Plaster_Green.uasset",
+          "size": 3992,
+          "sha256": "08601a7cb2cd815a2399f77e1c88f3bd3e73c0b227999413c967153fb3ac36e9"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Facade_Plaster_OffWhite.uasset",
+          "size": 4034,
+          "sha256": "7272ab9f1a2c904ea48ba9006b1e055918923c460c72c858bab2b2d0a066ef3d"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Facade_Plaster_Yellow.uasset",
+          "size": 4006,
+          "sha256": "7c1204f5fb8f97a724a2f039fc501e97a86692510f519fd3c6fba0a44fae2e6d"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Facade_StoneCladding.uasset",
+          "size": 3994,
+          "sha256": "ec795ed88ee05ac049a6ec43cbb157bebf602e3cab8f64158a45f060514b76e3"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Facade_TexturedRough.uasset",
+          "size": 3993,
+          "sha256": "8a65cf8470d8be94daee1d9b2590240202657a7f88781d34bf9d4bed9ac52c09"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Facade_TileSmall.uasset",
+          "size": 3938,
+          "sha256": "966bb1f448056b15b2ec45db3b8cc97cc2d822a9b0f0d4d3abf08b089f2f0678"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Facade_VerticalFins.uasset",
+          "size": 3979,
+          "sha256": "4e069528598bbcc449689fc82c87e8e8dba7bb285a1ffb694a9068f6998651e3"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_FloorSlab_4x6.uasset",
+          "size": 4014,
+          "sha256": "9a87e204e2fc82403a1cbea067bf26adc509db6d2979a9da6f6f8c4aaede226f"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_LiftShaft.uasset",
+          "size": 3963,
+          "sha256": "9db6269710554cebf02d0f3fe58aee609152af9d94837ee6a79c7019bdfcd828"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Parapet_4m.uasset",
+          "size": 4061,
+          "sha256": "6e5c3a329aa76fd3e944fa73a1858750a39b6621e977d8c853224e2d266269e8"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Prop_BBMPBarricade.uasset",
+          "size": 3990,
+          "sha256": "241c4c53fabceda3a90b50858a3a3514a6266377d0946b967faaf6696ac31891"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Prop_BenchPublic.uasset",
+          "size": 4047,
+          "sha256": "bd5690a6eda0d4ad1418101b5154d75ceceffecd5296aedda188fbb5a0333a96"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Prop_BollardSteel.uasset",
+          "size": 4065,
+          "sha256": "cca773c73d12308fe50c825410c678e72a60fbf0f83ca2b8dd5b8e1fd3e94136"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Prop_CycleStand.uasset",
+          "size": 3943,
+          "sha256": "70de938c1339dc6c0b0313ef4bc9396d64588b9a8a09da54af7342b201521421"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Prop_DustbinSegregated.uasset",
+          "size": 4221,
+          "sha256": "197752b70c06e1ad807e16b413d478e9db5d9ffa0323b0eb8f1404cdcfd7f56c"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Prop_TrafficCone.uasset",
+          "size": 4143,
+          "sha256": "3b3044bd68f4574953ecc009a7f180b01cfcf99e97c20abf8d8b4753e55c2898"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Roof_DishAntenna.uasset",
+          "size": 4108,
+          "sha256": "439831792ee1486db07f8407cb5c3d7a5a661b64d334106bce1564610e37865a"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Roof_ParapetGrill.uasset",
+          "size": 4040,
+          "sha256": "14ba4be9a0b438674f930e51eecd727583b4e388126e49225f0494cdb06233f1"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Roof_Pergola.uasset",
+          "size": 3969,
+          "sha256": "0835c20f307643c4d5ae11e0d446f25d4e84a50d6312b8249e2645ef0d8cde90"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Roof_ServiceRoom.uasset",
+          "size": 4122,
+          "sha256": "4d1aa84a2bcc8dc67daa259790ce22e5c32c169fac9b8ac0307554acd519a152"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Roof_SolarPanel.uasset",
+          "size": 4105,
+          "sha256": "beb028cf5a203bf0b2a483c4f5066d23d7ba9f34db2cee97d925e88964124409"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Roof_VentPipe.uasset",
+          "size": 3975,
+          "sha256": "38c2ee37ab43fabdd65cdbc96459394c182b8d98cac2b35f99f7fa04cc9fc98e"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Sign_Board_bakery.uasset",
+          "size": 4035,
+          "sha256": "ad64e92322dd3a08007630713d7e01508aee1f06620e93384e643ebf773077f0"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Sign_Board_darshini.uasset",
+          "size": 4063,
+          "sha256": "68d7bb7549391f637e320f144a185a817e90a249b23ec3bb367f93e2b9642850"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Sign_Board_hardware.uasset",
+          "size": 4063,
+          "sha256": "a8ea8a6af1ef572d7a68b142e07fe77f984fd658aa6ff75c6053c10f0d4f3c05"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Sign_Board_sweets.uasset",
+          "size": 4035,
+          "sha256": "931003b87f33cfdb5ae94440c38224224b12e349f1c01d6740b03c1957dd2fae"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Sign_BoxLED.uasset",
+          "size": 3961,
+          "sha256": "71920a18d7e22fec6fc69b0c3cc4133b91765d37826c2b5485e3c6a206a71974"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Sign_Hanging.uasset",
+          "size": 3967,
+          "sha256": "1b3b65fc64de5d56401ddf9485f4eb2ad885f34160ab98b9aa622fb9d1ae27f6"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Sign_LEDScreen.uasset",
+          "size": 3996,
+          "sha256": "f797b1c03b24822d536974451a8d2bf31c7efa0b2ef31fb3928cd6e85964d35c"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Sign_Pylon.uasset",
+          "size": 4230,
+          "sha256": "6e76bd759798249beee2c563e32c8a7f087e9b2531a2c8f75f8cea394bd7c338"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Staircase_DogLeg.uasset",
+          "size": 4233,
+          "sha256": "701fca7069831282e58b5da4526cf5fc42c139e01124e26aac62936c09605b69"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Vendor_FlowerStall.uasset",
+          "size": 4724,
+          "sha256": "68d7e3e9c32235608610c7f0da554b7a5c64b76e7cb172e29fc3dfe8897c1ea1"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Vendor_FruitCart.uasset",
+          "size": 4689,
+          "sha256": "387ff18b470ee1807abc077ce91579c981130ef53b9b74f3424d4e6458e6ae3a"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Vendor_TeaStall.uasset",
+          "size": 4414,
+          "sha256": "adc2904ef18b2c2a1176d9435b284405a11082bf59da654172c2a2e6cf5a944e"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Vendor_TenderCoconut.uasset",
+          "size": 4379,
+          "sha256": "ca80ed0b94d0f417156c9d90f5f721429f7f51daab06c78d36c23eb903e8a6c7"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Vendor_Umbrella.uasset",
+          "size": 4510,
+          "sha256": "f91d12ad797041224c2a6021501947a93a4d141c753bbf288b3afc66cb51f128"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Wall_BalconyDoor_4m.uasset",
+          "size": 4280,
+          "sha256": "09435f3c8b648a58e4015ee533dc4001fb26b101b6fdaa05de86b072dfeac1e4"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Wall_Door_4m.uasset",
+          "size": 4000,
+          "sha256": "244c0fdec4bea548ad42d48082fc1e37a29f1847bed72edf2e41f9d8c5e4e03e"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Wall_Plain_4m.uasset",
+          "size": 3921,
+          "sha256": "7a7c698b32b78400360c665268e1a0a10204d5a926e8aa9331d42c9f807d1d33"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Wall_Window_4m.uasset",
+          "size": 4026,
+          "sha256": "2e8a38fc32189d769963db875c5fa4d5711fdd10ef2f1cfeb98d06f01520fdd4"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Window_Casement.uasset",
+          "size": 4024,
+          "sha256": "b8e139da7ab78ee677efc8339aab47f604ebc73c93e1afab57ce310d983c5f90"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Window_Fixed.uasset",
+          "size": 3987,
+          "sha256": "f7ec0642972cbcc86dbfe9bc50241204346ac23f4e459e92ca4628363ee6d1c4"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Window_Grill.uasset",
+          "size": 3987,
+          "sha256": "eea0ccfa71f46f045d5c63968a44933616c98b9c131da5ddb1c377993afd41db"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Window_Louver.uasset",
+          "size": 3994,
+          "sha256": "dca93bc9d4a9c5847ba9f0b77e806c14927a6684657500b0898704d19537645b"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MC_Window_Sliding.uasset",
+          "size": 4013,
+          "sha256": "760a8ea61372ac3c90fb43ebf5efcdb7f911e13b76cce278c9d9eb129c972313"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_1000L_Black.uasset",
+          "size": 3994,
+          "sha256": "e266b1d71dd1894a882f596cfe8fd7ce64124334a4eab795546d9179ce28b8de"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_1000L_BlackDusty.uasset",
+          "size": 4064,
+          "sha256": "3c50b4d28e284a53c061b25dddc2698c16b6e76b825713280caf1239c668a4d9"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_1000L_Blue.uasset",
+          "size": 3980,
+          "sha256": "b840f0310f57a1775d253e3483a2d89921e973dc972b7cbc485e90987eabf028"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_1000L_Cream.uasset",
+          "size": 3994,
+          "sha256": "48afb26b9d51969d50f1cf3ed6689e36decddaf95273940677112c85bf8011dd"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_1000L_Green.uasset",
+          "size": 3994,
+          "sha256": "5446ee1aa4c547c16cf3fbef0082b2c17495819e35b681afe03d4031163e368f"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_1000L_Yellow.uasset",
+          "size": 4008,
+          "sha256": "7be93012b0887f0879b2a4c91e62e1aa79b93121e76755f733122693ed120619"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_2000L_Black.uasset",
+          "size": 3994,
+          "sha256": "c152914c9eb50d7e99283b347822aae9f4fe0f2d3909e4376a329f0c35cfab26"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_2000L_BlackDusty.uasset",
+          "size": 4064,
+          "sha256": "01c495cd6ad30374db1ef572e0b22852af62ce9510aaf9cd1ddfb4f806e220cd"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_2000L_Blue.uasset",
+          "size": 3980,
+          "sha256": "c4be2243f2d857ef90644cefd6a7114be514ad68e1d36b2fd47b05940c949c4d"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_2000L_Cream.uasset",
+          "size": 3994,
+          "sha256": "9e06a82f1ca57e22bc8a4c902182d6861f53b3c32c8197b9188892e8449e1301"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_2000L_Green.uasset",
+          "size": 3994,
+          "sha256": "4a1ac441b90240f2457f81f747fe2d6ba6ffbbac1b984559c841f293bf045531"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_2000L_Yellow.uasset",
+          "size": 4008,
+          "sha256": "3ba7544abef2176ca694f2d2f2e02b8fbcf08510f1bba32a5bd16793ba0515a8"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_500L_Black.uasset",
+          "size": 3981,
+          "sha256": "ee0aca0a461ea462a9e4168e57981e0790770fab8c20dc9520ac070295a6e8c9"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_500L_BlackDusty.uasset",
+          "size": 4051,
+          "sha256": "9d6c9ee75c5d86e3240ce13f0cf1a1916a1db42f531ea9216643fcf8edfafc9c"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_500L_Blue.uasset",
+          "size": 3967,
+          "sha256": "5d61d1445dc5a52e1fae2d69fabb0f4e4312eddf062cb0f4c62454a6751a7053"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_500L_Cream.uasset",
+          "size": 3981,
+          "sha256": "5a85e298ceca4bf87d446e7f3faf70ae2d21f00fa25843a4766479865ee2bcf1"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_500L_Green.uasset",
+          "size": 3981,
+          "sha256": "1962c5513c89fb7f092894e0a930609dfc4d99a16de21126ec2f067fc5844674"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_WT_WaterTank_500L_Yellow.uasset",
+          "size": 3995,
+          "sha256": "f87982fac5d27975f8d14c4a3c705c050ea83b250e90226e4ad53238bb07a96e"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_grime_paan.uasset",
+          "size": 4805,
+          "sha256": "0af977a5d40a28064d12595114b7c23bc73a87c1962d05c190f418fb2760b49f"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_grime_rust_streaks.uasset",
+          "size": 4869,
+          "sha256": "d4394511b05e9d8d740a8bbdc14bbce8550762295f7c71ed9b1afc3cda374588"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_grime_wall_base.uasset",
+          "size": 4845,
+          "sha256": "9e1ad27ef13c47af44b087543a5c92d3bb05e5df6c002fa7e3c1ae42dbfe2bf5"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_grime_window_streaks.uasset",
+          "size": 4885,
+          "sha256": "7f3361a4b84e13491860dde085ed86d10295754ce4c9274e99e3f44b2691422e"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_plate_bbmp.uasset",
+          "size": 4805,
+          "sha256": "1b68268164200e18e660035c66493b04f61fbd52e06cde93cd9ed96a03804193"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_plate_bescom.uasset",
+          "size": 4821,
+          "sha256": "9bafb6fffc12d0128b011c2158d8de7cd7a3f04f985620a2db441cc7d7783a16"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_plate_bwssb.uasset",
+          "size": 4813,
+          "sha256": "3e43596e745c86803c468a0a9aa8bfce9988c1eced210a119fc7ca3bcfecd0d7"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_plate_door.uasset",
+          "size": 4805,
+          "sha256": "94683cdb8e3431ad70f4774294031d7b85ece1843927683ec21dd92fc1b03ad4"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_poster_film.uasset",
+          "size": 4813,
+          "sha256": "59d9019124e8d4000250055022218bca2baaa011f6f6529a198280272edad68a"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_poster_job.uasset",
+          "size": 4805,
+          "sha256": "1c371c7b0f4e1662f7249a9bd4e6a6d12f1c9fae3d86798daeef5de506d61e6b"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_poster_rent.uasset",
+          "size": 4813,
+          "sha256": "c0dd390bdc3290f6c7654f13392167751b08da96242b972aafbda49f2542f924"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_poster_tuition.uasset",
+          "size": 4837,
+          "sha256": "2262f353b354a617ed397e44eab4687e33b05fa6b259f96605d1f34d02f09c33"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_poster_wall.uasset",
+          "size": 4813,
+          "sha256": "a0fbd12af602ebb0de1e9ef90a50d80f77741351db07de3590ac62bab7a22e0b"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_poster_yoga.uasset",
+          "size": 4813,
+          "sha256": "009b218434e6b83152d852d718b9d40ea21259e15c124bfad53515a70174f1e0"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_wall_nobills.uasset",
+          "size": 4821,
+          "sha256": "12905f1f7b8fa42bb92625d9b0b89d379f829863e39ac8c0a708bb791c955580"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_wall_nogarbage.uasset",
+          "size": 4837,
+          "sha256": "2930ae3d933cc134c01e25d60d68b8f792f3c424135341d6b6fcd71c0c9ffd47"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_wall_noparking.uasset",
+          "size": 4837,
+          "sha256": "dd9c61b99c7a799d224073d41df3698df120bb91c935fb52275c968dc00e66c2"
+        },
+        {
+          "path": "Content/Materials/MI_DEC_wallart_namma.uasset",
+          "size": 4829,
+          "sha256": "99eb7271264864755cbcb521ee1464800f6047d95afa3259083b1491bb5c0e5b"
+        },
+        {
+          "path": "Content/Materials/MI_MC_ACP.uasset",
+          "size": 4450,
+          "sha256": "6f2c32536c845d860c23ea44093bbf53d98d88ac2f6a053ae86c59cfcd502e15"
+        },
+        {
+          "path": "Content/Materials/MI_MC_ACPJoint.uasset",
+          "size": 4480,
+          "sha256": "61b494330d2bbcce1921c65d293582f0f7e8e1636687d68c7de639d76db4b606"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Aluminium.uasset",
+          "size": 4486,
+          "sha256": "1fbd7b0bf88b491b1282ad8d4501b7b6bc2d039c267f2a4d52accfa773d35c6f"
+        },
+        {
+          "path": "Content/Materials/MI_MC_BarrierYellow.uasset",
+          "size": 6154,
+          "sha256": "54a68ba86024f35b0be2ff3705a08b6407f4decf6833f5131f5fc75daa68d84b"
+        },
+        {
+          "path": "Content/Materials/MI_MC_BinBlue.uasset",
+          "size": 4474,
+          "sha256": "e85248d525812e2ee8cafc3f0becea71d1de717dac83fffcd3489e4a42d48b9a"
+        },
+        {
+          "path": "Content/Materials/MI_MC_BinGreen.uasset",
+          "size": 4480,
+          "sha256": "a785b234a9bdccaface1ad37ed17ee53d8a8aca79e7d70fea5adef6f746ef14b"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Brass.uasset",
+          "size": 4462,
+          "sha256": "235e8ba014ada08e97e0040981bd881feeb8f120cf8ee49cfbe0abebd3296162"
+        },
+        {
+          "path": "Content/Materials/MI_MC_BrickExposed.uasset",
+          "size": 6130,
+          "sha256": "14fe80da563b25c4938dd97778242360066fc21c5c155b9a61144e3ac02ea86a"
+        },
+        {
+          "path": "Content/Materials/MI_MC_BrickPlasterWorn.uasset",
+          "size": 6217,
+          "sha256": "22c2b7ae1985b5e53f62850ed5366e52fc738d45895027c68722b31c723fad81"
+        },
+        {
+          "path": "Content/Materials/MI_MC_CanvasRed.uasset",
+          "size": 4486,
+          "sha256": "8926c1fedfdfb70989046a8bd3a7b7e803e4c0199d46898551e1b85792a24803"
+        },
+        {
+          "path": "Content/Materials/MI_MC_CanvasWhite.uasset",
+          "size": 4498,
+          "sha256": "edede9860ace6d522a7ce6f38cc415321ac6c985e8195f906da5d533566b817b"
+        },
+        {
+          "path": "Content/Materials/MI_MC_CanvasYellow.uasset",
+          "size": 4504,
+          "sha256": "60e4d4c2d85b6764e40bae9531b3d25807f9b531f37f96eba76805cd3604ccde"
+        },
+        {
+          "path": "Content/Materials/MI_MC_CartBlue.uasset",
+          "size": 6124,
+          "sha256": "e611ddfa52df5948f055d07d843d68e805795fa528b51f6b91208cd428984bbc"
+        },
+        {
+          "path": "Content/Materials/MI_MC_CartGreen.uasset",
+          "size": 6130,
+          "sha256": "c3a042b34cd83e3cdd2f870b8fde43afeefd85d08ee435b0b6734da40c74f6c3"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Coconut.uasset",
+          "size": 4474,
+          "sha256": "8c5174abec7554e3cc731c87c1eb593e57497c023804c0fd47bcbf4d59a9d74b"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Concrete.uasset",
+          "size": 6151,
+          "sha256": "af457eb728e787333275aa2bf2ee3c523f67bae610e0d5658b57dc26ea78ab28"
+        },
+        {
+          "path": "Content/Materials/MI_MC_ConeOrange.uasset",
+          "size": 4492,
+          "sha256": "e1649bb85867a13742c713229eb097de783e39e9f1210fa912cc78f19da0d606"
+        },
+        {
+          "path": "Content/Materials/MI_MC_DishWhite.uasset",
+          "size": 4486,
+          "sha256": "4ff886900589bb26e9fd6e29a755f9f782bd224fd74658a2f8638c9b22b01d71"
+        },
+        {
+          "path": "Content/Materials/MI_MC_DoorPaint.uasset",
+          "size": 6130,
+          "sha256": "329130e76547f1aaa8654f40108ab98dd77e2b17f9d516353c471a77d82e1840"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Frosted.uasset",
+          "size": 4474,
+          "sha256": "40ad92021fb3f5ccc9d6077db30582f0d11cf7a196e7fe9c7b727122ea923ac7"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Fruit0.uasset",
+          "size": 4468,
+          "sha256": "3c341f03e1c9d994ae9c892d1471755b7c2caab158af4f58f69f8c9784b7a14b"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Fruit1.uasset",
+          "size": 4468,
+          "sha256": "2015277f86bd09c30c5a768ab8678b644f68f24cab31a1e757f43763ccbb3179"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Fruit2.uasset",
+          "size": 4468,
+          "sha256": "c3df66891264305ef954d7f48cf891fdfa0d44a45edc42aeca6125ad737f1ede"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Fruit3.uasset",
+          "size": 4468,
+          "sha256": "37909291150ab000d80bba4ad3faee66410581f5aa2b1bb84daa1f0d4a78ab74"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Fruit4.uasset",
+          "size": 4468,
+          "sha256": "41eb27d7ad30ee39eb5dc347009910080e55246027eaeff161cff70e7316820a"
+        },
+        {
+          "path": "Content/Materials/MI_MC_GISheet.uasset",
+          "size": 6118,
+          "sha256": "72c45e392bb68b1a2c662a0670930ac19560fd17e71978a00e57c15caa44d5dc"
+        },
+        {
+          "path": "Content/Materials/MI_MC_GlassRail.uasset",
+          "size": 3309,
+          "sha256": "cda9450d2d90a35f2f98914fc392376988b88f303eea04d0d3200262dc021e46"
+        },
+        {
+          "path": "Content/Materials/MI_MC_GlassTinted.uasset",
+          "size": 3321,
+          "sha256": "2355ee901fcd1c37d0a8f6cb63291ee85998e2b84dd7b439d52c83b9376cba66"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Granite.uasset",
+          "size": 6100,
+          "sha256": "f74c9180f43bd841a5a77d4af63e1278a56a58ab812d54ac62761a408e6f3f8c"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Jasmine.uasset",
+          "size": 4474,
+          "sha256": "1565b05517386bf90a47dd4bf437f73284a073b31fdf6732775d50031b3fd464"
+        },
+        {
+          "path": "Content/Materials/MI_MC_LEDScreen.uasset",
+          "size": 4074,
+          "sha256": "3307b5d4307787a39b88e564b958451d7c0b0e58f0298e29465cd5f32b942648"
+        },
+        {
+          "path": "Content/Materials/MI_MC_LNB.uasset",
+          "size": 4450,
+          "sha256": "334f57cbb7375f31e614a1d5c6805360f5dccb1c08302f6f2ba6289ad2b279c7"
+        },
+        {
+          "path": "Content/Materials/MI_MC_MSBlack.uasset",
+          "size": 4474,
+          "sha256": "22dc96b769c108a543cd4ab242f32c5d734edb7e8c367d48eec90031a244121e"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Marigold.uasset",
+          "size": 4480,
+          "sha256": "937bfafb6ca8d391a54fa325d8863e1628237513ff0078560844a6b402370e43"
+        },
+        {
+          "path": "Content/Materials/MI_MC_PVC.uasset",
+          "size": 4450,
+          "sha256": "790cace9b7759495329a600a6b5bfb25fe168ab705675695160f289e112d4fde"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Paint_Blue.uasset",
+          "size": 6190,
+          "sha256": "aa5175006bbeb5e814c0c27636e5b891a226985934ec87ccb16d2d23a13f740c"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Paint_Green.uasset",
+          "size": 6196,
+          "sha256": "ba4d5ad5149c32af0dd3048241ac11b6356229780872303a6087cb7eaa9c6cd5"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Paint_OffWhite.uasset",
+          "size": 6214,
+          "sha256": "990c874321fd9cc00603875ff4a9a7713412f28ab34b4760da557f98a97076c3"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Paint_Yellow.uasset",
+          "size": 6202,
+          "sha256": "c2c48b2dd5500ad348d2912215858822de3fc8e9c70f3f29ac786c4a20db9990"
+        },
+        {
+          "path": "Content/Materials/MI_MC_PlasterPainted.uasset",
+          "size": 6214,
+          "sha256": "e8d39beb78e73fdddfe8ba7af97626eb9b993ad36379b2997a256b9489152433"
+        },
+        {
+          "path": "Content/Materials/MI_MC_PlasterRough.uasset",
+          "size": 6175,
+          "sha256": "391df2ad2b5df4540ef2f98879972a6777f998930bb1ed4f0c9a34132f243afd"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Polycarbonate.uasset",
+          "size": 3333,
+          "sha256": "1ce3978f475386b1a1be1a7bcd95bf3e63d743815e820807de1acda6b6832b62"
+        },
+        {
+          "path": "Content/Materials/MI_MC_ReflectWhite.uasset",
+          "size": 4504,
+          "sha256": "9b3399b7bb11041aeb21d9f4131bb325b8ecc0cf29a8423bb79fab8dd31dc8a0"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Rose.uasset",
+          "size": 4456,
+          "sha256": "b0bbe59bc48b8a7466449291a049c24c6adeea4e3eb46105996546552c46a2d0"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Rusty.uasset",
+          "size": 6079,
+          "sha256": "3e70ee89740a32ebae37a1b9862d4341c1bc41ce098f3f43643b3483a13af60f"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_bakery.uasset",
+          "size": 4799,
+          "sha256": "1bea606204ab1054f0dcfa7b4fe544805232b2c98609f86551a8cca0f317a7c5"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_cafe.uasset",
+          "size": 4783,
+          "sha256": "e9c8c8de0707c429e1efc25cab8482d1024dd6ec336bf0236dbf648390e28460"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_darshini.uasset",
+          "size": 4815,
+          "sha256": "669098ec06cb5747509d2bc3f7ae60778ee8f56222b5d902e56fa0faf79fdd93"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_hardware.uasset",
+          "size": 4815,
+          "sha256": "db5c0757c2b214bd8c4d9990f119565a6d56d676e62dc81b0681e3c36bd73549"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_mart.uasset",
+          "size": 4783,
+          "sha256": "3448d6d2173d73a2120f9506dde2a3f53aec4ef0269d50b26ca81e35084d125c"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_medicals.uasset",
+          "size": 4815,
+          "sha256": "3d69503c1069ae89c45fd7278d44fe12e1abf9651f943cd0f2c1c2a4e0f83ee0"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_opticals.uasset",
+          "size": 4815,
+          "sha256": "953f14c105c541782a62ac541eb80591cb09efd871688685b8bf5a14cf1ae99e"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_sweets.uasset",
+          "size": 4799,
+          "sha256": "d5221e0abaa86a2c971268de4ddcc30a288d327691739bb9f56a226e916e558e"
+        },
+        {
+          "path": "Content/Materials/MI_MC_SolarCell.uasset",
+          "size": 4486,
+          "sha256": "64a31b2038f8fd332818c660fe5f0516b9cc2788b391f8cc987d2e429c681184"
+        },
+        {
+          "path": "Content/Materials/MI_MC_SteelSS.uasset",
+          "size": 4474,
+          "sha256": "3c4d40d169a76fd96e854e487250f2862c4cdf70df61ba81ceb5a01fb9120609"
+        },
+        {
+          "path": "Content/Materials/MI_MC_StoneCladding.uasset",
+          "size": 6154,
+          "sha256": "549793445d83ed827f6a5d4a50676248cd8976abb087631579d937b2ae554f12"
+        },
+        {
+          "path": "Content/Materials/MI_MC_TarpBlue.uasset",
+          "size": 4480,
+          "sha256": "90b85d33f174dfab8c7b028b9b39fb39b8328959867f0f77dd93ff711cfda26f"
+        },
+        {
+          "path": "Content/Materials/MI_MC_TeaGlass.uasset",
+          "size": 3303,
+          "sha256": "0b0d58847fd71b233a40ad774565389854bb8c1cef576bfd4eff5d2bb9f44489"
+        },
+        {
+          "path": "Content/Materials/MI_MC_TileSmall.uasset",
+          "size": 6139,
+          "sha256": "b3bf246510afae205e9b3aaf8728a037ae74698a460a35aa8ccaac7d69943009"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Timber.uasset",
+          "size": 6130,
+          "sha256": "2486c7249a876bb747ea5955d7ab2a8e35a32ac309abe11ed6aa6f5c89cce591"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Tyre.uasset",
+          "size": 4456,
+          "sha256": "52adf7416c30c21722747efc5d5ea1658de0055aad47f5d452686970e3730aca"
+        },
+        {
+          "path": "Content/Materials/MI_MC_WoodDoor.uasset",
+          "size": 6142,
+          "sha256": "c8d643143d93223c6434f16d6397542ec5a8779890e6515e0ebdb5c470064daa"
+        },
+        {
+          "path": "Content/Materials/MI_WT_Black.uasset",
+          "size": 4462,
+          "sha256": "464cd0ee8ed766ed0b9d71d60cf1f8c488a9c27120765a4183db79fbb01e946c"
+        },
+        {
+          "path": "Content/Materials/MI_WT_BlackDusty.uasset",
+          "size": 4492,
+          "sha256": "b09f6faf167430ac330e43ac44866059c150516a0c2508c5979c5b6e0aefc8e1"
+        },
+        {
+          "path": "Content/Materials/MI_WT_Blue.uasset",
+          "size": 4456,
+          "sha256": "32cd317311094d4fa367c2fd446d5fb4fe781957508e4562de5e1d05a2238b06"
+        },
+        {
+          "path": "Content/Materials/MI_WT_Cream.uasset",
+          "size": 4462,
+          "sha256": "9fdaec2993e0f1564046809bf20bed46902869342c10c4a90948a53b527a950b"
+        },
+        {
+          "path": "Content/Materials/MI_WT_Green.uasset",
+          "size": 4462,
+          "sha256": "e94184e9459940d70cb59d43cd3721a9b8c7f8232ef5f276c5d41836814d0b43"
+        },
+        {
+          "path": "Content/Materials/MI_WT_Yellow.uasset",
+          "size": 4468,
+          "sha256": "9c5dfc881363a4e4e27c9cc128e9d1f347fb54980c096ac527c12ee2fd856fb7"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Awning_FabricSolid.uasset",
+          "size": 18512,
+          "sha256": "fa3c3c05171ec31daedd896eda322d8c99bdb9b1115f24cb569ff85e12be6f65"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Awning_MetalSheet.uasset",
+          "size": 20245,
+          "sha256": "ccb311d9aac028b109802296b57b691a489dcfcad91c37cbfe988fc3b08c6cc6"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Awning_Polycarbonate.uasset",
+          "size": 29376,
+          "sha256": "59e93e89756d81dd8b4245bfba2470573889f5f952cbc5f54b590f9f69613477"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Awning_Retractable.uasset",
+          "size": 33904,
+          "sha256": "b487ae3dbc20fea1cdee90cab72b630ba358ca7d088ffee63cc673593e6cdb5b"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Balcony_Enclosed.uasset",
+          "size": 36784,
+          "sha256": "8ba83e201fb8c24690ec5a44ad00be8b4c673f7272d83404b87f1609741ecc4b"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Balcony_GlassRailing.uasset",
+          "size": 30303,
+          "sha256": "b7178850763c8ee325c549ee5ae9dc3cab62e7fef580a26d07f32ded676505b7"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Balcony_GrillCage.uasset",
+          "size": 36482,
+          "sha256": "aa49044b773be4c5fb79a8b9a59ede7f930b0e69e93383b1bd93e80a2e173740"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Balcony_MSRailing.uasset",
+          "size": 32739,
+          "sha256": "32e7227bc913628d0345631fdacb24ae1d8170135e889661ed5f62e032a0f263"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Balcony_RCC.uasset",
+          "size": 47586,
+          "sha256": "a9bd2122e1eb27d380219bdfdb4c5606f66a57a8f4e52fb0a552a4a9a13f0146"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Balcony_SSRailing.uasset",
+          "size": 30117,
+          "sha256": "33332e1495701b736505844bdf25f181dd3b585773e7bf7d69714c1209d2942b"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Base_Plinth_4m.uasset",
+          "size": 28895,
+          "sha256": "dedb2e997c54c26b43af6104c526cb63a2827774be0d1e50397128ad3ef2cb02"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Beam_4m.uasset",
+          "size": 25746,
+          "sha256": "8be65eb8bf350812b507a0b2e32d1176b1fefa5763a3d7a2c713b59d4f0190dd"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Canopy_FlatMS.uasset",
+          "size": 16469,
+          "sha256": "89fb1474ccaf1bb06b2efaa797fca5f90d1259a7c149a2e55a5d33199349d99d"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Column_300.uasset",
+          "size": 33796,
+          "sha256": "0d8b0d45a757d1a26a094269cfd7179696def3ab7b2cc35febbe5756fe71a281"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_grime_paan.uasset",
+          "size": 13401,
+          "sha256": "62bbead7492e6fa8dd0d992406a0ae4703ec0c48d5c45859f55398388f32e5d3"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_grime_rust_streaks.uasset",
+          "size": 13504,
+          "sha256": "f7a2eda6096e9ad8d67944ba17f816c23fcab1ccfdef3c955bd892d41d5dd338"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_grime_wall_base.uasset",
+          "size": 13468,
+          "sha256": "ee9f088cfe0b07866c47867f1e90a76706aa610fe6eb0aaa73bcad2cdaedeccd"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_grime_window_streaks.uasset",
+          "size": 13532,
+          "sha256": "d914161b6b6f60b1510f6a40fc95e73f2fa416fd149e37ff45e3cf2d261750fb"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_plate_bbmp.uasset",
+          "size": 13404,
+          "sha256": "f7167ecf538e352d729cebae52c4947b60c53e22dbddf4c9a879d06d10f74b76"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_plate_bescom.uasset",
+          "size": 13426,
+          "sha256": "324d21b09261f03c957cf95335654ae3175629167d5510991debfc9cb30f13ac"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_plate_bwssb.uasset",
+          "size": 13413,
+          "sha256": "25c40c54388e3dc83ebac1e35429baef1c04acffd435da98e95de5de2af6eb8f"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_plate_door.uasset",
+          "size": 13404,
+          "sha256": "7a6a2d89e3c99b6299617e7cc1e0afb32f5efa3887c5d2bae4806979bb14a814"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_poster_film.uasset",
+          "size": 13417,
+          "sha256": "85adc36a1a5a26a19da865b3c7bb7866c555ec4fd9c2f0f13271461a492c0605"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_poster_job.uasset",
+          "size": 13404,
+          "sha256": "7304178317bd2ca55272c5cac651b14b12fb29d7350cc526a6f0aecb8487ab57"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_poster_rent.uasset",
+          "size": 13417,
+          "sha256": "fda905ddf019b69ad778a82d6c6e6e501ddeca40c64c83c3d82495d5ce196a12"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_poster_tuition.uasset",
+          "size": 13455,
+          "sha256": "9563b37a4e141c7d71826d34145d52cb4985560130e8f254dc4ba75e70be97ff"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_poster_wall.uasset",
+          "size": 13416,
+          "sha256": "5dbd2b9e9b209fa6e2fd280d0ecf829c6b0f6e8f30cd8b9686bb9cafeb639cf9"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_poster_yoga.uasset",
+          "size": 13417,
+          "sha256": "cb8c03243c5d8adb6a5f53f1c408a4b79a73716e828086a9adb1ee75b09cf83d"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_wall_nobills.uasset",
+          "size": 13431,
+          "sha256": "ca70b13670f6ca64458dc59f5587eb186a71b394d6de9afa022a36d74ef15f2a"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_wall_nogarbage.uasset",
+          "size": 13457,
+          "sha256": "b0326d74563e5c40697ca9d9f42bf3e2b495fdcc50e86d54cc4b2d5f40a58e9f"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_wall_noparking.uasset",
+          "size": 13457,
+          "sha256": "a508b59217d18a1b8694ef12035833016116c51b067a7f330b690fc6c8005d99"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Decal_wallart_namma.uasset",
+          "size": 13442,
+          "sha256": "af02eebfcd984975f85e7bbcbf5c9081a3b053041ada354523ee4fa9232690d1"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Door_Glass.uasset",
+          "size": 16871,
+          "sha256": "c5f51a2abe46522a58f162f34298f47497734181dde9b11c893219231dd4e456"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Door_Metal.uasset",
+          "size": 31077,
+          "sha256": "86c4f452ef8c6f6361921252b8f7276d15b4f1417bde4a8493c151cd1db58adc"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Door_Wooden.uasset",
+          "size": 37662,
+          "sha256": "1b30c5e46c2b891083bdd269f88d86d6c2d643d90b2623d4183f1902ba28c2ab"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Facade_ACP.uasset",
+          "size": 64821,
+          "sha256": "47b2283a6a47d6ae1c290e41d7267aaef72b06f67be0cc6a1a67332e5984d915"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Facade_BrickExposed.uasset",
+          "size": 24108,
+          "sha256": "0b65f3b1792d8a8e9b23aeab9f511ac86de3e7ff649b74f2f4348ec1746fa503"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Facade_GlassCurtain.uasset",
+          "size": 18954,
+          "sha256": "9bf5e9de1922046b6192d52f9f07f67232956243e3c88c3373af680139bd1a65"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Facade_Jali.uasset",
+          "size": 132866,
+          "sha256": "15b17b9254f955a0f36c1c1307106ab5c99f1e57ae7b9ebeaed7ce0c366d22bb"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Facade_PlasterBrokenBrick.uasset",
+          "size": 24198,
+          "sha256": "8a5735f7537ae8e256b976d639c6840de2a60a395dddd3bfd38787f0be221537"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Facade_Plaster_Blue.uasset",
+          "size": 24075,
+          "sha256": "a04d97c22469c1e623795eca91fcfae32cd3dc948beeb83d37d74040448b9afe"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Facade_Plaster_Green.uasset",
+          "size": 24087,
+          "sha256": "8795cd06f3c9857bd8e6f6a523c5926e2560e3cfc7284c84ea28d29fb98efc50"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Facade_Plaster_OffWhite.uasset",
+          "size": 24126,
+          "sha256": "7d1f6945a4dc74919c982b9bcef2c18d630ed073a6281b26ec48b18dc295cf14"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Facade_Plaster_Yellow.uasset",
+          "size": 24100,
+          "sha256": "886b8bc3763f31ebdc88c5d70e38edf8fd7c00439b9035fce9cc1a3f1865de04"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Facade_StoneCladding.uasset",
+          "size": 23866,
+          "sha256": "15798469674f04507d841f0ff3d7c3ad1289bceb6aff55a79e3a6d9ae298e6da"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Facade_TexturedRough.uasset",
+          "size": 59174,
+          "sha256": "d4147355f7111baee0ef2855114a4d2e8c9ffa521607b822b24beccd73179013"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Facade_TileSmall.uasset",
+          "size": 24082,
+          "sha256": "98bd51d7bcd3dea0e8e29d071cbd2f70eb2bbdbff8e782326a96d5c429ad5c73"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Facade_VerticalFins.uasset",
+          "size": 43028,
+          "sha256": "2f3702bb8d260d67c4a55ef74c69de88f45e2935e16e520d7f7f47e72c7648a7"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_FloorSlab_4x6.uasset",
+          "size": 29121,
+          "sha256": "04584924e4b3567cc62ed6aea8384a530b245a11fe6cdf3c62ac611e81cfa4c0"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_LiftShaft.uasset",
+          "size": 54918,
+          "sha256": "b65b39417316dee44ffc1de57f245d7dd4b0a33f31f38c74b5f8a52d5c579461"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Parapet_4m.uasset",
+          "size": 30683,
+          "sha256": "c5a344e7a65255ab4b18f69f33066f1f3fc961b560281ee67940b7fcbda8b90e"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Prop_BBMPBarricade.uasset",
+          "size": 17455,
+          "sha256": "eb213e4a90746c51e8c5e52bdf26d34e6e3d27b0bd3a6224d54c26a939c98508"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Prop_BenchPublic.uasset",
+          "size": 28803,
+          "sha256": "a5cb3e15a3291a076b145794a860123afc68f9baedc0d5b276326b736a6e0b4f"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Prop_BollardSteel.uasset",
+          "size": 17670,
+          "sha256": "f05e9e8749a3cab373347e68601ecf265afab33bef47c19807337cfb7c26eebd"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Prop_CycleStand.uasset",
+          "size": 39386,
+          "sha256": "a1c67a07ad13fa9cdd60e64b622b33ca542e3989dd347ba32626c5d77ebc2f35"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Prop_DustbinSegregated.uasset",
+          "size": 21503,
+          "sha256": "5375064340e193d5fc7e79d0bdcfeaa53fc11a0896ffdce043d78ebf48505881"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Prop_TrafficCone.uasset",
+          "size": 20202,
+          "sha256": "38de9e5fee92bfa7a8db211ce1a6dbc00db90484896fa574b04c9aaafb78b335"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Roof_DishAntenna.uasset",
+          "size": 21451,
+          "sha256": "58c2efd9268cd2bb1353620c0186972469935e5430f547fd43e5f0d6817b3b64"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Roof_ParapetGrill.uasset",
+          "size": 32240,
+          "sha256": "332460722f80dc6c19e5ecb720ad1823c132f505502ee933d89bc5fa7008166a"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Roof_Pergola.uasset",
+          "size": 19115,
+          "sha256": "7d849d905ee9901bea316296fd2f9750852f3ab68b2cf345db1e513427304607"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Roof_ServiceRoom.uasset",
+          "size": 95579,
+          "sha256": "61f3b0fd247870c8f7e4826c07723ea2d999e1f1f36c02c40bac18417dd01185"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Roof_SolarPanel.uasset",
+          "size": 20146,
+          "sha256": "d756f9d99e9d64f3fe1476041911f7e80dfcb8dfba2436b04656325820bd5b86"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Roof_VentPipe.uasset",
+          "size": 17763,
+          "sha256": "f63e6a822e4039d3db18ee15a148e0e2b18e7445101161f4a9a3a1852d694efe"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Sign_Board_bakery.uasset",
+          "size": 15057,
+          "sha256": "e60b8baef953b5b780f9b29537538349023c9a4aa6533dcbf3d9866e0c322b98"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Sign_Board_darshini.uasset",
+          "size": 15084,
+          "sha256": "b17398eb18dde1d80451a1a7d92f23299f044d4eaf2f454a58928bffc1a6716c"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Sign_Board_hardware.uasset",
+          "size": 15084,
+          "sha256": "8a4850c066cf69e78adc31c2cbb3e29ba6c9ba94780f681cdf1172953118b37b"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Sign_Board_sweets.uasset",
+          "size": 15057,
+          "sha256": "47a4ee30defd1f3a8e824ff3b865eac5cd8c1f72dd12918e4eb3d88edc01c6d1"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Sign_BoxLED.uasset",
+          "size": 18820,
+          "sha256": "f983588002623683509165028af8f74daabbf10708ec244d86ab3700d2e0a293"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Sign_Hanging.uasset",
+          "size": 18432,
+          "sha256": "b968495caff5ed0f0bfbae31d4199c13c15b54dafb32238549d9213c5042a5b7"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Sign_LEDScreen.uasset",
+          "size": 15216,
+          "sha256": "049af938ca58c2fbc22886a09ec57db29d3c5dc1bcda7b9c40b437efe98aa5fa"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Sign_Pylon.uasset",
+          "size": 25073,
+          "sha256": "a3bcffb5f4d42c1ed4978624d9248c6d31c30604d7af595453ed6e5c7d050953"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Staircase_DogLeg.uasset",
+          "size": 33256,
+          "sha256": "84225599a9a3514cd8d2c9e7c80aca3e223f772ef9a83b51de4dfb4e2fa45009"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Vendor_FlowerStall.uasset",
+          "size": 200510,
+          "sha256": "d84dbf0eec6c5003907595456841d5da8f2b9a81ab4a1dd315620ba8eec89bb1"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Vendor_FruitCart.uasset",
+          "size": 156929,
+          "sha256": "da6b5866bc9b2635cb9fa9028f41f13afd95a157c66b256b148bd03cf1d25c74"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Vendor_TeaStall.uasset",
+          "size": 39001,
+          "sha256": "2036c2233b2f370480e23f34a3280cedd5b7014660fed9dabd7297cad696c0cb"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Vendor_TenderCoconut.uasset",
+          "size": 85205,
+          "sha256": "d4c74e6d82622eda4bde3797a906ee6bc85c240673b0590eb6f415c050779226"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Vendor_Umbrella.uasset",
+          "size": 22550,
+          "sha256": "5a38b294989f27b9b3a480af10fe485e723e6b213760cdb2c92d858731448eb9"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Wall_BalconyDoor_4m.uasset",
+          "size": 94033,
+          "sha256": "ce3ca65b05737516aee240b80af1fe3b231efd34f61a05a8d42146281ad72d3f"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Wall_Door_4m.uasset",
+          "size": 68480,
+          "sha256": "e632599491eb2a6846b61bdf6c292f37ab12bf179fa89b7c9fb4b7fac0219095"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Wall_Plain_4m.uasset",
+          "size": 24443,
+          "sha256": "cf6763ea5ea798ee0a4359ef3e8b654184a39079cd68fa02db6e2530b9f0bb9f"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Wall_Window_4m.uasset",
+          "size": 101796,
+          "sha256": "944146fad21cbf324fd627e0419931dda0cf955c7b81136c0fb3f9ffb9f314d9"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Window_Casement.uasset",
+          "size": 29788,
+          "sha256": "438f7525c68f85fbf066b42e6fb44d4548d5a6cd9b0680a161e577fe42de648c"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Window_Fixed.uasset",
+          "size": 27048,
+          "sha256": "cce6d40d459e1d3aae247ac27e554148aac73e54433f7dee929caa5783cda157"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Window_Grill.uasset",
+          "size": 30118,
+          "sha256": "b9675c83ff7f319e30a4720eb748b75c8f7d0f25cba2d3d36d415c3b7c5c2921"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Window_Louver.uasset",
+          "size": 28446,
+          "sha256": "7579ff9f9402b8d9a34cf9a509681018e6df01fc987a8affce6304e03758528d"
+        },
+        {
+          "path": "Content/Meshes/SM_MC_Window_Sliding.uasset",
+          "size": 29463,
+          "sha256": "e6fa24b63896942bc5a84f31c501669da4e1569e3624dd70a6a6d06dcf1e4336"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_1000L_Black.uasset",
+          "size": 1054612,
+          "sha256": "77c665a6190e8da8066d89b43b743297359c72391e9e9bd6dccd15d2c262fc8b"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_1000L_BlackDusty.uasset",
+          "size": 1054696,
+          "sha256": "43966175944a321b658f2379c736538a5a03f2afda02155c099fc0959df2306b"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_1000L_Blue.uasset",
+          "size": 1054618,
+          "sha256": "1a7e9d5d00f938660596bce6c097cb5e09a88dac079121de81e62032ed4b889c"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_1000L_Cream.uasset",
+          "size": 1054631,
+          "sha256": "a4be9597f2d17796ef17b83391404a45727f29eea79e1fba1c1dc58d7993b0fd"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_1000L_Green.uasset",
+          "size": 1052459,
+          "sha256": "acc0b41faea44308197534fb4e5fbad9c3334e5f53721d879d8d0c0969d046db"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_1000L_Yellow.uasset",
+          "size": 1052472,
+          "sha256": "fc1af75175289345c38f9a964be330897f223113b5afdc183a58ff532c5105ab"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_2000L_Black.uasset",
+          "size": 1054612,
+          "sha256": "9a3fcdd78ff36a08373ace8f8aed1cfc04b7878d3226b34c3c1a4851cc0d00a9"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_2000L_BlackDusty.uasset",
+          "size": 1054696,
+          "sha256": "dd476a61117938307d40ba18fa7e1b0fe1926acb73da9424171ede3e51059ca1"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_2000L_Blue.uasset",
+          "size": 1054618,
+          "sha256": "00abb29bf984fa70c92f67918c9204adc71ec540494ceb56b5e00652eee40fa1"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_2000L_Cream.uasset",
+          "size": 1054631,
+          "sha256": "0062eebf96e26e8267b65e1e76a7299e19ac7262caf342ebcd4166037be0c286"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_2000L_Green.uasset",
+          "size": 1052462,
+          "sha256": "86ae4b7f76cf249b63870cf92c3bbee42f38d6c2b328526f4c7554e9ca45c09a"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_2000L_Yellow.uasset",
+          "size": 1052475,
+          "sha256": "625c772e6db5246cfd79340382ed0472222a20cbc4278b64fa953baed160ed70"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_500L_Black.uasset",
+          "size": 1054893,
+          "sha256": "386f9cfcde6c6cd082be3f4e970b0b7fd49a7249daf30b304f966860fd3ae772"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_500L_BlackDusty.uasset",
+          "size": 1052937,
+          "sha256": "5b623acad797f2c86e5b5d4cb8847d982294472466244141bf8f41c349770ae6"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_500L_Blue.uasset",
+          "size": 1052816,
+          "sha256": "44dfb5f7fd1269c8418f2c324fb97168916fe81459693b5bb529ee8742fa0ebe"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_500L_Cream.uasset",
+          "size": 1052770,
+          "sha256": "dd666a361cb11677717bcdaa319fa09d97369d1339c22fd2d3c661516a29f59d"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_500L_Green.uasset",
+          "size": 1052828,
+          "sha256": "1a34cf92b0e5c57328a3d90e6d2884b829becb5021fe364a4140bd0e05395c27"
+        },
+        {
+          "path": "Content/Meshes/SM_WT_WaterTank_500L_Yellow.uasset",
+          "size": 1052943,
+          "sha256": "6292ed0cc6bef5b1e2e16b6adbe8fe7b3025dc769db452fdf405ac77f860fce8"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_grime_paan.uasset",
+          "size": 94700,
+          "sha256": "4f7dc56eb432e8406f88af71adf88856111a606b4890450ef0ca0bffd73bfe28"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_grime_rust_streaks.uasset",
+          "size": 60009,
+          "sha256": "5ead1ee4e2c6d7781521121e2b7ce5eb5c3b89dc5516d961299645fd30cfac92"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_grime_wall_base.uasset",
+          "size": 371438,
+          "sha256": "81c728c3a4ac62db53318142f0bff1bdf7339c36a957fcaf2958f882f7448a68"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_grime_window_streaks.uasset",
+          "size": 73438,
+          "sha256": "5d08d561899a9487f9a997161d14ade737b31a819fb3f42b08dba4f5e8daa3b1"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_plate_bbmp.uasset",
+          "size": 29681,
+          "sha256": "02524da03aed97cbd5ef97409c85daa4a8736ee93ef3469ce7e67e0ad125e3ad"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_plate_bescom.uasset",
+          "size": 27104,
+          "sha256": "42d1a3f3ee5280b8dee56f21419c1ab45e83a43b931fbee9eeb522a88ccde269"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_plate_bwssb.uasset",
+          "size": 29088,
+          "sha256": "e4132b2a91db79f674562af27eabe1249de63efad8dd8b4f43fe92ed21131446"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_plate_door.uasset",
+          "size": 30317,
+          "sha256": "1bafc2157c7b3e1b7c4edcbc0d39bbdddbbd5572942afcadeb912950e3ccaaea"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_poster_film.uasset",
+          "size": 67809,
+          "sha256": "ade3eb5aa16c463ad86cd39d6ad2ad107cd03d27f2f1a6efe9bdf62e3eecd7ec"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_poster_job.uasset",
+          "size": 65384,
+          "sha256": "55d411198b55d098a2cce25bcad3153a60b9e794e0931823f492f5f5c6985e18"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_poster_rent.uasset",
+          "size": 62525,
+          "sha256": "62976ce8236c26c1d17f2628ce14c17b0cdcdc5b6deec5e13a3aa1eba890d5ef"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_poster_tuition.uasset",
+          "size": 70067,
+          "sha256": "1bd75ba4a8cdbbfedb17d3cd91545a08bf5854d0377afc004c335dcfddcaf60c"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_poster_wall.uasset",
+          "size": 359974,
+          "sha256": "5d86adbb3e9e42a9e20c8221cd6d048df2b26cfbc871deafb924d3677e27faff"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_poster_yoga.uasset",
+          "size": 68687,
+          "sha256": "365757ca9b3ac35769d3cb1e6d6b1942ec4088cd9e96d1892e809b76d5a8c75e"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_wall_nobills.uasset",
+          "size": 46447,
+          "sha256": "f89849a206a68fa51021b3a3c608fa282af7343a07db23a80034380983b702be"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_wall_nogarbage.uasset",
+          "size": 42974,
+          "sha256": "3a2204fb143685c60f1506db916a7bc0416aa94fb3cd2969167d74dd5b9b35b0"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_wall_noparking.uasset",
+          "size": 43437,
+          "sha256": "e89bfd48af44a14b430735ef82643b67305633b6bab89fd130263fe7026adf19"
+        },
+        {
+          "path": "Content/Textures/Images/T_DEC_wallart_namma.uasset",
+          "size": 157917,
+          "sha256": "000974535ac009a6625d471d4d7348fe27057e13d764b773182493e4afb999ba"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_bakery.uasset",
+          "size": 38405,
+          "sha256": "9b05e242fa686e71687aaffc6c4b55a018aaa67ccb95f3922fe59a66fe5f38ba"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_cafe.uasset",
+          "size": 43748,
+          "sha256": "89194615618f88daad9ab0c30fef673c57696d9193ef105e68d5b8b6d248a7e7"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_darshini.uasset",
+          "size": 44862,
+          "sha256": "ff2fae054175ac78f2d70d4e032b171f14816dc287b2c4766de0d9a0a73b06d6"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_hardware.uasset",
+          "size": 52802,
+          "sha256": "cad7b6330470089ead0bebf7a6df8536e93c9a517c4997b69b40cd349cc5e62e"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_mart.uasset",
+          "size": 45546,
+          "sha256": "b4a267e8a99c8a64017d193fe81aa6e5404d8d35af353cbde231548ec15ada11"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_medicals.uasset",
+          "size": 40733,
+          "sha256": "30754a918112fd2483073217df2c25cb79e562f35f5fe5bd57d214a07abe1435"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_opticals.uasset",
+          "size": 41449,
+          "sha256": "7730b9a8831cd9f9f4f9b7f9eaef0bd2d84afbb8987950438cffaa3cb4cde857"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_sweets.uasset",
+          "size": 48644,
+          "sha256": "cf96b28facb84787f9771bb85b182a6077c5e60e5c1c61d2337abb5bd7cc89ad"
+        },
+        {
+          "path": "Content/Textures/concrete_wall_008/T_concrete_wall_008_diffuse_2k.uasset",
+          "size": 2677303,
+          "sha256": "9a490057c7fd03bec740137da32c2a9123c6fc5fc4d9acede99141fb714ecb8e"
+        },
+        {
+          "path": "Content/Textures/concrete_wall_008/T_concrete_wall_008_nor_gl_2k.uasset",
+          "size": 2354063,
+          "sha256": "9f5d5ce7793a21bcd0d65aa6e21eb555fb70a4d4e62add8ea4863356eef92c83"
+        },
+        {
+          "path": "Content/Textures/concrete_wall_008/T_concrete_wall_008_rough_2k.uasset",
+          "size": 1469380,
+          "sha256": "89cbd4ed944a704a21913e0eb74c85c93076eff7ab2f02a78ffe61e187a03bb7"
+        },
+        {
+          "path": "Content/Textures/granite_tile/T_granite_tile_diffuse_2k.uasset",
+          "size": 2949760,
+          "sha256": "aedff98a67e1af50eea6ae7ad9e6ecdaaae8de8c846f95de4c17043947579313"
+        },
+        {
+          "path": "Content/Textures/granite_tile/T_granite_tile_nor_gl_2k.uasset",
+          "size": 2497954,
+          "sha256": "7ecf4506985e6e94dccfdf2749a47abd71b419997cdea4d26966cd9caa175dea"
+        },
+        {
+          "path": "Content/Textures/granite_tile/T_granite_tile_rough_2k.uasset",
+          "size": 2748984,
+          "sha256": "ac04304ea7a68da8ba0e885cf92ad5969be70694acbe030374ee0af802032210"
+        },
+        {
+          "path": "Content/Textures/metal_plate_02/T_metal_plate_02_diffuse_2k.uasset",
+          "size": 2615244,
+          "sha256": "06251fef4f152269c529480d28be70791436f117de7ee10e247f181a600bbee7"
+        },
+        {
+          "path": "Content/Textures/metal_plate_02/T_metal_plate_02_nor_gl_2k.uasset",
+          "size": 576489,
+          "sha256": "eea13de20a56266675fb23255881b17be60c9d4cb3eb9312c0a40df76e58c1b2"
+        },
+        {
+          "path": "Content/Textures/metal_plate_02/T_metal_plate_02_rough_2k.uasset",
+          "size": 3829255,
+          "sha256": "ee6587b130da90ae019e3aee5dd8c74677bd487b820b766d3810138dc95285ce"
+        },
+        {
+          "path": "Content/Textures/painted_plaster_wall/T_painted_plaster_wall_diffuse_2k.uasset",
+          "size": 3144163,
+          "sha256": "b064fc7119a1c82bcc11f2f1fc3e8830819e553db208126f357722cecb02cc14"
+        },
+        {
+          "path": "Content/Textures/painted_plaster_wall/T_painted_plaster_wall_nor_gl_2k.uasset",
+          "size": 4059918,
+          "sha256": "cf9ce078a2f9bb142ac485a0f0d4b92ef58f31a1b40f0e95f70eb45cb2db66d3"
+        },
+        {
+          "path": "Content/Textures/painted_plaster_wall/T_painted_plaster_wall_rough_2k.uasset",
+          "size": 1606680,
+          "sha256": "1bc763b2b29a321827ffcc96d68ac12ae4d679919aac6dedbc440d9448304760"
+        },
+        {
+          "path": "Content/Textures/plastered_wall_02/T_plastered_wall_02_diffuse_2k.uasset",
+          "size": 1724130,
+          "sha256": "03704aec77d7196cda40cf21c478aacf6eb4c19832e220cad2ac88e6e5d3c80c"
+        },
+        {
+          "path": "Content/Textures/plastered_wall_02/T_plastered_wall_02_nor_gl_2k.uasset",
+          "size": 3853965,
+          "sha256": "ca360252f8e58f1de8fbcb486f723f779323ecac4f615251d624a8740328b83c"
+        },
+        {
+          "path": "Content/Textures/plastered_wall_02/T_plastered_wall_02_rough_2k.uasset",
+          "size": 823434,
+          "sha256": "f5e224b6b80bf62e728934d513d0c564e6a22a7067b6e1f3abb0bbec98b6c7a2"
+        },
+        {
+          "path": "Content/Textures/red_brick_03/T_red_brick_03_diffuse_2k.uasset",
+          "size": 2980879,
+          "sha256": "b1313180a5758bce71af9295c2e76da1b91b664424a9373a414a50dfe98f1e2c"
+        },
+        {
+          "path": "Content/Textures/red_brick_03/T_red_brick_03_nor_gl_2k.uasset",
+          "size": 3695858,
+          "sha256": "d6b176ed72a82e8f798c2d7117bdf5fae5270c79bfb191bac135b256bd398a88"
+        },
+        {
+          "path": "Content/Textures/red_brick_03/T_red_brick_03_rough_2k.uasset",
+          "size": 1340078,
+          "sha256": "fad91e42d0b01b8fe246f6daa0ae0ab5e95ecc98d274743bdf50155c5890537d"
+        },
+        {
+          "path": "Content/Textures/rough_plaster_brick/T_rough_plaster_brick_diffuse_2k.uasset",
+          "size": 3467385,
+          "sha256": "83f370594596249a5024124fe24570621497d882829a18b8c454628c8f5b17d4"
+        },
+        {
+          "path": "Content/Textures/rough_plaster_brick/T_rough_plaster_brick_nor_gl_2k.uasset",
+          "size": 1790660,
+          "sha256": "7a333cd978c7fbfd44722672c9cfecd23468b9d053d4da7a7635f5851456a3e1"
+        },
+        {
+          "path": "Content/Textures/rough_plaster_brick/T_rough_plaster_brick_rough_2k.uasset",
+          "size": 2696086,
+          "sha256": "3596edfefc178e1512204a35cb240bb30872a611ae6a1889667cd64b927ff3ec"
+        },
+        {
+          "path": "Content/Textures/rusty_metal/T_rusty_metal_diffuse_2k.uasset",
+          "size": 2219694,
+          "sha256": "64f8bfb6b25c9bf099c33b8914fb0bcaae7435d79e1a330c6d3026cea2fa8961"
+        },
+        {
+          "path": "Content/Textures/rusty_metal/T_rusty_metal_nor_gl_2k.uasset",
+          "size": 1749953,
+          "sha256": "784e696ea728b37939ed8829227a021066114ce639b4722081596137f71a0907"
+        },
+        {
+          "path": "Content/Textures/rusty_metal/T_rusty_metal_rough_2k.uasset",
+          "size": 928129,
+          "sha256": "7915036df2d2ffd3430bfbbb9c0fdc0ff48a2657017db5a56e3b87721c49fd56"
+        },
+        {
+          "path": "Content/Textures/stone_tiles_02/T_stone_tiles_02_diffuse_2k.uasset",
+          "size": 3498325,
+          "sha256": "93a0e30e1b2c1b2eed5481b25e4ae31fc9f48770efe8f9d33d3022cae2cf31cc"
+        },
+        {
+          "path": "Content/Textures/stone_tiles_02/T_stone_tiles_02_nor_gl_2k.uasset",
+          "size": 3494263,
+          "sha256": "0c69d475e7d1d806041070be6387eb34214b5002da7f142e392f46c8f08ab78b"
+        },
+        {
+          "path": "Content/Textures/stone_tiles_02/T_stone_tiles_02_rough_2k.uasset",
+          "size": 2262018,
+          "sha256": "bfa913ef65ef2a185a30ea3c0baaa3b6ad4d73943babbe88f86a50d8a695714e"
+        },
+        {
+          "path": "Content/Textures/wood_planks_dirt/T_wood_planks_dirt_diffuse_2k.uasset",
+          "size": 3755865,
+          "sha256": "96e490893a2069cd5886fb0e9a03ea9c3250719dc336fb7a78189d3ec2d3ed12"
+        },
+        {
+          "path": "Content/Textures/wood_planks_dirt/T_wood_planks_dirt_nor_gl_2k.uasset",
+          "size": 2222175,
+          "sha256": "99b8581d1a1128ab625d315e768123a535beabe10196a84474c6ef6006315095"
+        },
+        {
+          "path": "Content/Textures/wood_planks_dirt/T_wood_planks_dirt_rough_2k.uasset",
+          "size": 2191797,
+          "sha256": "2381b1c6270c4998c6f9dd7f2eb4a48429666a0c16c80a613533e09a6fbc1994"
+        },
+        {
+          "path": "Content/Textures/worn_tile_floor/T_worn_tile_floor_diffuse_2k.uasset",
+          "size": 3336105,
+          "sha256": "e482b5b73db9d84b9cc0dc05109ba86f4dc3fa4385c3b1cbbba3440fa17e36f1"
+        },
+        {
+          "path": "Content/Textures/worn_tile_floor/T_worn_tile_floor_nor_gl_2k.uasset",
+          "size": 2679357,
+          "sha256": "b3b937fcecc6c50755ad15f60c58e97dcfafe5312f6eac4c7b59816b653fc299"
+        },
+        {
+          "path": "Content/Textures/worn_tile_floor/T_worn_tile_floor_rough_2k.uasset",
+          "size": 2915823,
+          "sha256": "cf3b1357379acfec2c00ba5041746adb5e1ed688c87149f760293c7711222c32"
+        },
+        {
+          "path": "MCGPack_BlrModular.uplugin",
+          "size": 583,
+          "sha256": "79de976af7fb29a6d2bd171331fce11bc89cb44223122e84eaaf92982826e431"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2010 @@
+{
+  "schema": "maads.pack/1",
+  "id": "maads.blr.neighbourhood",
+  "version": "1.0.0",
+  "min_mcg": "0.1.0",
+  "name": "Bengaluru Neighbourhood & Commercial Library",
+  "changelog": "First release.",
+  "licence": {
+    "id": "MAADS-Original+PolyHaven-CC0+Sketchfab-CC-BY",
+    "redistributable": true
+  },
+  "assets": [
+    "MCG-BLR-NB-001",
+    "MCG-BLR-NB-002",
+    "MCG-BLR-NB-003",
+    "MCG-BLR-NB-004",
+    "MCG-BLR-NB-005",
+    "MCG-BLR-NB-006",
+    "MCG-BLR-NB-007",
+    "MCG-BLR-NB-008",
+    "MCG-BLR-NB-009",
+    "MCG-BLR-NB-010",
+    "MCG-BLR-NB-011",
+    "MCG-BLR-NB-012",
+    "MCG-BLR-NB-013",
+    "MCG-BLR-NB-014",
+    "MCG-BLR-NB-015",
+    "MCG-BLR-NB-016",
+    "MCG-BLR-NB-017",
+    "MCG-BLR-NB-018",
+    "MCG-BLR-NB-019",
+    "MCG-BLR-NB-020",
+    "MCG-BLR-NB-021",
+    "MCG-BLR-NB-022",
+    "MCG-BLR-NB-023",
+    "MCG-BLR-NB-024",
+    "MCG-BLR-NB-025",
+    "MCG-BLR-NB-026",
+    "MCG-BLR-NB-027",
+    "MCG-BLR-NB-028",
+    "MCG-BLR-NB-029",
+    "MCG-BLR-NB-030",
+    "MCG-BLR-NB-031",
+    "MCG-BLR-NB-032",
+    "MCG-BLR-NB-033",
+    "MCG-BLR-NB-034",
+    "MCG-BLR-NB-035",
+    "MCG-BLR-NB-036",
+    "MCG-BLR-NB-037",
+    "MCG-BLR-NB-038",
+    "MCG-BLR-NB-039",
+    "MCG-BLR-NB-040",
+    "MCG-BLR-NB-041",
+    "MCG-BLR-NB-042",
+    "MCG-BLR-NB-043",
+    "MCG-BLR-NB-044",
+    "MCG-BLR-NB-045",
+    "MCG-BLR-NB-046",
+    "MCG-BLR-NB-047",
+    "MCG-BLR-NB-048",
+    "MCG-BLR-NB-049",
+    "MCG-BLR-NB-050",
+    "MCG-BLR-NB-051",
+    "MCG-BLR-NB-052",
+    "MCG-BLR-NB-053",
+    "MCG-BLR-NB-054",
+    "MCG-BLR-NB-055",
+    "MCG-BLR-NB-056",
+    "MCG-BLR-NB-057",
+    "MCG-BLR-NB-058",
+    "MCG-BLR-NB-059",
+    "MCG-BLR-NB-060",
+    "MCG-BLR-NB-061",
+    "MCG-BLR-NB-062",
+    "MCG-BLR-NB-063",
+    "MCG-BLR-NB-064",
+    "MCG-BLR-NB-065",
+    "MCG-BLR-NB-066",
+    "MCG-BLR-NB-067",
+    "MCG-BLR-NB-068",
+    "MCG-BLR-NB-069",
+    "MCG-BLR-NB-070",
+    "MCG-BLR-NB-071",
+    "MCG-BLR-NB-072",
+    "MCG-BLR-NB-073",
+    "MCG-BLR-NB-074",
+    "MCG-BLR-NB-075",
+    "MCG-BLR-NB-076",
+    "MCG-BLR-NB-077",
+    "MCG-BLR-NB-078",
+    "MCG-BLR-NB-079",
+    "MCG-BLR-NB-080",
+    "MCG-BLR-NB-081",
+    "MCG-BLR-NB-082",
+    "MCG-BLR-NB-083",
+    "MCG-BLR-NB-084",
+    "MCG-BLR-NB-085",
+    "MCG-BLR-NB-086",
+    "MCG-BLR-NB-087",
+    "MCG-BLR-NB-088",
+    "MCG-BLR-NB-089",
+    "MCG-BLR-NB-090",
+    "MCG-BLR-NB-091",
+    "MCG-BLR-NB-092",
+    "MCG-BLR-NB-093",
+    "MCG-BLR-NB-094",
+    "MCG-BLR-NB-095",
+    "MCG-BLR-NB-096",
+    "MCG-BLR-NB-097",
+    "MCG-BLR-NB-098"
+  ],
+  "depends": [],
+  "payloads": {
+    "ue5.8": {
+      "mount": "/MCGPack_BlrNeighbourhood",
+      "files": [
+        {
+          "path": "CREDITS.md",
+          "size": 3001,
+          "sha256": "59ec5156d91169a30e56767e16f6a7da84adc9b0e7e68a373411e698cf217e09"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_B4_DETAIL.uasset",
+          "size": 1754,
+          "sha256": "4a48713185dc5afb890d2f20926fa5b38126f38d9c58fd54b0c6865974ff7335"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_B4_FOOD.uasset",
+          "size": 1736,
+          "sha256": "ceb1002ab5d16535ebc6e7ee2d75c97497ec59fbe5e68d88e6f2acc9d1b4e07b"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_B4_ROOF.uasset",
+          "size": 1736,
+          "sha256": "6d04407de4bc91a777cf63768a1220e658663158c1d068101f7b2ca280d217f6"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_B4_SHOP.uasset",
+          "size": 1736,
+          "sha256": "9ce78ee1ab0583a14187f53ffdee32bcfc066ce10937150575f7ee6bb9444295"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_B4_STREET.uasset",
+          "size": 1754,
+          "sha256": "6f776bb03a7cb2e71e4b1bcb14b094b61eddfa199d0bad4f813a8f5c2f5cd4db"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_B4_TYPOLOGY.uasset",
+          "size": 1772,
+          "sha256": "78b8522298315e1c8548940bc570b147657e32b2ba2bf8dbb8bf08cf475c252e"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_B4_URBAN.uasset",
+          "size": 1745,
+          "sha256": "1d7c796f7fd5eb2d9ecda242f52ec11033b8242683f6e7ccda6435e2fe6e11c6"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_B4_VARIATION.uasset",
+          "size": 1781,
+          "sha256": "8d4ecad4bf3a22b8ae58e3c4a98d1548f074ab6a49251ac0c37486daf337ceae"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_P2_ENV.uasset",
+          "size": 1727,
+          "sha256": "981e99e9afa0f9490a2c479ff61ed7e5a6efb8579132945e91321c8654e5477e"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_P2_RESIDENTIAL.uasset",
+          "size": 1799,
+          "sha256": "ab2c2bcf744b6dcb341d6d9388155b7b3d79abfc9f5a999a3f0d987362f79f07"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_P2_SHOP.uasset",
+          "size": 1736,
+          "sha256": "9614444695c2f0d63c3e52d278a51eab7e1974783780b318524efc94e233a751"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_P2_SIGNAGE.uasset",
+          "size": 1763,
+          "sha256": "38f1363b00a458850e4fc788a06fde24750e946ac699a6fb921f1945e4db4f78"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_P2_STREETPROP.uasset",
+          "size": 1790,
+          "sha256": "3bca1e9b7b16e0170d6660a8a60f75c01ad6056cb7431cd68962b484496ed4aa"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_P2_STYLE.uasset",
+          "size": 1745,
+          "sha256": "fc4c02e88f7f3e2211331e617dc3323eca92e88a32a8417aa017306c346ea36f"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_P2_TYPOLOGY.uasset",
+          "size": 1772,
+          "sha256": "4d7d841d0cae126fcfd063e90dbad4dccb0e1212c2ddd25818c20cf81e3f4475"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_P2_UTILITY.uasset",
+          "size": 1763,
+          "sha256": "2e86dcbdace656a137ae551e108c5b80a09cd1aa9a5d0e8d07d259c8509ef2c4"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_Root.uasset",
+          "size": 1578,
+          "sha256": "9b8a84b94c721d7f80cc3d8247df7bf35e9c1ffa5db0b86706de2a43188e6b1e"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_ACCage_MS.uasset",
+          "size": 4163,
+          "sha256": "397e02d92be49a4244a02c523ba993857953d3a289b62c0665753393e8174c14"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_ACDrainPipe.uasset",
+          "size": 4000,
+          "sha256": "16c93b326eea6053419a9776c2b512afec19178d3bdc7b2b48c5a6eba219c8c3"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_ApartmentAboveShops_G4.uasset",
+          "size": 7431,
+          "sha256": "644401040c8021e31a9e5ee1895fe9ab3f3fe82cd7c932048fdd79aa4d0f2957"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_BacklaneUnit.uasset",
+          "size": 4989,
+          "sha256": "43a95a37bd4fc967e47ee2532693b1cc29b42a24f1b09d19f2f76fb9a79a4a0c"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_CableCluster_Pole.uasset",
+          "size": 4177,
+          "sha256": "13404a196311b7c79317686295584ec51f2ecc691a1132d2db9f9bae6722b747"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_ClothesLine_Balcony.uasset",
+          "size": 4293,
+          "sha256": "25cb1e2bd8a7191996da41f85601395b51fad1fbaacc49424922acc47b2f36c6"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_Food_Chaat.uasset",
+          "size": 4735,
+          "sha256": "5b8f686fe08a60e63021a6bf8df426b8bf4b178b5fa268516ea6ea1681f26356"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_Food_Fish.uasset",
+          "size": 4721,
+          "sha256": "f0a4eeafbacd667ed72781ed445c75c526977e141162ba656bcca8725c6da8fb"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_Food_IceCream.uasset",
+          "size": 4785,
+          "sha256": "104a779bf8eeec4e472873fb31cb6de82fc4cb10d217c9ae4baeecde141ba26a"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_Food_Juice.uasset",
+          "size": 4731,
+          "sha256": "01f5c5d89bec49aaf339deb8baa9ede787b60d0db5f0ea38cef51d40dee381fb"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_Food_Meat.uasset",
+          "size": 4721,
+          "sha256": "f63b6f8d00d3279b996e921909030a9c57efee4aa6abbaaa1b3a5e0cb73f232f"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_Food_MilkBooth.uasset",
+          "size": 4799,
+          "sha256": "fd3ff550e8ae9be86a3053f0cb9626030b4d595c2f81c39f23df182d0f90d2ef"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_Grill_FoldingGate.uasset",
+          "size": 3996,
+          "sha256": "f090d8cb9f62f477d0d7441dd7bf0129dceddbbf3940d35815112110bf38e0fd"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_HangingSignBoard.uasset",
+          "size": 4073,
+          "sha256": "14a86ca8e91eca0643598fe0f9100d2084c2602f43fadf1b6a88b643b909f0bf"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_LocalComplex_3Units.uasset",
+          "size": 7201,
+          "sha256": "0b9149b570cf1b40a65bf7ec8b570f392de814bb979123cc62bb6b4808d946bf"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_MeterBank_BESCOM.uasset",
+          "size": 4163,
+          "sha256": "f2383a240a92e19f0cda1a20b94f288118a7e4b2dafbe8f64db8dcd5c6689452"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_MixedUse_G3.uasset",
+          "size": 7193,
+          "sha256": "49bd14dc7528c622b5578917ea49316b602edeb47828e9188b1e3009ae3a5c82"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_NarrowPlot_4m.uasset",
+          "size": 6925,
+          "sha256": "ae82a07439297de6f9f0dbd236f137ad3d32f3b4f0e33e97b828ebecee161d37"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_NewspaperStand.uasset",
+          "size": 5143,
+          "sha256": "9edbffb5830d491c6bbf0ec6bdaf8207fa50717fc507d0502f46758be59f28b0"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_NoticeBoard_Society.uasset",
+          "size": 4203,
+          "sha256": "fe5a10ee998d393ef046710be474875f6d489b3511555d622dda8795824250fc"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_OldHouseShop_Tiled.uasset",
+          "size": 5986,
+          "sha256": "c0959dfd39be5cb67628de02f6eb765bbada7225e999656491d4bf4733b71f2a"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_PGBuilding.uasset",
+          "size": 6987,
+          "sha256": "3e4a887879ad08e8135f93b89ee8dc0524472b0e4eb8f868a2475573a0bdbbb3"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_RCCHouse_2000s.uasset",
+          "size": 5654,
+          "sha256": "f8577fbbf5f63731d7e72fe38a31abdfe2b5cfb49a1163d9bdef49814cb14aeb"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_ServiceShed_MSSheet.uasset",
+          "size": 4108,
+          "sha256": "5029cf65d64498bb2af97c8b1b8386c01906ccf617a0c899de0248904508945e"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_ShopResidence_G1.uasset",
+          "size": 6677,
+          "sha256": "e7a89e91569ba8336b85effcda750982d4d4c2455632fe9d52dacdb81069a516"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_ShopResidence_G2.uasset",
+          "size": 7156,
+          "sha256": "56e15bf0191e31839e4f41f00893f62ff67d4b58a35b5b357a6ab6748fe227a1"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_Shop_Laundry.uasset",
+          "size": 5126,
+          "sha256": "8366ddba7374b0cbd6ed1ddbf9a296185e2c433c53a4b441b48be4537b7ccc5c"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_Shop_MobileRepair.uasset",
+          "size": 4831,
+          "sha256": "b33364e73ca58be937b1c0d828da174d559322908c54389d4b78d20dc89aedee"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_Shop_PhotoStudio.uasset",
+          "size": 4809,
+          "sha256": "50f236898403f631955e988c8387dd1846ef598885eb45efedd0ad90cd398689"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_Shop_Stationery.uasset",
+          "size": 5441,
+          "sha256": "8edc5473ac8eceec2648305f99c97c067fb6506c3f833d608284f59fbcf5ec14"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_Shop_Tailor.uasset",
+          "size": 4934,
+          "sha256": "bd23e2160ac0ed8d4576d874166e1bfa261b0be94dfba2f184b27ec386d1004e"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_Shop_Xerox.uasset",
+          "size": 4740,
+          "sha256": "433977791a4d44c749952163040c5db8abc7f65203b039ccbcf81e67ae355c3d"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_SmallCommercial_G2.uasset",
+          "size": 7286,
+          "sha256": "1485f3cf43297c8caf5b74cfed17d00a7fcd87e161a9b4b6174ee9d12979e792"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_StandaloneShop.uasset",
+          "size": 5464,
+          "sha256": "88d9095814c81cbd21a4c62c209696a9642cc95443916c728d83fd8d5a20f634"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_StoneSteps.uasset",
+          "size": 3907,
+          "sha256": "fe1a8cb7d921272c40f6c5f94eb9b1fa070504b2631d39e246a531e95adebce5"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_TinAwning_Extension.uasset",
+          "size": 4117,
+          "sha256": "f4bf9c1080de1b3c15de22b85b524b460f98f0292046313bc452588e782483f1"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_UtilityArea_Washing.uasset",
+          "size": 4574,
+          "sha256": "0cabd59cb2bdfd8e1d9456b0f2eef8886e61488722ca07f2feebaf76dec21703"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_WaterTank_1000L.uasset",
+          "size": 4050,
+          "sha256": "33b88cd7ae67c52a2e72eaf9f199837172593abaabc63ae6969a586fc08148c8"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_WaterTank_2000L.uasset",
+          "size": 4050,
+          "sha256": "ce5e93112f4c66e13f9526207a22cf3cfbc19f4bfef1f4b7b5081c784099d7f6"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_WaterTank_500L.uasset",
+          "size": 4037,
+          "sha256": "f762f9e45feecdf7fbe9562ddf349a10ab5bad19da45f59a0791f3b2ef4bffa3"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_B4_WideFront_12m.uasset",
+          "size": 7315,
+          "sha256": "ac72df37426fb819c50222112ee1d729a7cb9575d4145f3d35150351922db2a3"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_AKhataHouse_G1.uasset",
+          "size": 5664,
+          "sha256": "6c3a98306da93b38025a7dc2e7c718816e4379e34aff8f67760be5de37f325ba"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Apartment_G3.uasset",
+          "size": 5730,
+          "sha256": "94259a20fa649f83c6d85afef911330863379a1058141ca60d26b11c862402bb"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_AutoStandShelter.uasset",
+          "size": 4290,
+          "sha256": "a8fdac9042618e9b7a5fa193f852a5263424297af72c506f6449c507cbbc01a2"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_BESCOMTransformer.uasset",
+          "size": 4570,
+          "sha256": "c475ffb8fc667344fe164cad4a4e7cb01e69137f02821d14b36208d13672e09e"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_BMTCBusStop.uasset",
+          "size": 4319,
+          "sha256": "4cc5e4264de1b23b68fe664789185206cf7f763a9a357eae7c5fcb66a84c3927"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Bollard.uasset",
+          "size": 3947,
+          "sha256": "a17ae85f9fa97e7a81bd2c8872a83c64b5d75c22cdf12443a612dd02f0bd5289"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Boundary_GrillOnWall.uasset",
+          "size": 4121,
+          "sha256": "53d92086ad18d69824636fa1a23d6743ababf50f46395fcd5b7308f8a1ea1581"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_CableTray_Wall.uasset",
+          "size": 4055,
+          "sha256": "87d364a1fd63b19ca8f0fc144be01a86d38f47effbac0ce0ed41510cb32ae368"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_CommercialBlock_G3.uasset",
+          "size": 5642,
+          "sha256": "a46ef108fde7026258e38f82557b8a4f96830456806f51fe69e2462f5a36417d"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_CompactApartment_G6.uasset",
+          "size": 5826,
+          "sha256": "57481e0f0052f3fea2c2ec41e3356b5c98e0e769b1f1e3d4184e0ae595ae5565"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_CompactIT_G6.uasset",
+          "size": 5468,
+          "sha256": "0e2b7a54798acd6d84bb2d1128b9a22df518ca60153f8ba9f49847efb61e5c94"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_CompoundWall_4m.uasset",
+          "size": 4054,
+          "sha256": "f5bee668198c8b875684531807bfd9ef9d8f4ad02a7d6cb6dd19ce2a801deedc"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_CycleStand.uasset",
+          "size": 3893,
+          "sha256": "ee3b3856d2edd519f09b3a100a7c86d3f4fa7ed7e59316d17aea6b1c6210c1f5"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_DGGenerator.uasset",
+          "size": 4119,
+          "sha256": "daa1b6451cc49f5c1b26a649e4878e57fe37d5463109e4d7de677c7dceb4eb57"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_DrainGrate.uasset",
+          "size": 4003,
+          "sha256": "f8dd8b77789e9924b90ce0386be0d9b84fadda704f17db4f78aa16540821e2af"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_ElectricPanel.uasset",
+          "size": 4142,
+          "sha256": "99833549a99f8107d70a1a854c38dda043b26e0251cf4588bf0d938cdc0c683c"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_EntryGate_MS.uasset",
+          "size": 4107,
+          "sha256": "3fca583e7e1e1fe0c2f2237775588f4f22d583e0781d1195f2af79b6fbc16d24"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_GatedApartment_Block.uasset",
+          "size": 6026,
+          "sha256": "e2eb5c8545c2425d916821241ee1d684446fda4a591c3d96b9b5d942249d3de6"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_GlassCommercial_G5.uasset",
+          "size": 5642,
+          "sha256": "86785c4a4853b9d7790c53ee191620ed124a717255456b9627272a259ceeaaba"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_IndependentShop_G1.uasset",
+          "size": 6798,
+          "sha256": "bcf0e5a7c6e963785419ca2ae637a6ece69c8fe53502605a9a03069b583c4dde"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_JunctionBox.uasset",
+          "size": 3924,
+          "sha256": "fbcfcad6470999d5970b8f7f70dfeb57469404a5354904bc73f717d9670b409e"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Manhole.uasset",
+          "size": 3960,
+          "sha256": "036562f97e1ee4ea7bf4e2094931feab0819e6dd8e795e79770d9b208d534d65"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_MetroFeederStop.uasset",
+          "size": 4369,
+          "sha256": "51576adc03ed21392484591f4a9875100da49cc344ab4ef0284c87027bd1abe7"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_MixedUse_G2.uasset",
+          "size": 7099,
+          "sha256": "b9b785e0678dc66bb404969326079bfa76418180402030eb68cb0e134f33d762"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_NewspaperStand.uasset",
+          "size": 4713,
+          "sha256": "2d76bcf7ade3d3ce34e7744ed36d02f9bc8420ebfdfd4c6185fbe9a5d838718b"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_OfficeRetail_G4.uasset",
+          "size": 5501,
+          "sha256": "af9e1034b0cab823fa1c26c4321f154bff0b2a583b60b6aa73dfb84707c4f243"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_PGBuilding.uasset",
+          "size": 6991,
+          "sha256": "c21da4e7030ddc5af6b745fd6faa0ad87d90c8fa4d06457d437d0dce79d2b3ee"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_PedestrianRailing.uasset",
+          "size": 3987,
+          "sha256": "2afaad6f164f1ea85bf3e533f441376667c485afd2b3e5c466159ea0c1718c92"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Seating_Concrete.uasset",
+          "size": 3969,
+          "sha256": "312d308b0ec7fb12d66d5cc5a51f46e10373774562c80a1c248a8e6bcf280fd6"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_AutoParts.uasset",
+          "size": 4796,
+          "sha256": "bbbf07229deddca10b58ff4ed3e4f032c64cbd5ccc71fcde43690ea7acfa5ccd"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_Bakery.uasset",
+          "size": 4746,
+          "sha256": "636f3ea4eafb94f8f8704ff073e64eb87a4c6c28878703c559d849d598ce728e"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_Books.uasset",
+          "size": 5371,
+          "sha256": "57d8b4a88c9f95131a07d8347c473e98f2fddfc15ef84cc059e7820ae9ee0be8"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_Cafe.uasset",
+          "size": 4721,
+          "sha256": "5bbd6de2eb3075deccfbdc30b808a017dfb989f1ba0db24c5daa9e8dc3ce4df7"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_CloudKitchen.uasset",
+          "size": 4833,
+          "sha256": "b087bf45d32a5d15c2e460d3664381e4fa22a9918ad6623e6c6cc30a94383913"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_Darshini.uasset",
+          "size": 4772,
+          "sha256": "92e8162f4859160446a2319d854f669e5b856060e44c05902353577db0b870ca"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_Electronics.uasset",
+          "size": 4815,
+          "sha256": "277015825835d22157d3a6b94a9574a28b6963c5ba48a519dbe66f5338e94014"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_Hardware.uasset",
+          "size": 5326,
+          "sha256": "2a84cf355219b824a7c8bf07f9c365a8fcca7c421b058077c1a322c0fa88330c"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_PetVet.uasset",
+          "size": 4750,
+          "sha256": "2f0914229e0b7d7f27e780023c831a622042c11a8166bebc59e590d5449307be"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_Pharmacy.uasset",
+          "size": 5326,
+          "sha256": "44ad48ea84ea5d194f61034755d871cd5df47ba254c7f42ac7c673e2d15ad697"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_Salon.uasset",
+          "size": 4731,
+          "sha256": "fc24153a586f099a267443cc30697557d2937113d05a0d46433866737f869cdc"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_Sports.uasset",
+          "size": 5385,
+          "sha256": "6e7f77b19bea34c164174aa8e9caec80113e81fb10050721d7415ecdea9f0b5f"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_Supermarket.uasset",
+          "size": 5448,
+          "sha256": "ee7d400aa0217615af7e41cc0a83be5297c2b235dcbcd4e98a74cbd000bb919b"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_TeaPoint.uasset",
+          "size": 4773,
+          "sha256": "de30076d895be7b7415a78bc2ca0674aa5edc916c2608c1294afeaf14db9f6ee"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Shop_Textiles.uasset",
+          "size": 4867,
+          "sha256": "1beab211507d594c5823bab482022722f4b38d3857ae4ed1d9f43396c0121ad5"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Sign_BusStop.uasset",
+          "size": 4034,
+          "sha256": "c37a46d90ce6a9152cf22f4503f56f76d80164398df2c403b646ad376d633099"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Sign_Direction.uasset",
+          "size": 4066,
+          "sha256": "48f5da2bbcdbba933e5f7a7ecb457024a145ffb6255f5f67d18f5ba7be7fadd8"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Sign_Metro.uasset",
+          "size": 4006,
+          "sha256": "b57830794b8bef2be5245be5c8e2fb30b8569ce2b54d4d734ef3a50799a6d4d9"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Sign_NoParking.uasset",
+          "size": 4062,
+          "sha256": "5a6a0ef41383ed10a85817d78b7d35ffe51434795739f57b72711e784ed37625"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Sign_Speed40.uasset",
+          "size": 4034,
+          "sha256": "051d4512a00fbdb024afc01964566b91648b3cd60026705612a4850cc0c76aca"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Sign_Warning.uasset",
+          "size": 4034,
+          "sha256": "c90cd66ee13e42d32880223ed1baf086b8d08fe3c712cbd5c3ec96d790bea6e9"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Style_Classic1990s.uasset",
+          "size": 7074,
+          "sha256": "9a735eaced5c67a54ad2efa7a1a0d61afefc1680b2838697971c6962b64367a6"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Style_Contemporary.uasset",
+          "size": 5521,
+          "sha256": "719c2f83e8f1909ea98727733dc035cce555238e82ac3b438140a08dcd16816b"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Style_GlassCorporate.uasset",
+          "size": 5459,
+          "sha256": "eed4593e2b06307736049bbb8e91e1afd537bf041f343308193bde23835f0acb"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Style_ITCorridor.uasset",
+          "size": 5592,
+          "sha256": "80525d766cb4ef1d0ca8d9e3d8ff4b4bce55a1d9e51e7e673fd155d93b488678"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Style_Modern2010s.uasset",
+          "size": 5514,
+          "sha256": "2fa28bb82049a5ceb0175b83d5df27a3a9bd51ef2b7b01dfd0c8ad02fb556188"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_Style_OldBengaluru.uasset",
+          "size": 7082,
+          "sha256": "4ccc8ce5efb89997a23356738faf1a99d8821d462c49174844da6ff8d7c3cda6"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_P2_TeaStall_Kadai.uasset",
+          "size": 4258,
+          "sha256": "356742bef2c9a5c81b1d74d53f335539ae2998186b61411f042a9ab7950e9584"
+        },
+        {
+          "path": "Content/Materials/MI_B2_FloorTiles.uasset",
+          "size": 6139,
+          "sha256": "489f614303d7f879b58de87d3d844d5e8bb5ceb48be3f876c272f6fc12b6aba3"
+        },
+        {
+          "path": "Content/Materials/MI_B2_GISheet.uasset",
+          "size": 6184,
+          "sha256": "252a193d57c19f8a906828b1ee3553589fa81442650bad3d1b9ffb273fdb8d03"
+        },
+        {
+          "path": "Content/Materials/MI_B2_MangaloreTile.uasset",
+          "size": 6220,
+          "sha256": "7a27b24ea3affaaff9f9953f54a9b49ba0e35b15eea01237c9868eedb6c64ec8"
+        },
+        {
+          "path": "Content/Materials/MI_B2_Tube.uasset",
+          "size": 4056,
+          "sha256": "9a7efc0e7184495ff52803a71bbe46c0f48030f1ffa7025d0117ca7d6d70f694"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Bamboo.uasset",
+          "size": 4480,
+          "sha256": "33c1e5d3a4d6c40bda8f7e3a05596957273501a36dcbd75555bfa245b8fceb31"
+        },
+        {
+          "path": "Content/Materials/MI_B4_BucketBlue.uasset",
+          "size": 4504,
+          "sha256": "39c30b12cca51bde8e3e98869e2a1ed8f44882c9ff5273daed935a7181772045"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Cloth0.uasset",
+          "size": 4480,
+          "sha256": "d3cc389bb6fc29658cf248068f53266c5bfc7adbee08238d16023b6f1b3f35b3"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Cloth1.uasset",
+          "size": 4480,
+          "sha256": "1b7a229972b483cf52487afa4be28b5c9bc5fc2fbf6497bdec90bdabddce1128"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Cloth2.uasset",
+          "size": 4480,
+          "sha256": "2c4259136b8fca47f4919f617884aee641066e57516ea57bdf6b01c2c8dd70b4"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Cloth3.uasset",
+          "size": 4480,
+          "sha256": "fc5eceba69133b1807d5ffc4be0644271543c5b951f04994af45000e46fb77c4"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Cloth4.uasset",
+          "size": 4480,
+          "sha256": "9fe580589ef2d83e4c83ada39599ae0db2de44d9e9b00931bea438853f03974b"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Cloth5.uasset",
+          "size": 4480,
+          "sha256": "7ff9dbdacd282fa1a889fbcb2fd33bf37c17637b5012ad99c071fc1afcc629c0"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Cloth6.uasset",
+          "size": 4480,
+          "sha256": "4b670259f04fda69ece06e27a64b3cd7572f680597dd9a8a618a82dc13eee5fd"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Fish.uasset",
+          "size": 4468,
+          "sha256": "f3b71320f323b1488935c9c5815406519a269e0fe34dd016beb929b28253e925"
+        },
+        {
+          "path": "Content/Materials/MI_B4_FreezerWhite.uasset",
+          "size": 4516,
+          "sha256": "30835841a60d90e17d72ba23e56e50ced45449494d84ec8a083337489890a872"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Jar.uasset",
+          "size": 3285,
+          "sha256": "3400bdb88535a29cd2876a45dca0b9232e614b5bab6641a32a57f8af3a04c933"
+        },
+        {
+          "path": "Content/Materials/MI_B4_NoticeBoard.uasset",
+          "size": 6190,
+          "sha256": "66cae5da19965730ebf95b94b1c45b72acbda22f2c7e565d8953dbc17ffe0ca0"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Paint_cream.uasset",
+          "size": 6226,
+          "sha256": "064f0134256fc4a08df9e5530c033278f53ecfea5d70a4ac4525f53d6b1d9374"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Paint_lilac.uasset",
+          "size": 6226,
+          "sha256": "54e62a5bb2ae8761ad2222a861df59a5dd5074e72b0c6a0193aaeca29c73cf45"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Paint_mint.uasset",
+          "size": 6220,
+          "sha256": "f8594c773b8b32fa37f6d3658f1f351ecd875945705682d2fbbf8e445849c32a"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Paint_offwhite.uasset",
+          "size": 6244,
+          "sha256": "d5975969647727a3f37e88182a6faabe0c113aa36fd6e10af8e9c5d4d02679f7"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Paint_peach.uasset",
+          "size": 6226,
+          "sha256": "9cfcca416a41168ed6bfe7e9638ef88207d4c0150e1e6ca13bd418f73141439d"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Paint_pink.uasset",
+          "size": 6220,
+          "sha256": "be114a08d668bb2688e7d17119471697153d121066708226e36a8d19643abfba"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Paint_sky.uasset",
+          "size": 6214,
+          "sha256": "78476b4900ec2a5978dc1acf386d7728a9666e8e26d182d7c0652dadbb75f9a5"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Paint_yellow.uasset",
+          "size": 6232,
+          "sha256": "eefd5fab1d91c46faee4d1405dfd78ca247c0254775db90192aaa0b938526ad4"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Paper.uasset",
+          "size": 4474,
+          "sha256": "e7dd5c59f781c61dca837faba25bc7fe603cc75c8bae932db27c7ddb79b03fee"
+        },
+        {
+          "path": "Content/Materials/MI_B4_Papers.uasset",
+          "size": 4480,
+          "sha256": "0d5d92f1e8c1c21d1bfeb2d5e92c491b5c592dc9165efeb24bfd5bcb425a7001"
+        },
+        {
+          "path": "Content/Materials/MI_B4_WetStain.uasset",
+          "size": 4492,
+          "sha256": "b70af1a7f048888a87ed066e126426b7157a5bf3f8ef236cce2bb3f389c87245"
+        },
+        {
+          "path": "Content/Materials/MI_MC_ACP.uasset",
+          "size": 4462,
+          "sha256": "760569c7b69d27f0af83b1ba6694dcd40d485c31af18e38eab7b70014c4a572d"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Aluminium.uasset",
+          "size": 4498,
+          "sha256": "ecef96c4c110e15f7df1981eceb3a88c4b34d762174fc0dd9c14d1ac58ea0473"
+        },
+        {
+          "path": "Content/Materials/MI_MC_BarrierYellow.uasset",
+          "size": 6184,
+          "sha256": "d4fbcfe57c4d239bc58c3c9943d2424ec4f865d09e77b4c407f3ab83340db91b"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Concrete.uasset",
+          "size": 6181,
+          "sha256": "edc07b67ebc541ddf49803baf91da730d00ae01271f938ea9f2028851e50e31d"
+        },
+        {
+          "path": "Content/Materials/MI_MC_GlassTinted.uasset",
+          "size": 3333,
+          "sha256": "7261bc7955d1ccb5989783530fb483818907cd21fa2cc2163e070d66ce3e31ea"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Granite.uasset",
+          "size": 6130,
+          "sha256": "5b1527e4db1fd217a6feb882d9d9a354fb4d263c357e97349da6388ca6f6695a"
+        },
+        {
+          "path": "Content/Materials/MI_MC_MSBlack.uasset",
+          "size": 4486,
+          "sha256": "834048a45be18e3213c036fad47b0bb812121363c1d5f1a16cf4a52b62562668"
+        },
+        {
+          "path": "Content/Materials/MI_MC_PVC.uasset",
+          "size": 4462,
+          "sha256": "e692f8bf1fefa31a2f9dad21986304cbcc76be6438c28078c8efcb33289a2b82"
+        },
+        {
+          "path": "Content/Materials/MI_MC_PlasticGrey.uasset",
+          "size": 4510,
+          "sha256": "6fe698db4a67f4a29607902137322ce49cadb86b0473546db02e0ec4128c3996"
+        },
+        {
+          "path": "Content/Materials/MI_MC_PlasticWhite.uasset",
+          "size": 4516,
+          "sha256": "e70ff6df00f7021c7f75f851c35f5a1f7f4cc1af77bb9c94db4e36836cf66e67"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_autoparts.uasset",
+          "size": 4841,
+          "sha256": "3ae5045908a30bbae0b9f3e2de933163cc94572d8f32f45d93b2f70bcb53fb97"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_books.uasset",
+          "size": 4809,
+          "sha256": "ffbe2b217b000073a3eadb97776e03038d900bfd325cf0bdf94688b5c464d187"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_cafe.uasset",
+          "size": 4801,
+          "sha256": "3dc7ed6d3f85b777245917f69375f8c2898762b12e7f97e927b8471847a431a3"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_chaat.uasset",
+          "size": 4809,
+          "sha256": "d5261aeb9027ef210ab7fffc4d7136243a08514d1e692ceab80fecf9b857e3ec"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_cloudkitchen.uasset",
+          "size": 4865,
+          "sha256": "7e69b8015d6e894f142a332cfb831be32ddc3f6f8aca44b0994ecd5e5605da0a"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_electricals.uasset",
+          "size": 4857,
+          "sha256": "0feb2f4c41166e30b30b35b5b9cd3d606bd8a978cbf8eb4b997888b570cb7428"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_electronics.uasset",
+          "size": 4857,
+          "sha256": "ff697411f97e2cc7e8e13217c978087ff55af74b3367bbaaa6d34d0adb1b616f"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_fish.uasset",
+          "size": 4801,
+          "sha256": "9175a28df67bb6c7bd6ac1878e88e321fedb6a6e05266577bc5573ee17307d59"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_hardware.uasset",
+          "size": 4833,
+          "sha256": "019167cec115c5784fe03959ca1d1235d3a39a5bb4b2bb9007c71d9f25059519"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_icecream.uasset",
+          "size": 4833,
+          "sha256": "42a9b6a392fdec6bb6a566e632bd455220a02fd4877bb45e1201b25617f66e69"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_iyengar.uasset",
+          "size": 4825,
+          "sha256": "5289c65b1d89e8f192889cf717f9b095df78af15843992f2e1c7857941b2774e"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_juice.uasset",
+          "size": 4809,
+          "sha256": "c8be897077042ddec7ac4c3904ad0e156fb6bf7b1c0c6859d942c8bbe78b630d"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_krishna.uasset",
+          "size": 4825,
+          "sha256": "e524f0a1b3923e22295ef928976f0c9352c8076b17ebd9dd7b0cd5d16000e9ab"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_laundry.uasset",
+          "size": 4825,
+          "sha256": "7fae45e3471f4cef3279301e31473281174cae8436183a71accc1b064cf74178"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_mart.uasset",
+          "size": 4801,
+          "sha256": "34d867565b380601fa1d06e366ae5b88be4462b28b8754b28968d28f14d1aced"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_meat.uasset",
+          "size": 4801,
+          "sha256": "b44fbe5f157a3cb01b745d468e35923707da92e0a22b3fdc54491b65e5c1b838"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_medicals.uasset",
+          "size": 4833,
+          "sha256": "3bbe45bae570bc4ae901ccd8ec6fc54da6a6ad0065b4cfb4b1f53246f3dd48df"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_milkbooth.uasset",
+          "size": 4841,
+          "sha256": "82319fa58443bea0dcd2a7b2d8bad6d2447e72680e62837754229968e78553f2"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_mobilecare.uasset",
+          "size": 4849,
+          "sha256": "02499a01fd7b115e4032cc650720db29dc59f799745654078787ccd76edd41fd"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_petshop.uasset",
+          "size": 4825,
+          "sha256": "6615dcecf926c10d1041ee4fd374b54490cc9785f256b17cfe304b1447d13de5"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_pg.uasset",
+          "size": 4785,
+          "sha256": "9504e8b408c16cd73cea35306e083ad5c900efa5189754d443a7d687487776c2"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_photo.uasset",
+          "size": 4809,
+          "sha256": "2f58ccd4f0e5f06463df7d6c230b5cd361db40739b41ce1fd8a3db3abb12feb7"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_provision.uasset",
+          "size": 4841,
+          "sha256": "dbefdaea7786befd05d99618fd5bfb2648e5c0d97c63b5be72ecccf0e9d5422c"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_salon.uasset",
+          "size": 4809,
+          "sha256": "b9187e7c962454fbda053eb1f5eb6720fa13bf7fdfff522c646272e329a6ac5b"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_sports.uasset",
+          "size": 4817,
+          "sha256": "4a01359c89ff5b3d70987688d8b1dfd94c77d69b604df73ba492647bb53cd630"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_stationery.uasset",
+          "size": 4849,
+          "sha256": "2b782927689a6db9b727d47645c519f7c32afca82b04b9e92f4d01027baf38f0"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_tailor.uasset",
+          "size": 4817,
+          "sha256": "832112d2c86c60c1f1e593cd325590d45bfc60d88d3aa0c2115d7356aae16cc4"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_teapoint.uasset",
+          "size": 4833,
+          "sha256": "56d29508d087f93ca3a7796e8de3adcdc0c9c47aa1f324868aba4892f7a7dad9"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_textiles.uasset",
+          "size": 4833,
+          "sha256": "83bdd1a7e886fdfdad2983dbfb88bb9cdc0ac452b7aabc5378c8705d73010ea9"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_vegetable.uasset",
+          "size": 4841,
+          "sha256": "7ecd7bccd0aac1adea6fcc05a85cec27c4837dc79d4499ce5e8370ec5312fe75"
+        },
+        {
+          "path": "Content/Materials/MI_MC_Sign_xerox.uasset",
+          "size": 4809,
+          "sha256": "7fb398389eb880aec697e357ff90097c4a04f6db5b43135e3f9c85d1eae218d8"
+        },
+        {
+          "path": "Content/Materials/MI_MC_SteelSS.uasset",
+          "size": 4486,
+          "sha256": "a0d20193bb42b388f44b275ee262d94d6fbf872865d8127d9158b6bca10b572e"
+        },
+        {
+          "path": "Content/Materials/MI_MC_WoodDoor.uasset",
+          "size": 6172,
+          "sha256": "e82c0e7e3740dc522701d8cc14c5b6d3be41409f5716f77fbbace350172dae27"
+        },
+        {
+          "path": "Content/Materials/MI_P2_ACPDark.uasset",
+          "size": 4486,
+          "sha256": "f3669d3553b5696c2a9988d22fc8a6406988ca01fce89bdbd13f28cb603e58bc"
+        },
+        {
+          "path": "Content/Materials/MI_P2_AutoYellow.uasset",
+          "size": 4504,
+          "sha256": "a32e9bdb20967f68ed5d323654da8b1f52a3f54e5be0fea18e7496b78a52c370"
+        },
+        {
+          "path": "Content/Materials/MI_P2_BoxGreen.uasset",
+          "size": 6154,
+          "sha256": "24309c9aafac197735183597dd41ae538f6973b9218e21718b76868d61122855"
+        },
+        {
+          "path": "Content/Materials/MI_P2_CurtainGlass.uasset",
+          "size": 3339,
+          "sha256": "c7c99f650f820f36e4d42591ffafb55d4946f5c658c8fde5354cdcc805e1a270"
+        },
+        {
+          "path": "Content/Materials/MI_P2_DGYellow.uasset",
+          "size": 4492,
+          "sha256": "2951053ffeb31366a297f33d9809d425614d7e18801f178627cb7fe57eee653d"
+        },
+        {
+          "path": "Content/Materials/MI_P2_JBoxGrey.uasset",
+          "size": 4492,
+          "sha256": "90e80f2082978381172c0140b7d4bfb1e561b0ec83f3853fab1fbd99437fe225"
+        },
+        {
+          "path": "Content/Materials/MI_P2_Polycarb.uasset",
+          "size": 3315,
+          "sha256": "4b4ad01bd771bd52b47be31052d39f426cf7d7cecaf48b31fa5dbded2a82f601"
+        },
+        {
+          "path": "Content/Materials/MI_P2_Porcelain.uasset",
+          "size": 4498,
+          "sha256": "f1df76b56bfe161d6a6a66b32ca1d26111061b8d6f7ad6ce099de893790b1472"
+        },
+        {
+          "path": "Content/Materials/MI_P2_ROAD_busstop.uasset",
+          "size": 4825,
+          "sha256": "e28dd60f7bc42197e12a02f2fa7c1f0319a9c7753a807bc9ae764c60c35f58cd"
+        },
+        {
+          "path": "Content/Materials/MI_P2_ROAD_direction.uasset",
+          "size": 4841,
+          "sha256": "af143974755359423a80d712dda287aff548630e8c83922f9fcc48c9916523b5"
+        },
+        {
+          "path": "Content/Materials/MI_P2_ROAD_metro.uasset",
+          "size": 4809,
+          "sha256": "f347d5c942eaf632c288af1a654f312f82d4886f8b4fe2e5d09b934fc453669d"
+        },
+        {
+          "path": "Content/Materials/MI_P2_ROAD_noparking.uasset",
+          "size": 4841,
+          "sha256": "bce965299a33a2c73059fb613decf80796be67e4dc8eb189f28f1c429cba0c77"
+        },
+        {
+          "path": "Content/Materials/MI_P2_ROAD_speed40.uasset",
+          "size": 4825,
+          "sha256": "3019c21fc00a1d6a251f9ec75c6a8276742af2293ab142eaaef9c8cb9d6e8931"
+        },
+        {
+          "path": "Content/Materials/MI_P2_ROAD_warning.uasset",
+          "size": 4825,
+          "sha256": "41e907e2a30265b6e8d95a2af20510bb36bb4900e0154453c5bad7b4b63cd98b"
+        },
+        {
+          "path": "Content/Materials/MI_P2_Transformer.uasset",
+          "size": 6172,
+          "sha256": "ad7ebf7c1aaf2cc8f23c41ddd5d8451c7406350fb56a56092e727f53f41f67fa"
+        },
+        {
+          "path": "Content/Materials/MI_RD_Galvanised.uasset",
+          "size": 4504,
+          "sha256": "ab936e5b2c3bb361affadd4e3e9d1e145887e9e2ad45ad591e47ebf18ca64690"
+        },
+        {
+          "path": "Content/Materials/MI_SF_Cable.uasset",
+          "size": 4474,
+          "sha256": "ecd58fbe80f0b9d85abab7b6ac4889a156426dcda353e4fa068d57e01260cf6b"
+        },
+        {
+          "path": "Content/Materials/MI_SF_Goods0.uasset",
+          "size": 4480,
+          "sha256": "247d46d8afaae15f329964ba30bc98d0c5dd75f247f0a60012232ddf7cf2fa5e"
+        },
+        {
+          "path": "Content/Materials/MI_SF_Goods1.uasset",
+          "size": 4480,
+          "sha256": "76a5e151a1f1fec9a8f6383e754229431fd8ab87590fede4cf9d9002893de8d8"
+        },
+        {
+          "path": "Content/Materials/MI_SF_Goods2.uasset",
+          "size": 4480,
+          "sha256": "bd7c8e4705100d2550ef00dee13df8ebf330643f0c2a0d30e1e046187b7d1efc"
+        },
+        {
+          "path": "Content/Materials/MI_SF_Goods3.uasset",
+          "size": 4480,
+          "sha256": "955a94fed8fb56aa2702ca84f059b0d14f6bc2038d00c97627850872dc9abe86"
+        },
+        {
+          "path": "Content/Materials/MI_SF_Goods4.uasset",
+          "size": 4480,
+          "sha256": "301c2adb1dce3e58c328fcffa91eddc30994229209ef26870aa5dd83b962ac14"
+        },
+        {
+          "path": "Content/Materials/MI_SF_Goods5.uasset",
+          "size": 4480,
+          "sha256": "03753a906fdbdfaae07070a4c1b8237018e689095d6d23f4d9cd99b0be407073"
+        },
+        {
+          "path": "Content/Materials/MI_SF_Goods6.uasset",
+          "size": 4480,
+          "sha256": "c9318ce1c6b125803b206f7493ecf2294963d57d083b6d7f1d80e0886410de78"
+        },
+        {
+          "path": "Content/Materials/MI_SF_Goods7.uasset",
+          "size": 4480,
+          "sha256": "a4d2d0972e0d6700b8f69bd6b56dc215b0e67bed6ab65fd45046fe0f80e287ee"
+        },
+        {
+          "path": "Content/Materials/MI_SF_MeterBox.uasset",
+          "size": 4492,
+          "sha256": "b25a677db188b4a3a99c95d3c765a9475bad9decf05315aa3276c7f4e308ef48"
+        },
+        {
+          "path": "Content/Materials/MI_SF_MeterWindow.uasset",
+          "size": 4510,
+          "sha256": "9b63f12e092f3b1b97d8a31051683bc5b08a1dc6219b55af27e0ceaa2c455a52"
+        },
+        {
+          "path": "Content/Materials/MI_WT_Black.uasset",
+          "size": 4474,
+          "sha256": "3365e3b4bec7bff5a94bd6147ec06a00d4c0c87c16e2c12c4ee29c098accf160"
+        },
+        {
+          "path": "Content/Materials/MI_WT_BlackDusty.uasset",
+          "size": 4504,
+          "sha256": "ad452977cb0c033ab4c20201124322c2c1a22c2f37cdda86bab9c276a36e3397"
+        },
+        {
+          "path": "Content/Materials/MI_WT_Blue.uasset",
+          "size": 4468,
+          "sha256": "ec9ccca8d99f7ab094e3cf71644d917915ec93b6bf66aaed00ef7aaedf69d044"
+        },
+        {
+          "path": "Content/Materials/MI_WT_Cream.uasset",
+          "size": 4474,
+          "sha256": "e84c8a6c924efb8c4c564d7ebd0349ca9324f7274e3f338289cce610544bd8c7"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_ACCage_MS.uasset",
+          "size": 27152,
+          "sha256": "159bfb60f456f9b061f74c00e792d67203a98e467302360c372029c9919185d6"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_ACDrainPipe.uasset",
+          "size": 15624,
+          "sha256": "599103d55a5358a13092598dc6085a842d5141dbe9ecaa5c1786136207ce48fd"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_ApartmentAboveShops_G4.uasset",
+          "size": 2120168,
+          "sha256": "6035486cdbc887ae24e9622fad237560c51d3ce1e89655e122c3d006e933da6f"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_BacklaneUnit.uasset",
+          "size": 326254,
+          "sha256": "d18463f7ceb92b8156e1152b4ebc8947bcd3cf19fc16f0955c681b6c946e329e"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_CableCluster_Pole.uasset",
+          "size": 49157,
+          "sha256": "aba2fb6b8babe81f58776eefcf2d66586d61e3b1d3932f151ec224f912379feb"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_ClothesLine_Balcony.uasset",
+          "size": 19647,
+          "sha256": "eb7720e8837fa068b885051e6ced65bb32c71cc08fb557168029f85b7230c8ca"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_Food_Chaat.uasset",
+          "size": 52016,
+          "sha256": "cd61cac4905a451b5390d6dc8a0e0181a833e1570b6efd6debfa2b20f794aa4c"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_Food_Fish.uasset",
+          "size": 49057,
+          "sha256": "c1ab8a04ee2767c66456a9eaa1e8546d2d187d63e411536c157f8c64df6672d6"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_Food_IceCream.uasset",
+          "size": 60934,
+          "sha256": "1d318833cf8b1b249185236f26d7c10e47364b68f1e36fc03f34c103c246f0de"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_Food_Juice.uasset",
+          "size": 62257,
+          "sha256": "0c9f59bf305768ce02f4126753fe801fbc06ef7d6c9706820e4e6357f47bc306"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_Food_Meat.uasset",
+          "size": 59374,
+          "sha256": "3ae556b7ec2648db6061e12ee55596d5b545c71c77a78c4e3dc95d01a756af2f"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_Food_MilkBooth.uasset",
+          "size": 60881,
+          "sha256": "144ddbb960c27fecf08a5458f71ed2f4cfbb1d22218d7764cd1f95c35e91edb5"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_Grill_FoldingGate.uasset",
+          "size": 27907,
+          "sha256": "516f8ebe617b0835a1428a464e5865f350026033ef68aa2ddd576b1a3a655743"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_HangingSignBoard.uasset",
+          "size": 15939,
+          "sha256": "aa01a52706bbc7fbbd2abe06a9e6ac53d9319a24e0eb11cfae2a82905c2981f1"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_LocalComplex_3Units.uasset",
+          "size": 1420878,
+          "sha256": "5d5b2e7c5d2ff5b03313dde9d3ffc0f5ff348d533141fdf7ecf7e97eb6c77817"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_MeterBank_BESCOM.uasset",
+          "size": 29748,
+          "sha256": "1570075e29e6b2cd0069ab702e2ca832152feb7d7505bd744c0aeddc5340fbf0"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_MixedUse_G3.uasset",
+          "size": 1681533,
+          "sha256": "f93f6ff7b7089a36898b618073a001571872295d17439e078b42245117b3a753"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_NarrowPlot_4m.uasset",
+          "size": 1333097,
+          "sha256": "cf97dfa16c82729eadc145f92b01e9cf8f1550bbf97533534c0077147cef8b80"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_NewspaperStand.uasset",
+          "size": 31248,
+          "sha256": "6ec0441fa7cd6d30038899c391776f222dc738dc876faa1a94e063d3a19819d6"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_NoticeBoard_Society.uasset",
+          "size": 21762,
+          "sha256": "e22fe621e64202294fda15663ddafcebc03f8d3b478487b0ab3ce948b719350d"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_OldHouseShop_Tiled.uasset",
+          "size": 140070,
+          "sha256": "8f46f708ac4e9a1bf23d788bafb3ea758aaabcbba12f569f0932ff7ddc2c86d9"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_PGBuilding.uasset",
+          "size": 1762272,
+          "sha256": "ebc41414baf9604e9550f186b371e3eb94c7c238a45aff6afaf714521439fde4"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_RCCHouse_2000s.uasset",
+          "size": 1572878,
+          "sha256": "c1b2885dcd53555307fde5a954b1b0a24d4424b815a2814c6d74cad97b22d341"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_ServiceShed_MSSheet.uasset",
+          "size": 17352,
+          "sha256": "c6c00325bf459122614d161b7900f49e73854438a99de3bed9b354cf18fc2e08"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_ShopResidence_G1.uasset",
+          "size": 1299756,
+          "sha256": "e90aa0e9db1a4f24fcc42e46ee1aa74c55847b165ac5788acef18681ddefcf6d"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_ShopResidence_G2.uasset",
+          "size": 1455818,
+          "sha256": "a8e5e58beb097413a14657ef35efd582a9ace7d3433db3ab34cce70ead194d93"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_Shop_Laundry.uasset",
+          "size": 63779,
+          "sha256": "38637068a981ca810f8b0a3c282d372c58f0911b59f73757882afbed2395db74"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_Shop_MobileRepair.uasset",
+          "size": 52141,
+          "sha256": "9e05d16dacc8a467c9341f7a44c1704d2c2e11792bb1107cd14818f29ec90059"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_Shop_PhotoStudio.uasset",
+          "size": 62356,
+          "sha256": "21aef151c3522966b5e0151691463f2835f715bbaccd51d17f369a0dbcd394bb"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_Shop_Stationery.uasset",
+          "size": 70821,
+          "sha256": "6ae41f7576d16527da26c7eb812d4371b293bbd661ba525af98313e1746bc02d"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_Shop_Tailor.uasset",
+          "size": 50603,
+          "sha256": "c350e6a76d42939ee56cadd06d17de135dc94481d1b0f43265f097a994d0f501"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_Shop_Xerox.uasset",
+          "size": 60663,
+          "sha256": "10a6453a3dcf98b11f068917700fb15987ffda2bd5c472991c1fc9313bfb97a2"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_SmallCommercial_G2.uasset",
+          "size": 1565794,
+          "sha256": "bf303b7a933782c5a40b8ad056342e170e4886fda08ff304ff4c4d9dc09f36a7"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_StandaloneShop.uasset",
+          "size": 117056,
+          "sha256": "516d9c2327acd3ebedf2d96bc9066e8de6a18df80ed21d729d4c256056ef198d"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_StoneSteps.uasset",
+          "size": 26370,
+          "sha256": "9abc6a8ae32e43b1371a09a4465cb5df80a236183ba31393ce3109a59fc69fc5"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_TinAwning_Extension.uasset",
+          "size": 16810,
+          "sha256": "68c2b7b1246dc48b6625837834bda2fc085bea9d61c2950addfba6dff697436e"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_UtilityArea_Washing.uasset",
+          "size": 27560,
+          "sha256": "62439871bc93a90cffbc6004c66f54088460f3afe1b162a4bab7da01d4c1b3cc"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_WaterTank_1000L.uasset",
+          "size": 1101320,
+          "sha256": "ca357db1c348a7c027f55150c70fba36d35bd61eab661a93a035be4d8c6b3229"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_WaterTank_2000L.uasset",
+          "size": 1101891,
+          "sha256": "19e8555ff85063663c50de64323b592ddca978762d5fc14811a36ac73c8a2239"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_WaterTank_500L.uasset",
+          "size": 1103069,
+          "sha256": "05a6fb30af57d6f8527b50ceb9f5a168cf2aebf03c630c92e04746144253c4bf"
+        },
+        {
+          "path": "Content/Meshes/SM_B4_WideFront_12m.uasset",
+          "size": 1545788,
+          "sha256": "7c3449098b73b30103174cd14ccc06ac1680b84cc3ebc802733a0552aacd3de2"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_AKhataHouse_G1.uasset",
+          "size": 1462319,
+          "sha256": "b3689b90d3db31f7f3824e4a3921531d7678256417439542ccccdf75d6bc96ee"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Apartment_G3.uasset",
+          "size": 1930910,
+          "sha256": "9ee0170011acf96a3b4c2bc237fa8af18b7825bc50214c662af5ebe768f682bc"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_AutoStandShelter.uasset",
+          "size": 20373,
+          "sha256": "420d843c6d2dda622a9f546ce75714108b4c393421a1e283f00977a09d9c94c5"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_BESCOMTransformer.uasset",
+          "size": 32445,
+          "sha256": "0c84b7746ba99711bcd72d71e175fbf5506468b99afe5498d422307104f46005"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_BMTCBusStop.uasset",
+          "size": 23550,
+          "sha256": "8d7807245c3b7030b3ff231f16896a552f2f651d19fa4fbddc22d41bcf84ff89"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Bollard.uasset",
+          "size": 17154,
+          "sha256": "62e9fb11648b3c892c70829f5ad244619bb6255594865d18df4f4c6c144e4821"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Boundary_GrillOnWall.uasset",
+          "size": 31224,
+          "sha256": "8e69e9d8c761f3a5fdb3793f49470d6a66e9a8496b1fe0ead96a9d36b14447bc"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_CableTray_Wall.uasset",
+          "size": 27356,
+          "sha256": "f78caf2efff07fb7378dd3f4c3b75161d0b1bfec32f381b7830c588efb007416"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_CommercialBlock_G3.uasset",
+          "size": 1193537,
+          "sha256": "f41b62f462eadd805d1a2592f4ca1b473616678c0c0919b4748c4e62f74321d2"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_CompactApartment_G6.uasset",
+          "size": 2556034,
+          "sha256": "327d163ef3bf44e81e276dce1b0cd557de669fe4037c8e3278f66cf1cf90099d"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_CompactIT_G6.uasset",
+          "size": 1113572,
+          "sha256": "965319e25b04099ef68c0c982349a051c307c4624450a1bd06f37968d2da4f89"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_CompoundWall_4m.uasset",
+          "size": 25913,
+          "sha256": "deb9de4c624b1e4dfeb0098dfc68c58eae012b5e97f96b41bffffb69c776987b"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_CycleStand.uasset",
+          "size": 27341,
+          "sha256": "9a47bab3c05cde16c7806de217ebcbb74d1928593abb5dae4d42e2609446f130"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_DGGenerator.uasset",
+          "size": 23369,
+          "sha256": "b179439d7f40fa801559a1fea9eb4fd3f7818c93bc75d619f94ec71d0d2a0449"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_DrainGrate.uasset",
+          "size": 18106,
+          "sha256": "05e797344fe6ca8d098c3a1ece952798f3c0f90759c694b9cd322aca2bb15b1a"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_ElectricPanel.uasset",
+          "size": 19043,
+          "sha256": "88d494c4c13fd1b49ecad10e73a86aed94d2e8dfef3d831abc1281215d9de8c8"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_EntryGate_MS.uasset",
+          "size": 32672,
+          "sha256": "85c45e560a9142fa29d856397ef990ebcee76f840109686e4dd37234d97386fa"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_GatedApartment_Block.uasset",
+          "size": 4574034,
+          "sha256": "de5f9546f0ccbb6f5a4ff4720f7dba4e5be021e4d43909c8d11e9927ff2794f3"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_GlassCommercial_G5.uasset",
+          "size": 1112384,
+          "sha256": "b46650bf4e6c3e65940b196821b6a80ee8b67dd79cc9abc697d2d11ec9c0ee71"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_IndependentShop_G1.uasset",
+          "size": 1300821,
+          "sha256": "363697cbac5f455200d88e7a4c1a0f6053abce620fb9932678998ff30654ab30"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_JunctionBox.uasset",
+          "size": 17710,
+          "sha256": "035d96a21d8dd30939dd447b1b41da32796e65bf5897625fe12fdb950e8ef4b8"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Manhole.uasset",
+          "size": 18761,
+          "sha256": "130c167f8d9c08af172487cbc995d12df910bf259a7d07599b70268e9739558c"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_MetroFeederStop.uasset",
+          "size": 23601,
+          "sha256": "76d7283111244ec64bd3fc47c2959558fa094f9a343583ab3becc65b76b3565e"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_MixedUse_G2.uasset",
+          "size": 1567401,
+          "sha256": "02c11aacd7013c2ca5385a1483a4b1464936a6bd6c15e3a383d8252b29cc4bd2"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_NewspaperStand.uasset",
+          "size": 28236,
+          "sha256": "7d0efb9b9be6169b9e51c03f6ef56f8e977c2f08ae3ec71a3e0d905ff49292ac"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_OfficeRetail_G4.uasset",
+          "size": 1121571,
+          "sha256": "9a9d60232487acea4e46f2f2f4830338e96cde814d264d03e30aa17688053e3d"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_PGBuilding.uasset",
+          "size": 1788683,
+          "sha256": "6133cc08c8dc432e477a01e39669bd851f19260d36b0d6ce3e1170ff54b0499a"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_PedestrianRailing.uasset",
+          "size": 18939,
+          "sha256": "a1819e07f28d1839225430fa2c93817fc686972c267c55faf15a4e11e26ff23a"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Seating_Concrete.uasset",
+          "size": 18100,
+          "sha256": "e1ed81c7b572f39826df96d4148dd7d9e01b361d4d92277bdf5244544135593f"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_AutoParts.uasset",
+          "size": 60802,
+          "sha256": "f2ce7a66bcc8be79516eb554a136e0dd702a791564ed11f7e7e0c805b1f96d48"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_Bakery.uasset",
+          "size": 62233,
+          "sha256": "17661d5db31443d57da5c8ce3bfb8ae5a019e64556cf14a05176f633ce80e6e1"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_Books.uasset",
+          "size": 70761,
+          "sha256": "3c77f309abf6b6f3442a162c9f46bc3c906e5ca388d3a76ff66c7995dc32b9e6"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_Cafe.uasset",
+          "size": 51931,
+          "sha256": "6ba104215c398b4fb37770682779849613e49350a7a29ef0d73eb16f3dffef41"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_CloudKitchen.uasset",
+          "size": 52088,
+          "sha256": "8b21fbe6f9495eecfc41472b7de63bcf66d050d5e573fc271533188e61538edb"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_Darshini.uasset",
+          "size": 62174,
+          "sha256": "ec2217b146e73f1f0f456bfb8e9dcd3b4c16a4c372eaf507410bf33079758de3"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_Electronics.uasset",
+          "size": 62233,
+          "sha256": "8c9ba34005ac23551e46f3e7c62f170d642a6cfc848e9fe5776af47fbd28e34d"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_Hardware.uasset",
+          "size": 58893,
+          "sha256": "180b1154db09b2cdf85a3231002f3813f2b8da4ddcfb27e7df0ad6492079c331"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_PetVet.uasset",
+          "size": 52091,
+          "sha256": "7f83d0da62b4e4d1912d57502cd1ff1a2acd9e0638b19ab666b155b863b46ded"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_Pharmacy.uasset",
+          "size": 58933,
+          "sha256": "79538080d84938638d821cd387e7ac10789b17d9ad8f7f0ad0c0bd6bd5349386"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_Salon.uasset",
+          "size": 62233,
+          "sha256": "d441c92f98141a366a7560aa13a2397aa250d33139e6a716c9c2fd82ab538e7d"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_Sports.uasset",
+          "size": 70676,
+          "sha256": "d563c8e49d81fda1d00534c17fb008230232b8e7420e68fac76723b24e5ca16b"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_Supermarket.uasset",
+          "size": 70961,
+          "sha256": "1089f49acc4f8d81069e24a9fa6c25830447b2b50574d9be0665f1f09882fe00"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_TeaPoint.uasset",
+          "size": 62178,
+          "sha256": "6515fb207a3135bc4267b556d21720261bdc77b38b35441ba4c269e14505d938"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Shop_Textiles.uasset",
+          "size": 60848,
+          "sha256": "728583e0d70e49a3b776d830a07ea4d7888bc21ac1c24ea91de4cded5f1e5b79"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Sign_BusStop.uasset",
+          "size": 16142,
+          "sha256": "d917e4947e422da84444fbb60bd3f8560ab05cc033884cfc990f584b49eed1d9"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Sign_Direction.uasset",
+          "size": 16347,
+          "sha256": "e0e40370d2542d78bd11327cf16aedbf46d380f87d113a655440050d148a5aad"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Sign_Metro.uasset",
+          "size": 16111,
+          "sha256": "88560c3e13afe66f62c9d3ded8a1fa1ffcf22894188fc01d5a1ffb53e9a476a8"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Sign_NoParking.uasset",
+          "size": 16166,
+          "sha256": "f3e863af6d9eb251bb1ccf46c87b57c89d65ef25270deebd99f3863fb9be67d4"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Sign_Speed40.uasset",
+          "size": 16140,
+          "sha256": "a280e4ecbf850bc816baf3c7a9ade545655dc30a5ac4f6da0e22929788b93075"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Sign_Warning.uasset",
+          "size": 16142,
+          "sha256": "f855bac7b09e95c6010d487111b115e70961ec0a4154027ddf55d773a20ed4dd"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Style_Classic1990s.uasset",
+          "size": 1552444,
+          "sha256": "a3b5e5d6a00c00a1cb8639371e8802e0fc064984d2633a7aab75827a9a462327"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Style_Contemporary.uasset",
+          "size": 1107655,
+          "sha256": "56893c067b6a5a6baec7bd4c3b54233989cb9bc866b57b104742f12ad1208043"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Style_GlassCorporate.uasset",
+          "size": 1114883,
+          "sha256": "dc41bc80dea091f0db584d060d46ae6ecd48e5b6ad601d522e1af9b2fe60792e"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Style_ITCorridor.uasset",
+          "size": 1080449,
+          "sha256": "66154b0fa9dc23d12cba08262afe154543c10b59bf23c72f406ed231f13395c9"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Style_Modern2010s.uasset",
+          "size": 1114820,
+          "sha256": "3544171b43e0fa843e5965c2456b8784bf8e1896364319468139e1184ce7154e"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_Style_OldBengaluru.uasset",
+          "size": 305024,
+          "sha256": "72bdd706567aad0ba172f03494e1007d0399a373cf001767b0f0abcbfa016868"
+        },
+        {
+          "path": "Content/Meshes/SM_P2_TeaStall_Kadai.uasset",
+          "size": 20048,
+          "sha256": "6b0e9e3e5c4a3c74519e9d45931da8df3d97ea3e1520c79247a6ca0f62e2ba6c"
+        },
+        {
+          "path": "Content/Textures/Images/T_ROAD_busstop.uasset",
+          "size": 37628,
+          "sha256": "67e81cd6a795e0d88161023dfc541551b8ec9e11616e0f7d12547060a9c29d43"
+        },
+        {
+          "path": "Content/Textures/Images/T_ROAD_direction.uasset",
+          "size": 75372,
+          "sha256": "4e96094d311025924979cdf6060fa2e70dbf9d4c9de742bf127874a7981d6b09"
+        },
+        {
+          "path": "Content/Textures/Images/T_ROAD_metro.uasset",
+          "size": 34291,
+          "sha256": "602d79c4ca93f7f46c5139d7fadbb98b61458848851a34575ba131e8a04f7ba1"
+        },
+        {
+          "path": "Content/Textures/Images/T_ROAD_noparking.uasset",
+          "size": 38594,
+          "sha256": "318ee4c24e89b19a64fd6b276417327a46a647d1a19b275461299a3d7a64477a"
+        },
+        {
+          "path": "Content/Textures/Images/T_ROAD_speed40.uasset",
+          "size": 39817,
+          "sha256": "9071c41f0191d19f1e35081a5f0674752418d8e4af67c591e1352c6ac3f25ae0"
+        },
+        {
+          "path": "Content/Textures/Images/T_ROAD_warning.uasset",
+          "size": 30794,
+          "sha256": "423d8857a01f1675092830a0f779dca2d7a91c506dd86a5a8f83ff55d97e7dd9"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_autoparts.uasset",
+          "size": 46035,
+          "sha256": "2f77deced85ee6885aaf4e091036386f5bda19b5a20e368d8ca48ff996257fa3"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_books.uasset",
+          "size": 43534,
+          "sha256": "39bb5ebddded8aee051b4bc3c12a96a82c306524af3ec9ad01859996be480d8d"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_cafe.uasset",
+          "size": 43832,
+          "sha256": "f071da38bf8ab80b1c36cb46303ba8c6989b9e3e69842befd17294e47e565b6e"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_chaat.uasset",
+          "size": 39902,
+          "sha256": "fa784647bd1c420c336b6844c609adc7886614f2159b15e52ecc216ab2ba6bac"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_cloudkitchen.uasset",
+          "size": 41846,
+          "sha256": "0a4961a6c7afac997ba4d0b774abf5a0d35bf28149cdab5c4029441d2e6eec78"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_electricals.uasset",
+          "size": 45200,
+          "sha256": "3a3bfcf310a370aa6d3f8959210512c4c16c3061b1116bc651b88cd1ac5ed683"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_electronics.uasset",
+          "size": 42457,
+          "sha256": "9d64752756580199dec61c9d917ffdf8c9d02f37fbd887de419fe965a1b0bb19"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_fish.uasset",
+          "size": 37965,
+          "sha256": "2924aa5afbf70f2c410ad08d64dfccf87408295a184ab3f11293d41d0472777b"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_hardware.uasset",
+          "size": 52885,
+          "sha256": "b54e7a025f2e07baf69f62c8807400119d83bdfbae07ed53316fad45742726c4"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_icecream.uasset",
+          "size": 40857,
+          "sha256": "1703ef7773d809e1ad1145edb873ff95ab3d641ecfc161170066350df9392b59"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_iyengar.uasset",
+          "size": 45671,
+          "sha256": "7e7ca3e1dd0a53f1e3879058a7085f888b8c72371771100982a0226c6d904bf6"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_juice.uasset",
+          "size": 43709,
+          "sha256": "9b83217048a195b07f77ef5de50d8942172d3a610c5a65a33f4420d503a7a809"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_krishna.uasset",
+          "size": 44644,
+          "sha256": "fb78c7aeb3482608ba5c484210b079865c3cca9d6ce38142d742a95a74da0021"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_laundry.uasset",
+          "size": 45339,
+          "sha256": "4930018091e76e8b60bf4a44c4ec2fac9eb424493cd7126edfb92a1231e8ea00"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_mart.uasset",
+          "size": 45632,
+          "sha256": "d8eee41cbe8d15b323ab5a6c8cd3d3ee4162bf13a6f257ca8949e17097319c8f"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_meat.uasset",
+          "size": 44167,
+          "sha256": "7c55dbe66bc121c0b2f3acdd2037700e6b6c5a58656b39387b984a494562339c"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_medicals.uasset",
+          "size": 40818,
+          "sha256": "e130449b1ca411b195e6c36d539c9c8fec3dca486ade06efe075e82e43500c69"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_milkbooth.uasset",
+          "size": 34919,
+          "sha256": "6749f2262c4244db624751a4c22c21533d7faa6b4b6555b17ddc80be5e1770fd"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_mobilecare.uasset",
+          "size": 40567,
+          "sha256": "2657da9fb4a7f47df260ec8d3e099f9005a0d41809fff1f9ca70c3b3f9afb72a"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_petshop.uasset",
+          "size": 34835,
+          "sha256": "601073a2b61c034ffeef7b72f1c095b64061f1101bb9a3b1e05e04f99a4c9bf1"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_pg.uasset",
+          "size": 40375,
+          "sha256": "c45a29651bd27086c8fde74f8f4314711b77d5d03ad1f00cc507b559710af54a"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_photo.uasset",
+          "size": 52899,
+          "sha256": "521d7e8f79c3e88df64eb1df9d6268f058ef085e69e9d7bd2adc68c4c58a4463"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_provision.uasset",
+          "size": 58237,
+          "sha256": "5645ab42fad705e6487f58c626ff3af43747f5a44dd8028781697a905bb48fb4"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_salon.uasset",
+          "size": 38845,
+          "sha256": "105536c4b217ee51288de5c0358f6ff1130f54031b02bfeafb4e80c00d3c4831"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_sports.uasset",
+          "size": 40606,
+          "sha256": "d4e038719505322fa461a889f55b087839318c7868f37488d61d49c263778cb7"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_stationery.uasset",
+          "size": 44197,
+          "sha256": "6d87039c3e61ec9d6d0a48e846626bd1d5a22e6c900355544da7cff40c30ef09"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_tailor.uasset",
+          "size": 41792,
+          "sha256": "5266a3a2e9d8518a5b3b02bf53ceab5013e17bf5b09786d0711beedb3c661a33"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_teapoint.uasset",
+          "size": 37939,
+          "sha256": "c8bbd1d84d3c841da1081e2161733b2229ac5441f742ea922f193934e4986526"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_textiles.uasset",
+          "size": 48303,
+          "sha256": "3945f90ea17b9690b7c74aa8ee060e596a9c83788553b292c2679454ad280a9a"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_vegetable.uasset",
+          "size": 38599,
+          "sha256": "4623f392a18bdb05bdde1226463ef70b17caf0ba3c55191e20485e71d88a1e8c"
+        },
+        {
+          "path": "Content/Textures/Images/T_SIGN_xerox.uasset",
+          "size": 47378,
+          "sha256": "f9e732febe5ec47994e02a989326838332b609b22537957105e1a6f63cfa8ab1"
+        },
+        {
+          "path": "Content/Textures/clay_roof_tiles_02/T_clay_roof_tiles_02_diffuse_2k.uasset",
+          "size": 3470610,
+          "sha256": "871fb5fdb0727b26b4459ed0156f9e83985f33f8e7eb9fe60e59cb46bfeda476"
+        },
+        {
+          "path": "Content/Textures/clay_roof_tiles_02/T_clay_roof_tiles_02_nor_gl_2k.uasset",
+          "size": 3538021,
+          "sha256": "4567fc950cb91409626a6dcff613ee99347d1269fb0e8780bc782e00bc81f0d7"
+        },
+        {
+          "path": "Content/Textures/clay_roof_tiles_02/T_clay_roof_tiles_02_rough_2k.uasset",
+          "size": 1403226,
+          "sha256": "2b9887e2b3ea7e4fecf301690f6e48c59f00af620f08d71f2334f6ae30ddae0c"
+        },
+        {
+          "path": "Content/Textures/concrete_wall_008/T_concrete_wall_008_diffuse_2k.uasset",
+          "size": 2677335,
+          "sha256": "645a9a25120ecbf1c969bc8acb3be0b53ed8fa611efe19b95573eb8af652f574"
+        },
+        {
+          "path": "Content/Textures/concrete_wall_008/T_concrete_wall_008_nor_gl_2k.uasset",
+          "size": 2354095,
+          "sha256": "c1b10e98083f9c81d7b80b697faac5ba301059feb3da85a5056ebe3cc184f1c5"
+        },
+        {
+          "path": "Content/Textures/concrete_wall_008/T_concrete_wall_008_rough_2k.uasset",
+          "size": 1469412,
+          "sha256": "8e6cbfd0b0448fd344f3d4ef555496e67b893031436b2a4da9cbc4ab9f572afe"
+        },
+        {
+          "path": "Content/Textures/corrugated_iron_02/T_corrugated_iron_02_diffuse_2k.uasset",
+          "size": 2336518,
+          "sha256": "385af335c187b1ff42255dab6d82864623943be19afc42850e3a8aa56c5a4458"
+        },
+        {
+          "path": "Content/Textures/corrugated_iron_02/T_corrugated_iron_02_nor_gl_2k.uasset",
+          "size": 2189925,
+          "sha256": "76f6551126090be3578076154070983c3a59a81aecc1b71a546aca3ca2c25000"
+        },
+        {
+          "path": "Content/Textures/corrugated_iron_02/T_corrugated_iron_02_rough_2k.uasset",
+          "size": 3503816,
+          "sha256": "fd624008b3fd93d5623d9b9be569a462afb90abc5f1c21036c65be306fbe6843"
+        },
+        {
+          "path": "Content/Textures/dirty_tiles/T_dirty_tiles_diffuse_2k.uasset",
+          "size": 2491459,
+          "sha256": "ab2a5a9cf89863b9efe65aeafb881a2d191bce6ee33f65774cf0b64744bd2487"
+        },
+        {
+          "path": "Content/Textures/dirty_tiles/T_dirty_tiles_nor_gl_2k.uasset",
+          "size": 2698869,
+          "sha256": "9eb53c6d55facd1586562a68be5ede8d4109e483cb433fa648f89d13279ec340"
+        },
+        {
+          "path": "Content/Textures/dirty_tiles/T_dirty_tiles_rough_2k.uasset",
+          "size": 2302722,
+          "sha256": "2a092e6edffdd5a0924d29fbe2d579edbfdd09dea8a8bb03c49c4f31756aea10"
+        },
+        {
+          "path": "Content/Textures/granite_tile/T_granite_tile_diffuse_2k.uasset",
+          "size": 2949789,
+          "sha256": "25b3efb6bfaf7d442b2fe8916bde9315707003c7242cbd547da4bdb8a2f669b3"
+        },
+        {
+          "path": "Content/Textures/granite_tile/T_granite_tile_nor_gl_2k.uasset",
+          "size": 2497984,
+          "sha256": "9f653ffc7b052a9d6032218035b3385825bafb1e464d1d0e35fe866d869979da"
+        },
+        {
+          "path": "Content/Textures/granite_tile/T_granite_tile_rough_2k.uasset",
+          "size": 2749014,
+          "sha256": "78fc2d7acc18bce7e5fc2330f57cbef021ab7324dee8fbbb5d3ee388375618d4"
+        },
+        {
+          "path": "Content/Textures/metal_plate_02/T_metal_plate_02_diffuse_2k.uasset",
+          "size": 2615273,
+          "sha256": "4fb72467c22e391e42b2452bb060af393f22dc9dbedbc8b26c203952327686dd"
+        },
+        {
+          "path": "Content/Textures/metal_plate_02/T_metal_plate_02_nor_gl_2k.uasset",
+          "size": 576518,
+          "sha256": "5afe0efe2d0219552a426020286471d61b4ed632c84318da2873339dd11be545"
+        },
+        {
+          "path": "Content/Textures/metal_plate_02/T_metal_plate_02_rough_2k.uasset",
+          "size": 3829285,
+          "sha256": "34736975a72c0a7a2260ef7681a69cd9b90d811477caf5ad6985efebf6b909fd"
+        },
+        {
+          "path": "Content/Textures/painted_plaster_wall/T_painted_plaster_wall_diffuse_2k.uasset",
+          "size": 3144192,
+          "sha256": "3c610e4ecd9fa2c2321070652a7601d2ffd93b42555a49353286f3eb02c7b79c"
+        },
+        {
+          "path": "Content/Textures/painted_plaster_wall/T_painted_plaster_wall_nor_gl_2k.uasset",
+          "size": 4059946,
+          "sha256": "46d0da405b7d9ce21e666bc3a0ea4870d9b43cef67bec2d73200dddd1a874f44"
+        },
+        {
+          "path": "Content/Textures/painted_plaster_wall/T_painted_plaster_wall_rough_2k.uasset",
+          "size": 1606709,
+          "sha256": "d60b0cd07107c4f99e19aeaf16737eda4eb8a5368c95d9c0af145fb6d0a9eea1"
+        },
+        {
+          "path": "Content/Textures/wood_planks_dirt/T_wood_planks_dirt_diffuse_2k.uasset",
+          "size": 3755895,
+          "sha256": "a341d996f502dfb77607105bbf26cb970194f5530541d64643f3cd7abdc8b993"
+        },
+        {
+          "path": "Content/Textures/wood_planks_dirt/T_wood_planks_dirt_nor_gl_2k.uasset",
+          "size": 2222205,
+          "sha256": "5ccf86b5f545d243ad8e2c64f9039a3c4184132041fcc57358d69c578b0d5e74"
+        },
+        {
+          "path": "Content/Textures/wood_planks_dirt/T_wood_planks_dirt_rough_2k.uasset",
+          "size": 2191827,
+          "sha256": "7f40fc38bc0958dd94319abe3ec2b36f0069297eca556148f16776b1ed8dbb65"
+        },
+        {
+          "path": "MCGPack_BlrNeighbourhood.uplugin",
+          "size": 571,
+          "sha256": "fe067e90465113f170a35259dcb3ea8cfe5fe45a1a8bb521af1c7b9294b588a8"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,499 @@
+{
+  "schema": "maads.pack/1",
+  "id": "maads.blr.roads",
+  "version": "1.0.0",
+  "min_mcg": "0.1.0",
+  "name": "Bengaluru Roads - lanes, junctions, footpaths, dividers",
+  "changelog": "First release.",
+  "licence": {
+    "id": "MAADS-Original+PolyHaven-CC0+Sketchfab-CC-BY",
+    "redistributable": true
+  },
+  "assets": [
+    "MCG-BLR-RD-001",
+    "MCG-BLR-RD-002",
+    "MCG-BLR-RD-003",
+    "MCG-BLR-RD-004",
+    "MCG-BLR-RD-005",
+    "MCG-BLR-RD-006",
+    "MCG-BLR-RD-007",
+    "MCG-BLR-RD-008",
+    "MCG-BLR-RD-009",
+    "MCG-BLR-RD-010",
+    "MCG-BLR-RD-011",
+    "MCG-BLR-RD-012",
+    "MCG-BLR-RD-013",
+    "MCG-BLR-RD-014",
+    "MCG-BLR-RD-015",
+    "MCG-BLR-RD-016",
+    "MCG-BLR-RD-017",
+    "MCG-BLR-RD-018",
+    "MCG-BLR-RD-019",
+    "MCG-BLR-RD-020",
+    "MCG-BLR-RD-021",
+    "MCG-BLR-RD-022",
+    "MCG-BLR-RD-023",
+    "MCG-BLR-RD-024",
+    "MCG-BLR-RD-025",
+    "MCG-BLR-RD-026",
+    "MCG-BLR-RD-027"
+  ],
+  "depends": [],
+  "payloads": {
+    "ue5.8": {
+      "mount": "/MCGPack_BlrRoads",
+      "files": [
+        {
+          "path": "CREDITS.md",
+          "size": 3001,
+          "sha256": "59ec5156d91169a30e56767e16f6a7da84adc9b0e7e68a373411e698cf217e09"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_ROAD_FOOTPATH.uasset",
+          "size": 1764,
+          "sha256": "159ac6379e9ec6cbf5140ad5aa828f560ab365a78fca0158c9b7cdefe34eb763"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_ROAD_MARKING.uasset",
+          "size": 1755,
+          "sha256": "bd897f97af48ed190c945b6587a396f4695b299059005f93a494c3144ca904db"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_ROAD_MEDIAN.uasset",
+          "size": 1746,
+          "sha256": "d7625bc16c16f128798590d436c6dd97c65601085580176f71f183109b06687b"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_ROAD_MODULE.uasset",
+          "size": 1746,
+          "sha256": "1253a80c56a63fae758847fedca5223d54cf122e23d36cffc2f3096e91da06b6"
+        },
+        {
+          "path": "Content/Definitions/Categories/MCGCat_Root.uasset",
+          "size": 1559,
+          "sha256": "6521ab89c055e7428802d02827c1a420fc1f518fae901ee8abba956aac2d5b2c"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_FP_Paver_Grey.uasset",
+          "size": 3948,
+          "sha256": "909b5720f1d4dc66a5c848926b921f6c94cfdbbd07e91e561ecaffec71dcaed6"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_FP_Ramp_Accessible.uasset",
+          "size": 4012,
+          "sha256": "22fd4dc85b2765e55abc12e66adc2b239ff5492fa36ccdde04485d7746930339"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_FP_Standard_Red.uasset",
+          "size": 4163,
+          "sha256": "16628332a8e2c7cdbfdc09ea493c43b6347ab8e119949c53ce978f626e6b7ac9"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_FP_Tactile.uasset",
+          "size": 4190,
+          "sha256": "41b82fca6fd71a325637c16456e0c28e50c801b4d16ba0611c77d148bb8c9997"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_FP_TreePit.uasset",
+          "size": 4280,
+          "sha256": "ef1b72dd24a1f6e5b5038a58b4e82927e40f8bf218de8fe7776448f791f4e33e"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_KB_Kerb_BW.uasset",
+          "size": 3908,
+          "sha256": "f99b8eccd95f866631c48659b1fa369ec6fa5f9b78f300cbc35d23009847fe3e"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_KB_Kerb_Plain.uasset",
+          "size": 3850,
+          "sha256": "897dc1c3eb510a4851eb7787c56730f056bb1061ca14f2df2b70a9b200dd50f8"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_KB_Kerb_YB.uasset",
+          "size": 3909,
+          "sha256": "154b1b0550065133e0964a8ce959d44dd3cceb11faee9c320faa6719a9f0afeb"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MD_Cable_Barrier.uasset",
+          "size": 3977,
+          "sha256": "346a2bca63dd86ab08b6f008ffe2b99701ee9315f84b08d897ba387f50058dc1"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MD_Concrete_Divider.uasset",
+          "size": 4109,
+          "sha256": "30f00a8770c2ff104d8cec4e087217791773f28fc1d4856e349e1f3052799f72"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MD_CrashBarrier_WBeam.uasset",
+          "size": 3948,
+          "sha256": "b4caa63d32c65e4ae62cd8daac64b8b4b3eed13e23a98e58faeaa3e448bacd6a"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MD_Flexible_Bollards.uasset",
+          "size": 4126,
+          "sha256": "8ba1d2fe23645b7d039d77abaa88a92586fa4670f743ffdb401a94c967ccc02f"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MD_MetalRailing_Divider.uasset",
+          "size": 4069,
+          "sha256": "3764a04548697d41a8c9196723fda6a1fcb346c7a8e11786e8e3010b09aaa493"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MD_Raised_Median_Railing.uasset",
+          "size": 4463,
+          "sha256": "9814995f20de9beea7427aef54f78272fb8f7108f19f068fff3a9f6c9790a9bd"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MK_BusStop.uasset",
+          "size": 3901,
+          "sha256": "5add6d389f0cad167ae29bbdcdc7ed32785ee794d84bc8dab5568888975a91b7"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MK_LaneArrows.uasset",
+          "size": 3939,
+          "sha256": "d265623d9744d343792f926d394f90f41d1b9dc87c121c2a99e1885d99070a45"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MK_NoStopGrid.uasset",
+          "size": 3940,
+          "sha256": "bb0d699b3fbae0bc14842bbd3bb084c34d80fdcb952cfd10d8ec3f55ca745408"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MK_SpeedBreaker.uasset",
+          "size": 4063,
+          "sha256": "00de8b8e8ec0d2599a7761721497dee4fed42ed6d0481b5bfcd24795a42b4c19"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_MK_Zebra.uasset",
+          "size": 3874,
+          "sha256": "894516782c93e690ef40de41ffd43838cb728400f4acf372e0db79b760838ff1"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_RD_Curve_R25.uasset",
+          "size": 4022,
+          "sha256": "98237d4f9df50853daa6327a14c3fba94295d1c2b227fb2d04318035f37fb8cc"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_RD_Intersection_4Way.uasset",
+          "size": 4128,
+          "sha256": "c7ed8c1b1e1d19c8d096c7b1d61a4d7db8af911d51cf7e1cd9455dcd3994a3e9"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_RD_Main_4Lane.uasset",
+          "size": 4413,
+          "sha256": "5cd74b9f408547d1efc8d41fa0958befe720fcbd5d22f5b72ee07216042ad42b"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_RD_Main_6Lane.uasset",
+          "size": 4699,
+          "sha256": "1c3724e2319a7d5765abf7a456480e7ba603e079f4877a0a971047fe82b64faf"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_RD_Service_1Lane.uasset",
+          "size": 4454,
+          "sha256": "b48fd3c8d6565b34113050d7e3b8172a66804425e249c20e2461471f3e3c7e11"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_RD_Service_2Lane.uasset",
+          "size": 4454,
+          "sha256": "257b8b1ac483e58aa35780063a1aed8e3a5947a995b1937ed1d6d0d065d2e45d"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_RD_Street_Residential.uasset",
+          "size": 4424,
+          "sha256": "d3c501a38036b2c51aca5782b51560d8bf2d4402615fe75f1fb69827fea82589"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_RD_TJunction.uasset",
+          "size": 4119,
+          "sha256": "1ca3d78f7acdf6600f1610acb12b554b0051bc5e37502635a6cb05cb2b3222d3"
+        },
+        {
+          "path": "Content/Materials/MI_RD_Asphalt.uasset",
+          "size": 6072,
+          "sha256": "2bc66adbe23d15734c20ccf927c46bbd67b73d928ef1db225e1e25e967342152"
+        },
+        {
+          "path": "Content/Materials/MI_RD_AsphaltPatch.uasset",
+          "size": 6102,
+          "sha256": "a3c96d8e99bd843865bde57aefe0f3255fcbbd4dcaec44a58302f39e0702ea37"
+        },
+        {
+          "path": "Content/Materials/MI_RD_AsphaltWorn.uasset",
+          "size": 6096,
+          "sha256": "25ccf08b0bdac7e0430758136ddc7eca3f9d9b8d3e8de9af5259d143f065b2ef"
+        },
+        {
+          "path": "Content/Materials/MI_RD_BollardOrange.uasset",
+          "size": 4506,
+          "sha256": "f69fd44fcd74a75504011edde965dae01db64d83a372d1b5265da6352447264b"
+        },
+        {
+          "path": "Content/Materials/MI_RD_CastIron.uasset",
+          "size": 4476,
+          "sha256": "a0921447d85ba4c42669b6c253cc0f89eab63b8f4a7bda840fc7bebca4cafc54"
+        },
+        {
+          "path": "Content/Materials/MI_RD_Concrete.uasset",
+          "size": 6123,
+          "sha256": "45ed200aaad631909fe8fb9a5d758ed5cc3806316eb68f8a393a107bc2261c32"
+        },
+        {
+          "path": "Content/Materials/MI_RD_Galvanised.uasset",
+          "size": 4488,
+          "sha256": "cb129fbcc684cf65a1fa9eb76173d7bc8d2afab8dbea179f88f192fe9f5aa656"
+        },
+        {
+          "path": "Content/Materials/MI_RD_PaintBlack.uasset",
+          "size": 4488,
+          "sha256": "35b6373f183bcc8dcc56142386f8f17a1ccf3507da8a159aec6102e07513c3a5"
+        },
+        {
+          "path": "Content/Materials/MI_RD_PaintBlue.uasset",
+          "size": 4482,
+          "sha256": "a01ee79c7951cae111c19e50236512c49054ca299c7f3d5db058253b73d5736c"
+        },
+        {
+          "path": "Content/Materials/MI_RD_PaintWhite.uasset",
+          "size": 4488,
+          "sha256": "6c5ba12480eb0ea2cf0821aa18eb18f251023b5e52b0b65aa2622fe9266f758c"
+        },
+        {
+          "path": "Content/Materials/MI_RD_PaintYellow.uasset",
+          "size": 4494,
+          "sha256": "474b583549cabe38afbd32278a68e73c22a6814a9e7983ec1d2fbb4ef6ba64a7"
+        },
+        {
+          "path": "Content/Materials/MI_RD_PaverGrey.uasset",
+          "size": 6129,
+          "sha256": "6f6ff964de4e6cd936c3587be00bbbe9c20b73becc6c880ee716ec348eb27d44"
+        },
+        {
+          "path": "Content/Materials/MI_RD_PaverRed.uasset",
+          "size": 6087,
+          "sha256": "eede61d8ad61fa401cf7223a160af3532f3c77d43ed5204b88a1fe4bec17e262"
+        },
+        {
+          "path": "Content/Materials/MI_RD_RailPaint.uasset",
+          "size": 4482,
+          "sha256": "c4196b097c47c42cabcb885eaf4e71c3035e8b19aebef37735535534dd427562"
+        },
+        {
+          "path": "Content/Materials/MI_RD_Reflective.uasset",
+          "size": 4488,
+          "sha256": "df37ce8e68d2c2564381707645db2cbc3f878c39dee406b40d6524920ce55949"
+        },
+        {
+          "path": "Content/Materials/MI_RD_Soil.uasset",
+          "size": 4452,
+          "sha256": "5ec4ab9f9c341b629c90d5f8a9dcf2dae42d6ada2ef47781666ce51185079a52"
+        },
+        {
+          "path": "Content/Materials/MI_RD_Tactile.uasset",
+          "size": 4470,
+          "sha256": "3eeb01503c7509db2812eee0ea613d735bfbea5daae615588576b8d13c4f6613"
+        },
+        {
+          "path": "Content/Meshes/SM_FP_Paver_Grey.uasset",
+          "size": 58932,
+          "sha256": "08baf33778a14917d2f2a75787c0ef7bc03fb2c81525f562a47ece1cf5ef2db7"
+        },
+        {
+          "path": "Content/Meshes/SM_FP_Ramp_Accessible.uasset",
+          "size": 15192,
+          "sha256": "da2038ea23295423f03031ee49f3edbf8450f2f482dcebdac53f2c3e126895d8"
+        },
+        {
+          "path": "Content/Meshes/SM_FP_Standard_Red.uasset",
+          "size": 60931,
+          "sha256": "90da9b500cee63f809c9345f64a3e17d331087159491a9ce116fa12a93b1db8c"
+        },
+        {
+          "path": "Content/Meshes/SM_FP_Tactile.uasset",
+          "size": 69303,
+          "sha256": "14fd291e4c323dcb868cb5cca80f021f1435acf0a1b840defe86afe06eb02c52"
+        },
+        {
+          "path": "Content/Meshes/SM_FP_TreePit.uasset",
+          "size": 64218,
+          "sha256": "a384661b6c5b702907d353dd83f2f7d7e16db16a5356fd1e18579e4323f0e51a"
+        },
+        {
+          "path": "Content/Meshes/SM_KB_Kerb_BW.uasset",
+          "size": 58108,
+          "sha256": "2994c597a3b3e5d6581a8a950ca1b55c0de7283950776f60cc3671312d93e266"
+        },
+        {
+          "path": "Content/Meshes/SM_KB_Kerb_Plain.uasset",
+          "size": 57096,
+          "sha256": "12eb69f91ecc6622030086ffb7b7a83a27ccec280ba7e16a322f759f94d26a7f"
+        },
+        {
+          "path": "Content/Meshes/SM_KB_Kerb_YB.uasset",
+          "size": 58553,
+          "sha256": "13eaf87d1309f7df6a80b58b3eb784155b988ace6493759f33cc1bcd4a6f0b6a"
+        },
+        {
+          "path": "Content/Meshes/SM_MD_Cable_Barrier.uasset",
+          "size": 19842,
+          "sha256": "485883a499193ad64a2dcc524edeab52e50c22361f432cbd8cd3f3164f5f7451"
+        },
+        {
+          "path": "Content/Meshes/SM_MD_Concrete_Divider.uasset",
+          "size": 32855,
+          "sha256": "e2efb3b59faca734cf7a2c97e9e6476024b3f1f9745a60657d694b91c825f6f4"
+        },
+        {
+          "path": "Content/Meshes/SM_MD_CrashBarrier_WBeam.uasset",
+          "size": 21587,
+          "sha256": "d6c4342df5b1a47e7cace02652d9c6b677918f6ab121f0af8e89fd94f9ea3f90"
+        },
+        {
+          "path": "Content/Meshes/SM_MD_Flexible_Bollards.uasset",
+          "size": 41748,
+          "sha256": "bd391b817620ae52b57d225fc1112f7bc751828c6fd99d3c62800e74dabdd559"
+        },
+        {
+          "path": "Content/Meshes/SM_MD_MetalRailing_Divider.uasset",
+          "size": 40010,
+          "sha256": "bdfe2c1a18fe057773a685d6ee8ef972b4618f3df86ed95a19c305f0972082d4"
+        },
+        {
+          "path": "Content/Meshes/SM_MD_Raised_Median_Railing.uasset",
+          "size": 155160,
+          "sha256": "0986d2ecbae765e13e0c80aa26616bcce0d10cc3e2a3b7dcfd614f9d62fd7af7"
+        },
+        {
+          "path": "Content/Meshes/SM_MK_BusStop.uasset",
+          "size": 39954,
+          "sha256": "c000837ab53bc8ab50c0a329b25ab366875414ec7ba446fe0deeb0249f3b83f0"
+        },
+        {
+          "path": "Content/Meshes/SM_MK_LaneArrows.uasset",
+          "size": 15411,
+          "sha256": "c595d9598240b3095a23d5f4e8fe689179c95d3b1a95fd17ccf124befe47709a"
+        },
+        {
+          "path": "Content/Meshes/SM_MK_NoStopGrid.uasset",
+          "size": 17454,
+          "sha256": "ef632bf23c197c78fdd0bb0945f828fa8909e3a8765a422b29701e71b34c78af"
+        },
+        {
+          "path": "Content/Meshes/SM_MK_SpeedBreaker.uasset",
+          "size": 35629,
+          "sha256": "e936cbf8db0906de0e2fe42a014ca060a8fc8497521d1a0b89f349f345e43a38"
+        },
+        {
+          "path": "Content/Meshes/SM_MK_Zebra.uasset",
+          "size": 15643,
+          "sha256": "6c9e77dbec370aebd50d6c5c617b7fd643bd4ddeeddd466996beeffb7473ca8a"
+        },
+        {
+          "path": "Content/Meshes/SM_RD_Curve_R25.uasset",
+          "size": 22408,
+          "sha256": "b8bffb6e43dad89046b08331e7427bf3c41bf6075cab00216f6d7461bd4bd91d"
+        },
+        {
+          "path": "Content/Meshes/SM_RD_Intersection_4Way.uasset",
+          "size": 24593,
+          "sha256": "e4edd3dc3a93bd86b8a203acdfa8d70bc46739a61abdcd1f46f7715a7163fe92"
+        },
+        {
+          "path": "Content/Meshes/SM_RD_Main_4Lane.uasset",
+          "size": 106423,
+          "sha256": "7c70756e7e7f9637fcb85157ad2614d2c5b82cb14858ed29995a74d23b8827d5"
+        },
+        {
+          "path": "Content/Meshes/SM_RD_Main_6Lane.uasset",
+          "size": 233824,
+          "sha256": "6f073cbbb1d93db1a7f8964ddd2929356d4f30d2f4147741b97f5974587f20fe"
+        },
+        {
+          "path": "Content/Meshes/SM_RD_Service_1Lane.uasset",
+          "size": 105857,
+          "sha256": "48c56ae4a93d1015e99ffea9aef28ba1e1d7be7632b9e05b452d8ef2d455b74e"
+        },
+        {
+          "path": "Content/Meshes/SM_RD_Service_2Lane.uasset",
+          "size": 105734,
+          "sha256": "93dd39c419fd16d6b53674605a0bdb3a02fa6d39a6acb86c2d066111272059a8"
+        },
+        {
+          "path": "Content/Meshes/SM_RD_Street_Residential.uasset",
+          "size": 23605,
+          "sha256": "835d3a04119b78b023ccace7b97d8d257db9a4aeec76cea18119e74b2908bf39"
+        },
+        {
+          "path": "Content/Meshes/SM_RD_TJunction.uasset",
+          "size": 67155,
+          "sha256": "afe557d3aa55a324962c75cf0e6313a6666d8864d66f8c606650f7642559aef8"
+        },
+        {
+          "path": "Content/Textures/asphalt_01/T_asphalt_01_diffuse_2k.uasset",
+          "size": 3129452,
+          "sha256": "6841cab3fabd195f6b37f0ad732b922a7d257dc622a3ca3fa99061a8d361e967"
+        },
+        {
+          "path": "Content/Textures/asphalt_01/T_asphalt_01_nor_gl_2k.uasset",
+          "size": 4856809,
+          "sha256": "d2bc45235425e7b8e09654737ad72345c9eb2bc137bc178079779ef88453764f"
+        },
+        {
+          "path": "Content/Textures/asphalt_01/T_asphalt_01_rough_2k.uasset",
+          "size": 1610494,
+          "sha256": "79e3326459f7af7e49824c3d8562e27820e6194761afde2089e4ddcd9a2505d0"
+        },
+        {
+          "path": "Content/Textures/asphalt_03/T_asphalt_03_diffuse_2k.uasset",
+          "size": 3734532,
+          "sha256": "d7dedabc06b9eaa8c7ace525c38f1d6fa34057159e7a0efe7c92c016f2d290aa"
+        },
+        {
+          "path": "Content/Textures/asphalt_03/T_asphalt_03_nor_gl_2k.uasset",
+          "size": 4347604,
+          "sha256": "af1ab1d835a540efa1093045393dd1c663e69da3f9c661fce1679c7a27794e7b"
+        },
+        {
+          "path": "Content/Textures/asphalt_03/T_asphalt_03_rough_2k.uasset",
+          "size": 2929187,
+          "sha256": "15d166609d9b3f52f286ee1b4c90af82a703aaad188022e2b20177eea4d79485"
+        },
+        {
+          "path": "Content/Textures/concrete_pavers/T_concrete_pavers_diffuse_2k.uasset",
+          "size": 3097850,
+          "sha256": "3b7d9b4f84783b0a22005c99d95363c4530de5e7b70c73c4890888ab237fcb65"
+        },
+        {
+          "path": "Content/Textures/concrete_pavers/T_concrete_pavers_nor_gl_2k.uasset",
+          "size": 3735424,
+          "sha256": "8de476c26eca55cf9b42727f099789e5783f469e957003b5d74ce391a3252302"
+        },
+        {
+          "path": "Content/Textures/concrete_pavers/T_concrete_pavers_rough_2k.uasset",
+          "size": 1335890,
+          "sha256": "578e95a37cc4674661f4e83ff7f5d885d296802893ba2c24580b090fadf44c48"
+        },
+        {
+          "path": "Content/Textures/pavement_06/T_pavement_06_diffuse_2k.uasset",
+          "size": 3836110,
+          "sha256": "a37dfdbb3f07f81ada5d4e5c3772892264784236ba980af9809e3867f336bdea"
+        },
+        {
+          "path": "Content/Textures/pavement_06/T_pavement_06_nor_gl_2k.uasset",
+          "size": 4217282,
+          "sha256": "4578e5d98c363d88f81cab3d906b86aa11b2ea9cc9fcc10f74628d14343f655a"
+        },
+        {
+          "path": "Content/Textures/pavement_06/T_pavement_06_rough_2k.uasset",
+          "size": 1982264,
+          "sha256": "6300a69d32dd9d10056c60864fc3418657e3891f3e45b03ac001e96f51046b27"
+        },
+        {
+          "path": "MCGPack_BlrRoads.uplugin",
+          "size": 569,
+          "sha256": "b86570ce49821264ad3edf0ef6db6ae8a742e363f3b171537c331403b0b8f8bf"
+        }
+      ]
+    }
+  }
+}

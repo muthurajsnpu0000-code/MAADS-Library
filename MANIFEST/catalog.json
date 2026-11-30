@@ -18,6 +18,54 @@
       "size_bytes": 46620561
     },
     {
+      "id": "maads.blr.roads",
+      "version": "1.0.0",
+      "min_mcg": "0.1.0",
+      "status": "published",
+      "name": "Bengaluru Roads - lanes, junctions, footpaths, dividers",
+      "city": "Bengaluru",
+      "categories": [],
+      "licence": "MAADS-Original+PolyHaven-CC0+Sketchfab-CC-BY",
+      "manifest": "MANIFEST/packs/maads.blr.roads/1.0.0/pack.json",
+      "size_bytes": 40589568
+    },
+    {
+      "id": "maads.blr.shops",
+      "version": "1.0.0",
+      "min_mcg": "0.1.0",
+      "status": "published",
+      "name": "Bengaluru Shops - shopfronts, darshinis, traditional shops",
+      "city": "Bengaluru",
+      "categories": [],
+      "licence": "MAADS-Original+PolyHaven-CC0+Sketchfab-CC-BY",
+      "manifest": "MANIFEST/packs/maads.blr.shops/1.0.0/pack.json",
+      "size_bytes": 122172434
+    },
+    {
+      "id": "maads.blr.modular",
+      "version": "1.0.0",
+      "min_mcg": "0.1.0",
+      "status": "published",
+      "name": "Bengaluru Modular Components - structure, facades, openings, decals",
+      "city": "Bengaluru",
+      "categories": [],
+      "licence": "MAADS-Original+PolyHaven-CC0+Sketchfab-CC-BY",
+      "manifest": "MANIFEST/packs/maads.blr.modular/1.0.0/pack.json",
+      "size_bytes": 108879250
+    },
+    {
+      "id": "maads.blr.neighbourhood",
+      "version": "1.0.0",
+      "min_mcg": "0.1.0",
+      "status": "published",
+      "name": "Bengaluru Neighbourhood & Commercial Library",
+      "city": "Bengaluru",
+      "categories": [],
+      "licence": "MAADS-Original+PolyHaven-CC0+Sketchfab-CC-BY",
+      "manifest": "MANIFEST/packs/maads.blr.neighbourhood/1.0.0/pack.json",
+      "size_bytes": 113391582
+    },
+    {
       "id": "maads.blr.flyover",
       "version": "1.0.0",
       "min_mcg": "0.1.0",
@@ -28,6 +76,18 @@
       "licence": "MAADS-Original+PolyHaven-CC0",
       "manifest": "MANIFEST/packs/maads.blr.flyover/1.0.0/pack.json",
       "size_bytes": 17381467
+    },
+    {
+      "id": "maads.blr.commercial",
+      "version": "1.0.0",
+      "min_mcg": "0.1.0",
+      "status": "published",
+      "name": "Bengaluru Modern Retail, Malls & Offices",
+      "city": "Bengaluru",
+      "categories": [],
+      "licence": "MAADS-Original+PolyHaven-CC0+Sketchfab-CC-BY",
+      "manifest": "MANIFEST/packs/maads.blr.commercial/1.0.0/pack.json",
+      "size_bytes": 90992308
     }
   ],
   "assets": [
@@ -201,6 +261,5763 @@
       ],
       "version": 1,
       "thumbnail": "PACKS/maads.blr.street/1.0.0/thumbnails/MCG-BLR-ST-009.png"
+    },
+    {
+      "id": "MCG-BLR-RD-001",
+      "pack": "maads.blr.roads",
+      "name": "FP Paver Grey",
+      "type": "STREET_PROP",
+      "category": "ROAD-FOOTPATH",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-FOOTPATH"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        265.0,
+        50.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-001.png"
+    },
+    {
+      "id": "MCG-BLR-RD-002",
+      "pack": "maads.blr.roads",
+      "name": "FP Ramp Accessible",
+      "type": "STREET_PROP",
+      "category": "ROAD-FOOTPATH",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-FOOTPATH"
+      ],
+      "dimensions_cm": [
+        200.0,
+        120.0,
+        17.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-002.png"
+    },
+    {
+      "id": "MCG-BLR-RD-003",
+      "pack": "maads.blr.roads",
+      "name": "FP Standard Red",
+      "type": "STREET_PROP",
+      "category": "ROAD-FOOTPATH",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-FOOTPATH"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        265.0,
+        50.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-003.png"
+    },
+    {
+      "id": "MCG-BLR-RD-004",
+      "pack": "maads.blr.roads",
+      "name": "FP Tactile",
+      "type": "STREET_PROP",
+      "category": "ROAD-FOOTPATH",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-FOOTPATH"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        265.0,
+        50.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-004.png"
+    },
+    {
+      "id": "MCG-BLR-RD-005",
+      "pack": "maads.blr.roads",
+      "name": "FP TreePit",
+      "type": "STREET_PROP",
+      "category": "ROAD-FOOTPATH",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-FOOTPATH"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        265.0,
+        50.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-005.png"
+    },
+    {
+      "id": "MCG-BLR-RD-006",
+      "pack": "maads.blr.roads",
+      "name": "KB Kerb BW",
+      "type": "STREET_PROP",
+      "category": "ROAD-FOOTPATH",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-FOOTPATH"
+      ],
+      "dimensions_cm": [
+        999.0,
+        15.0,
+        20.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-006.png"
+    },
+    {
+      "id": "MCG-BLR-RD-007",
+      "pack": "maads.blr.roads",
+      "name": "KB Kerb Plain",
+      "type": "STREET_PROP",
+      "category": "ROAD-FOOTPATH",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-FOOTPATH"
+      ],
+      "dimensions_cm": [
+        999.0,
+        15.0,
+        20.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-007.png"
+    },
+    {
+      "id": "MCG-BLR-RD-008",
+      "pack": "maads.blr.roads",
+      "name": "KB Kerb YB",
+      "type": "STREET_PROP",
+      "category": "ROAD-FOOTPATH",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-FOOTPATH"
+      ],
+      "dimensions_cm": [
+        999.0,
+        15.0,
+        30.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-008.png"
+    },
+    {
+      "id": "MCG-BLR-RD-009",
+      "pack": "maads.blr.roads",
+      "name": "MD Cable Barrier",
+      "type": "STREET_PROP",
+      "category": "ROAD-MEDIAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MEDIAN"
+      ],
+      "dimensions_cm": [
+        1008.0,
+        8.0,
+        90.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-009.png"
+    },
+    {
+      "id": "MCG-BLR-RD-010",
+      "pack": "maads.blr.roads",
+      "name": "MD Concrete Divider",
+      "type": "STREET_PROP",
+      "category": "ROAD-MEDIAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MEDIAN"
+      ],
+      "dimensions_cm": [
+        996.0,
+        61.0,
+        80.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-010.png"
+    },
+    {
+      "id": "MCG-BLR-RD-011",
+      "pack": "maads.blr.roads",
+      "name": "MD CrashBarrier WBeam",
+      "type": "STREET_PROP",
+      "category": "ROAD-MEDIAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MEDIAN"
+      ],
+      "dimensions_cm": [
+        1010.0,
+        23.0,
+        77.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-011.png"
+    },
+    {
+      "id": "MCG-BLR-RD-012",
+      "pack": "maads.blr.roads",
+      "name": "MD Flexible Bollards",
+      "type": "STREET_PROP",
+      "category": "ROAD-MEDIAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MEDIAN"
+      ],
+      "dimensions_cm": [
+        904.0,
+        24.0,
+        75.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-012.png"
+    },
+    {
+      "id": "MCG-BLR-RD-013",
+      "pack": "maads.blr.roads",
+      "name": "MD MetalRailing Divider",
+      "type": "STREET_PROP",
+      "category": "ROAD-MEDIAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MEDIAN"
+      ],
+      "dimensions_cm": [
+        1006.0,
+        40.0,
+        122.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-013.png"
+    },
+    {
+      "id": "MCG-BLR-RD-014",
+      "pack": "maads.blr.roads",
+      "name": "MD Raised Median Railing",
+      "type": "STREET_PROP",
+      "category": "ROAD-MEDIAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MEDIAN"
+      ],
+      "dimensions_cm": [
+        1016.0,
+        180.0,
+        125.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-014.png"
+    },
+    {
+      "id": "MCG-BLR-RD-015",
+      "pack": "maads.blr.roads",
+      "name": "MK BusStop",
+      "type": "STREET_PROP",
+      "category": "ROAD-MARKING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MARKING"
+      ],
+      "dimensions_cm": [
+        500.0,
+        500.0,
+        5.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-015.png"
+    },
+    {
+      "id": "MCG-BLR-RD-016",
+      "pack": "maads.blr.roads",
+      "name": "MK LaneArrows",
+      "type": "STREET_PROP",
+      "category": "ROAD-MARKING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MARKING"
+      ],
+      "dimensions_cm": [
+        500.0,
+        500.0,
+        5.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-016.png"
+    },
+    {
+      "id": "MCG-BLR-RD-017",
+      "pack": "maads.blr.roads",
+      "name": "MK NoStopGrid",
+      "type": "STREET_PROP",
+      "category": "ROAD-MARKING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MARKING"
+      ],
+      "dimensions_cm": [
+        500.0,
+        500.0,
+        5.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-017.png"
+    },
+    {
+      "id": "MCG-BLR-RD-018",
+      "pack": "maads.blr.roads",
+      "name": "MK SpeedBreaker",
+      "type": "STREET_PROP",
+      "category": "ROAD-MARKING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MARKING"
+      ],
+      "dimensions_cm": [
+        500.0,
+        500.0,
+        15.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-018.png"
+    },
+    {
+      "id": "MCG-BLR-RD-019",
+      "pack": "maads.blr.roads",
+      "name": "MK Zebra",
+      "type": "STREET_PROP",
+      "category": "ROAD-MARKING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MARKING"
+      ],
+      "dimensions_cm": [
+        500.0,
+        500.0,
+        5.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-019.png"
+    },
+    {
+      "id": "MCG-BLR-RD-020",
+      "pack": "maads.blr.roads",
+      "name": "RD Curve R25",
+      "type": "STREET_PROP",
+      "category": "ROAD-MODULE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MODULE"
+      ],
+      "dimensions_cm": [
+        2865.0,
+        2865.0,
+        18.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-020.png"
+    },
+    {
+      "id": "MCG-BLR-RD-021",
+      "pack": "maads.blr.roads",
+      "name": "RD Intersection 4Way",
+      "type": "STREET_PROP",
+      "category": "ROAD-MODULE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MODULE"
+      ],
+      "dimensions_cm": [
+        1400.0,
+        1400.0,
+        25.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-021.png"
+    },
+    {
+      "id": "MCG-BLR-RD-022",
+      "pack": "maads.blr.roads",
+      "name": "RD Main 4Lane",
+      "type": "STREET_PROP",
+      "category": "ROAD-MODULE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MODULE"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        1430.0,
+        43.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-022.png"
+    },
+    {
+      "id": "MCG-BLR-RD-023",
+      "pack": "maads.blr.roads",
+      "name": "RD Main 6Lane",
+      "type": "STREET_PROP",
+      "category": "ROAD-MODULE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MODULE"
+      ],
+      "dimensions_cm": [
+        1016.0,
+        2330.0,
+        150.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-023.png"
+    },
+    {
+      "id": "MCG-BLR-RD-024",
+      "pack": "maads.blr.roads",
+      "name": "RD Service 1Lane",
+      "type": "STREET_PROP",
+      "category": "ROAD-MODULE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MODULE"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        430.0,
+        43.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-024.png"
+    },
+    {
+      "id": "MCG-BLR-RD-025",
+      "pack": "maads.blr.roads",
+      "name": "RD Service 2Lane",
+      "type": "STREET_PROP",
+      "category": "ROAD-MODULE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MODULE"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        730.0,
+        43.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-025.png"
+    },
+    {
+      "id": "MCG-BLR-RD-026",
+      "pack": "maads.blr.roads",
+      "name": "RD Street Residential",
+      "type": "STREET_PROP",
+      "category": "ROAD-MODULE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MODULE"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        550.0,
+        27.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-026.png"
+    },
+    {
+      "id": "MCG-BLR-RD-027",
+      "pack": "maads.blr.roads",
+      "name": "RD TJunction",
+      "type": "STREET_PROP",
+      "category": "ROAD-MODULE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "ROAD-MODULE"
+      ],
+      "dimensions_cm": [
+        1400.0,
+        1415.0,
+        43.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.roads/1.0.0/thumbnails/MCG-BLR-RD-027.png"
+    },
+    {
+      "id": "MCG-BLR-SH-001",
+      "pack": "maads.blr.shops",
+      "name": "SF Bays Double G2",
+      "type": "STREET_PROP",
+      "category": "SHOP-BAYS",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-BAYS"
+      ],
+      "dimensions_cm": [
+        816.0,
+        455.0,
+        1144.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-001.png"
+    },
+    {
+      "id": "MCG-BLR-SH-002",
+      "pack": "maads.blr.shops",
+      "name": "SF Bays Single G1",
+      "type": "STREET_PROP",
+      "category": "SHOP-BAYS",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-BAYS"
+      ],
+      "dimensions_cm": [
+        416.0,
+        475.0,
+        844.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-002.png"
+    },
+    {
+      "id": "MCG-BLR-SH-003",
+      "pack": "maads.blr.shops",
+      "name": "SF Bays Triple G3",
+      "type": "STREET_PROP",
+      "category": "SHOP-BAYS",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-BAYS"
+      ],
+      "dimensions_cm": [
+        1216.0,
+        475.0,
+        1444.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-003.png"
+    },
+    {
+      "id": "MCG-BLR-SH-004",
+      "pack": "maads.blr.shops",
+      "name": "SF Ext ACUnit",
+      "type": "STREET_PROP",
+      "category": "SHOP-EXT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-EXT"
+      ],
+      "dimensions_cm": [
+        80.0,
+        31.0,
+        55.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-004.png"
+    },
+    {
+      "id": "MCG-BLR-SH-005",
+      "pack": "maads.blr.shops",
+      "name": "SF Ext AwningRetract",
+      "type": "STREET_PROP",
+      "category": "SHOP-EXT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-EXT"
+      ],
+      "dimensions_cm": [
+        360.0,
+        161.1,
+        71.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-005.png"
+    },
+    {
+      "id": "MCG-BLR-SH-006",
+      "pack": "maads.blr.shops",
+      "name": "SF Ext Railing",
+      "type": "STREET_PROP",
+      "category": "SHOP-EXT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-EXT"
+      ],
+      "dimensions_cm": [
+        204.8,
+        5.0,
+        102.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-006.png"
+    },
+    {
+      "id": "MCG-BLR-SH-007",
+      "pack": "maads.blr.shops",
+      "name": "SF Ext Ramp",
+      "type": "STREET_PROP",
+      "category": "SHOP-EXT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-EXT"
+      ],
+      "dimensions_cm": [
+        120.0,
+        304.0,
+        131.9
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-007.png"
+    },
+    {
+      "id": "MCG-BLR-SH-008",
+      "pack": "maads.blr.shops",
+      "name": "SF Ext ShopCanopySheet",
+      "type": "STREET_PROP",
+      "category": "SHOP-EXT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-EXT"
+      ],
+      "dimensions_cm": [
+        400.0,
+        220.0,
+        288.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-008.png"
+    },
+    {
+      "id": "MCG-BLR-SH-009",
+      "pack": "maads.blr.shops",
+      "name": "SF Ext Steps3",
+      "type": "STREET_PROP",
+      "category": "SHOP-EXT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-EXT"
+      ],
+      "dimensions_cm": [
+        400.0,
+        90.0,
+        45.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-009.png"
+    },
+    {
+      "id": "MCG-BLR-SH-010",
+      "pack": "maads.blr.shops",
+      "name": "SF Ext UtilityBox",
+      "type": "STREET_PROP",
+      "category": "SHOP-EXT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-EXT"
+      ],
+      "dimensions_cm": [
+        80.0,
+        50.0,
+        130.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-010.png"
+    },
+    {
+      "id": "MCG-BLR-SH-011",
+      "pack": "maads.blr.shops",
+      "name": "SF Frame 4m",
+      "type": "STREET_PROP",
+      "category": "SHOP-FRONT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-FRONT"
+      ],
+      "dimensions_cm": [
+        416.0,
+        100.0,
+        432.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-011.png"
+    },
+    {
+      "id": "MCG-BLR-SH-012",
+      "pack": "maads.blr.shops",
+      "name": "SF Front CornerGlazed",
+      "type": "STREET_PROP",
+      "category": "SHOP-FRONT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-FRONT"
+      ],
+      "dimensions_cm": [
+        435.0,
+        455.0,
+        432.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-012.png"
+    },
+    {
+      "id": "MCG-BLR-SH-013",
+      "pack": "maads.blr.shops",
+      "name": "SF Front DoubleBay 8m",
+      "type": "STREET_PROP",
+      "category": "SHOP-FRONT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-FRONT"
+      ],
+      "dimensions_cm": [
+        816.0,
+        455.0,
+        432.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-013.png"
+    },
+    {
+      "id": "MCG-BLR-SH-014",
+      "pack": "maads.blr.shops",
+      "name": "SF Front GlassFull",
+      "type": "STREET_PROP",
+      "category": "SHOP-FRONT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-FRONT"
+      ],
+      "dimensions_cm": [
+        343.0,
+        388.0,
+        312.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-014.png"
+    },
+    {
+      "id": "MCG-BLR-SH-015",
+      "pack": "maads.blr.shops",
+      "name": "SF Front GlassSignBand",
+      "type": "STREET_PROP",
+      "category": "SHOP-FRONT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-FRONT"
+      ],
+      "dimensions_cm": [
+        343.0,
+        388.0,
+        311.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-015.png"
+    },
+    {
+      "id": "MCG-BLR-SH-016",
+      "pack": "maads.blr.shops",
+      "name": "SF Front HalfShutter",
+      "type": "STREET_PROP",
+      "category": "SHOP-FRONT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-FRONT"
+      ],
+      "dimensions_cm": [
+        340.0,
+        390.0,
+        310.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-016.png"
+    },
+    {
+      "id": "MCG-BLR-SH-017",
+      "pack": "maads.blr.shops",
+      "name": "SF Front Recessed",
+      "type": "STREET_PROP",
+      "category": "SHOP-FRONT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-FRONT"
+      ],
+      "dimensions_cm": [
+        343.0,
+        385.0,
+        312.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-017.png"
+    },
+    {
+      "id": "MCG-BLR-SH-018",
+      "pack": "maads.blr.shops",
+      "name": "SF Front ShutterClosed",
+      "type": "STREET_PROP",
+      "category": "SHOP-FRONT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-FRONT"
+      ],
+      "dimensions_cm": [
+        336.0,
+        31.0,
+        315.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-018.png"
+    },
+    {
+      "id": "MCG-BLR-SH-019",
+      "pack": "maads.blr.shops",
+      "name": "SF Front ShutterGrill",
+      "type": "STREET_PROP",
+      "category": "SHOP-FRONT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-FRONT"
+      ],
+      "dimensions_cm": [
+        336.0,
+        31.0,
+        315.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-019.png"
+    },
+    {
+      "id": "MCG-BLR-SH-020",
+      "pack": "maads.blr.shops",
+      "name": "SF Interior Darshini",
+      "type": "STREET_PROP",
+      "category": "SHOP-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-INTERIOR"
+      ],
+      "dimensions_cm": [
+        340.0,
+        380.0,
+        310.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-020.png"
+    },
+    {
+      "id": "MCG-BLR-SH-021",
+      "pack": "maads.blr.shops",
+      "name": "SF Interior Garments",
+      "type": "STREET_PROP",
+      "category": "SHOP-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-INTERIOR"
+      ],
+      "dimensions_cm": [
+        340.0,
+        380.0,
+        310.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-021.png"
+    },
+    {
+      "id": "MCG-BLR-SH-022",
+      "pack": "maads.blr.shops",
+      "name": "SF Interior Pharmacy",
+      "type": "STREET_PROP",
+      "category": "SHOP-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-INTERIOR"
+      ],
+      "dimensions_cm": [
+        340.0,
+        380.0,
+        310.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-022.png"
+    },
+    {
+      "id": "MCG-BLR-SH-023",
+      "pack": "maads.blr.shops",
+      "name": "SF Preset Bakery",
+      "type": "STREET_PROP",
+      "category": "SHOP-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-PRESET"
+      ],
+      "dimensions_cm": [
+        416.0,
+        516.0,
+        517.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-023.png"
+    },
+    {
+      "id": "MCG-BLR-SH-024",
+      "pack": "maads.blr.shops",
+      "name": "SF Preset Cafe",
+      "type": "STREET_PROP",
+      "category": "SHOP-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-PRESET"
+      ],
+      "dimensions_cm": [
+        416.0,
+        516.0,
+        488.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-024.png"
+    },
+    {
+      "id": "MCG-BLR-SH-025",
+      "pack": "maads.blr.shops",
+      "name": "SF Preset Darshini",
+      "type": "STREET_PROP",
+      "category": "SHOP-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-PRESET"
+      ],
+      "dimensions_cm": [
+        416.0,
+        516.0,
+        489.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-025.png"
+    },
+    {
+      "id": "MCG-BLR-SH-026",
+      "pack": "maads.blr.shops",
+      "name": "SF Preset Hardware",
+      "type": "STREET_PROP",
+      "category": "SHOP-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-PRESET"
+      ],
+      "dimensions_cm": [
+        416.0,
+        161.0,
+        488.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-026.png"
+    },
+    {
+      "id": "MCG-BLR-SH-027",
+      "pack": "maads.blr.shops",
+      "name": "SF Preset Mobiles",
+      "type": "STREET_PROP",
+      "category": "SHOP-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-PRESET"
+      ],
+      "dimensions_cm": [
+        416.0,
+        100.0,
+        489.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-027.png"
+    },
+    {
+      "id": "MCG-BLR-SH-028",
+      "pack": "maads.blr.shops",
+      "name": "SF Preset Pharmacy",
+      "type": "STREET_PROP",
+      "category": "SHOP-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-PRESET"
+      ],
+      "dimensions_cm": [
+        416.0,
+        455.0,
+        488.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-028.png"
+    },
+    {
+      "id": "MCG-BLR-SH-029",
+      "pack": "maads.blr.shops",
+      "name": "SF Preset Restaurant",
+      "type": "STREET_PROP",
+      "category": "SHOP-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-PRESET"
+      ],
+      "dimensions_cm": [
+        416.0,
+        516.0,
+        517.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-029.png"
+    },
+    {
+      "id": "MCG-BLR-SH-030",
+      "pack": "maads.blr.shops",
+      "name": "SF Preset Salon",
+      "type": "STREET_PROP",
+      "category": "SHOP-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-PRESET"
+      ],
+      "dimensions_cm": [
+        416.0,
+        455.0,
+        489.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-030.png"
+    },
+    {
+      "id": "MCG-BLR-SH-031",
+      "pack": "maads.blr.shops",
+      "name": "SF Preset Supermarket",
+      "type": "STREET_PROP",
+      "category": "SHOP-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-PRESET"
+      ],
+      "dimensions_cm": [
+        416.0,
+        455.0,
+        489.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-031.png"
+    },
+    {
+      "id": "MCG-BLR-SH-032",
+      "pack": "maads.blr.shops",
+      "name": "SF Preset Textiles",
+      "type": "STREET_PROP",
+      "category": "SHOP-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-PRESET"
+      ],
+      "dimensions_cm": [
+        416.0,
+        455.0,
+        517.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-032.png"
+    },
+    {
+      "id": "MCG-BLR-SH-033",
+      "pack": "maads.blr.shops",
+      "name": "SF Sign 3DLetters",
+      "type": "STREET_PROP",
+      "category": "SHOP-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-SIGN"
+      ],
+      "dimensions_cm": [
+        223.5,
+        16.0,
+        38.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-033.png"
+    },
+    {
+      "id": "MCG-BLR-SH-034",
+      "pack": "maads.blr.shops",
+      "name": "SF Sign BoxLit",
+      "type": "STREET_PROP",
+      "category": "SHOP-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-SIGN"
+      ],
+      "dimensions_cm": [
+        340.0,
+        31.0,
+        70.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-034.png"
+    },
+    {
+      "id": "MCG-BLR-SH-035",
+      "pack": "maads.blr.shops",
+      "name": "SF Sign Canopy",
+      "type": "STREET_PROP",
+      "category": "SHOP-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-SIGN"
+      ],
+      "dimensions_cm": [
+        360.0,
+        116.1,
+        65.9
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-035.png"
+    },
+    {
+      "id": "MCG-BLR-SH-036",
+      "pack": "maads.blr.shops",
+      "name": "SF Sign Flat",
+      "type": "STREET_PROP",
+      "category": "SHOP-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-SIGN"
+      ],
+      "dimensions_cm": [
+        376.0,
+        20.0,
+        83.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-036.png"
+    },
+    {
+      "id": "MCG-BLR-SH-037",
+      "pack": "maads.blr.shops",
+      "name": "SF Sign Hanging",
+      "type": "STREET_PROP",
+      "category": "SHOP-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-SIGN"
+      ],
+      "dimensions_cm": [
+        4.0,
+        80.0,
+        58.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-037.png"
+    },
+    {
+      "id": "MCG-BLR-SH-038",
+      "pack": "maads.blr.shops",
+      "name": "SF Sign LEDBoard",
+      "type": "STREET_PROP",
+      "category": "SHOP-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-SIGN"
+      ],
+      "dimensions_cm": [
+        320.0,
+        15.0,
+        80.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-038.png"
+    },
+    {
+      "id": "MCG-BLR-SH-039",
+      "pack": "maads.blr.shops",
+      "name": "SF Sign Vertical",
+      "type": "STREET_PROP",
+      "category": "SHOP-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "SHOP-SIGN"
+      ],
+      "dimensions_cm": [
+        11.0,
+        50.0,
+        300.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-039.png"
+    },
+    {
+      "id": "MCG-BLR-SH-040",
+      "pack": "maads.blr.shops",
+      "name": "B2 BakeryDisplay",
+      "type": "STREET_PROP",
+      "category": "B2-EQUIPMENT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-EQUIPMENT"
+      ],
+      "dimensions_cm": [
+        150.0,
+        62.0,
+        162.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-040.png"
+    },
+    {
+      "id": "MCG-BLR-SH-041",
+      "pack": "maads.blr.shops",
+      "name": "B2 Bakery Iyengar",
+      "type": "STREET_PROP",
+      "category": "B2-DARSHINI",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-DARSHINI"
+      ],
+      "dimensions_cm": [
+        420.0,
+        596.8,
+        385.6
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-041.png"
+    },
+    {
+      "id": "MCG-BLR-SH-042",
+      "pack": "maads.blr.shops",
+      "name": "B2 Balcony Concrete",
+      "type": "STREET_PROP",
+      "category": "B2-DETAIL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-DETAIL"
+      ],
+      "dimensions_cm": [
+        204.0,
+        100.0,
+        100.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-042.png"
+    },
+    {
+      "id": "MCG-BLR-SH-043",
+      "pack": "maads.blr.shops",
+      "name": "B2 CeilingFan",
+      "type": "STREET_PROP",
+      "category": "B2-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-INTERIOR"
+      ],
+      "dimensions_cm": [
+        94.4,
+        108.9,
+        48.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-043.png"
+    },
+    {
+      "id": "MCG-BLR-SH-044",
+      "pack": "maads.blr.shops",
+      "name": "B2 CoffeeDispenser",
+      "type": "STREET_PROP",
+      "category": "B2-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-INTERIOR"
+      ],
+      "dimensions_cm": [
+        60.0,
+        62.0,
+        152.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-044.png"
+    },
+    {
+      "id": "MCG-BLR-SH-045",
+      "pack": "maads.blr.shops",
+      "name": "B2 Cornice Moulding",
+      "type": "STREET_PROP",
+      "category": "B2-DETAIL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-DETAIL"
+      ],
+      "dimensions_cm": [
+        400.0,
+        30.0,
+        26.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-045.png"
+    },
+    {
+      "id": "MCG-BLR-SH-046",
+      "pack": "maads.blr.shops",
+      "name": "B2 CrateStack Blue",
+      "type": "STREET_PROP",
+      "category": "B2-EQUIPMENT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-EQUIPMENT"
+      ],
+      "dimensions_cm": [
+        50.0,
+        35.0,
+        88.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-046.png"
+    },
+    {
+      "id": "MCG-BLR-SH-047",
+      "pack": "maads.blr.shops",
+      "name": "B2 CrateStack Red",
+      "type": "STREET_PROP",
+      "category": "B2-EQUIPMENT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-EQUIPMENT"
+      ],
+      "dimensions_cm": [
+        50.0,
+        35.0,
+        88.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-047.png"
+    },
+    {
+      "id": "MCG-BLR-SH-048",
+      "pack": "maads.blr.shops",
+      "name": "B2 Darshini Classic",
+      "type": "STREET_PROP",
+      "category": "B2-DARSHINI",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-DARSHINI"
+      ],
+      "dimensions_cm": [
+        420.0,
+        596.8,
+        385.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-048.png"
+    },
+    {
+      "id": "MCG-BLR-SH-049",
+      "pack": "maads.blr.shops",
+      "name": "B2 Facade 1990sConcrete",
+      "type": "STREET_PROP",
+      "category": "B2-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-FACADE"
+      ],
+      "dimensions_cm": [
+        620.0,
+        970.0,
+        1010.9
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-049.png"
+    },
+    {
+      "id": "MCG-BLR-SH-050",
+      "pack": "maads.blr.shops",
+      "name": "B2 Facade ColonialStone",
+      "type": "STREET_PROP",
+      "category": "B2-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-FACADE"
+      ],
+      "dimensions_cm": [
+        720.7,
+        620.5,
+        482.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-050.png"
+    },
+    {
+      "id": "MCG-BLR-SH-051",
+      "pack": "maads.blr.shops",
+      "name": "B2 Facade CornerChamfered",
+      "type": "STREET_PROP",
+      "category": "B2-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-FACADE"
+      ],
+      "dimensions_cm": [
+        640.0,
+        640.0,
+        655.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-051.png"
+    },
+    {
+      "id": "MCG-BLR-SH-052",
+      "pack": "maads.blr.shops",
+      "name": "B2 Facade HouseVerandah",
+      "type": "STREET_PROP",
+      "category": "B2-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-FACADE"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        901.5,
+        526.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-052.png"
+    },
+    {
+      "id": "MCG-BLR-SH-053",
+      "pack": "maads.blr.shops",
+      "name": "B2 Facade OldShopHouse",
+      "type": "STREET_PROP",
+      "category": "B2-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-FACADE"
+      ],
+      "dimensions_cm": [
+        700.0,
+        701.3,
+        784.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-053.png"
+    },
+    {
+      "id": "MCG-BLR-SH-054",
+      "pack": "maads.blr.shops",
+      "name": "B2 GodPhotoShelf",
+      "type": "STREET_PROP",
+      "category": "B2-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-INTERIOR"
+      ],
+      "dimensions_cm": [
+        80.0,
+        20.0,
+        40.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-054.png"
+    },
+    {
+      "id": "MCG-BLR-SH-055",
+      "pack": "maads.blr.shops",
+      "name": "B2 Grill Pattern01",
+      "type": "STREET_PROP",
+      "category": "B2-DETAIL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-DETAIL"
+      ],
+      "dimensions_cm": [
+        150.0,
+        3.0,
+        120.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-055.png"
+    },
+    {
+      "id": "MCG-BLR-SH-056",
+      "pack": "maads.blr.shops",
+      "name": "B2 Grill Pattern02",
+      "type": "STREET_PROP",
+      "category": "B2-DETAIL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-DETAIL"
+      ],
+      "dimensions_cm": [
+        151.2,
+        1.4,
+        121.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-056.png"
+    },
+    {
+      "id": "MCG-BLR-SH-057",
+      "pack": "maads.blr.shops",
+      "name": "B2 IdliSteamer",
+      "type": "STREET_PROP",
+      "category": "B2-EQUIPMENT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-EQUIPMENT"
+      ],
+      "dimensions_cm": [
+        70.0,
+        50.0,
+        69.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-057.png"
+    },
+    {
+      "id": "MCG-BLR-SH-058",
+      "pack": "maads.blr.shops",
+      "name": "B2 JaliVent",
+      "type": "STREET_PROP",
+      "category": "B2-DETAIL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-DETAIL"
+      ],
+      "dimensions_cm": [
+        60.0,
+        11.0,
+        60.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-058.png"
+    },
+    {
+      "id": "MCG-BLR-SH-059",
+      "pack": "maads.blr.shops",
+      "name": "B2 LPGCylinder",
+      "type": "STREET_PROP",
+      "category": "B2-EQUIPMENT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-EQUIPMENT"
+      ],
+      "dimensions_cm": [
+        31.0,
+        31.0,
+        76.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-059.png"
+    },
+    {
+      "id": "MCG-BLR-SH-060",
+      "pack": "maads.blr.shops",
+      "name": "B2 Mess",
+      "type": "STREET_PROP",
+      "category": "B2-DARSHINI",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-DARSHINI"
+      ],
+      "dimensions_cm": [
+        420.0,
+        596.8,
+        385.6
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-060.png"
+    },
+    {
+      "id": "MCG-BLR-SH-061",
+      "pack": "maads.blr.shops",
+      "name": "B2 RoofTile Mangalore",
+      "type": "STREET_PROP",
+      "category": "B2-DETAIL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-DETAIL"
+      ],
+      "dimensions_cm": [
+        400.0,
+        501.2,
+        94.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-061.png"
+    },
+    {
+      "id": "MCG-BLR-SH-062",
+      "pack": "maads.blr.shops",
+      "name": "B2 SS StandingTable",
+      "type": "STREET_PROP",
+      "category": "B2-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-INTERIOR"
+      ],
+      "dimensions_cm": [
+        120.0,
+        60.0,
+        105.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-062.png"
+    },
+    {
+      "id": "MCG-BLR-SH-063",
+      "pack": "maads.blr.shops",
+      "name": "B2 SS Stool",
+      "type": "STREET_PROP",
+      "category": "B2-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-INTERIOR"
+      ],
+      "dimensions_cm": [
+        35.4,
+        35.4,
+        46.1
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-063.png"
+    },
+    {
+      "id": "MCG-BLR-SH-064",
+      "pack": "maads.blr.shops",
+      "name": "B2 Shop Beeda",
+      "type": "STREET_PROP",
+      "category": "B2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-SHOP"
+      ],
+      "dimensions_cm": [
+        170.0,
+        248.7,
+        285.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-064.png"
+    },
+    {
+      "id": "MCG-BLR-SH-065",
+      "pack": "maads.blr.shops",
+      "name": "B2 Shop CycleRepair",
+      "type": "STREET_PROP",
+      "category": "B2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-SHOP"
+      ],
+      "dimensions_cm": [
+        320.0,
+        348.2,
+        305.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-065.png"
+    },
+    {
+      "id": "MCG-BLR-SH-066",
+      "pack": "maads.blr.shops",
+      "name": "B2 Shop Flower",
+      "type": "STREET_PROP",
+      "category": "B2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-SHOP"
+      ],
+      "dimensions_cm": [
+        270.0,
+        298.5,
+        315.6
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-066.png"
+    },
+    {
+      "id": "MCG-BLR-SH-067",
+      "pack": "maads.blr.shops",
+      "name": "B2 Shop MilkBooth",
+      "type": "STREET_PROP",
+      "category": "B2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-SHOP"
+      ],
+      "dimensions_cm": [
+        220.0,
+        298.5,
+        305.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-067.png"
+    },
+    {
+      "id": "MCG-BLR-SH-068",
+      "pack": "maads.blr.shops",
+      "name": "B2 Shop Provision",
+      "type": "STREET_PROP",
+      "category": "B2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-SHOP"
+      ],
+      "dimensions_cm": [
+        320.0,
+        397.9,
+        345.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-068.png"
+    },
+    {
+      "id": "MCG-BLR-SH-069",
+      "pack": "maads.blr.shops",
+      "name": "B2 Shop Vegetable",
+      "type": "STREET_PROP",
+      "category": "B2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-SHOP"
+      ],
+      "dimensions_cm": [
+        320.0,
+        348.2,
+        325.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-069.png"
+    },
+    {
+      "id": "MCG-BLR-SH-070",
+      "pack": "maads.blr.shops",
+      "name": "B2 SnacksCounter",
+      "type": "STREET_PROP",
+      "category": "B2-EQUIPMENT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-EQUIPMENT"
+      ],
+      "dimensions_cm": [
+        120.0,
+        60.0,
+        118.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-070.png"
+    },
+    {
+      "id": "MCG-BLR-SH-071",
+      "pack": "maads.blr.shops",
+      "name": "B2 TeaPoint",
+      "type": "STREET_PROP",
+      "category": "B2-DARSHINI",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-DARSHINI"
+      ],
+      "dimensions_cm": [
+        420.0,
+        596.8,
+        385.6
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-071.png"
+    },
+    {
+      "id": "MCG-BLR-SH-072",
+      "pack": "maads.blr.shops",
+      "name": "B2 TiffinCounter",
+      "type": "STREET_PROP",
+      "category": "B2-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-INTERIOR"
+      ],
+      "dimensions_cm": [
+        246.0,
+        76.0,
+        140.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-072.png"
+    },
+    {
+      "id": "MCG-BLR-SH-073",
+      "pack": "maads.blr.shops",
+      "name": "B2 TiffinPlate",
+      "type": "STREET_PROP",
+      "category": "B2-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-INTERIOR"
+      ],
+      "dimensions_cm": [
+        30.0,
+        30.0,
+        5.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-073.png"
+    },
+    {
+      "id": "MCG-BLR-SH-074",
+      "pack": "maads.blr.shops",
+      "name": "B2 WaterCan20L",
+      "type": "STREET_PROP",
+      "category": "B2-EQUIPMENT",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B2-EQUIPMENT"
+      ],
+      "dimensions_cm": [
+        28.0,
+        28.0,
+        54.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.shops/1.0.0/thumbnails/MCG-BLR-SH-074.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-001",
+      "pack": "maads.blr.modular",
+      "name": "MC Balcony Enclosed",
+      "type": "STREET_PROP",
+      "category": "MOD-BALCONY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-BALCONY"
+      ],
+      "dimensions_cm": [
+        204.0,
+        103.2,
+        270.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-001.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-002",
+      "pack": "maads.blr.modular",
+      "name": "MC Balcony GlassRailing",
+      "type": "STREET_PROP",
+      "category": "MOD-BALCONY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-BALCONY"
+      ],
+      "dimensions_cm": [
+        204.0,
+        103.1,
+        114.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-002.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-003",
+      "pack": "maads.blr.modular",
+      "name": "MC Balcony GrillCage",
+      "type": "STREET_PROP",
+      "category": "MOD-BALCONY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-BALCONY"
+      ],
+      "dimensions_cm": [
+        204.0,
+        105.7,
+        268.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-003.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-004",
+      "pack": "maads.blr.modular",
+      "name": "MC Balcony MSRailing",
+      "type": "STREET_PROP",
+      "category": "MOD-BALCONY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-BALCONY"
+      ],
+      "dimensions_cm": [
+        204.0,
+        103.1,
+        113.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-004.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-005",
+      "pack": "maads.blr.modular",
+      "name": "MC Balcony RCC",
+      "type": "STREET_PROP",
+      "category": "MOD-BALCONY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-BALCONY"
+      ],
+      "dimensions_cm": [
+        204.0,
+        103.2,
+        115.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-005.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-006",
+      "pack": "maads.blr.modular",
+      "name": "MC Balcony SSRailing",
+      "type": "STREET_PROP",
+      "category": "MOD-BALCONY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-BALCONY"
+      ],
+      "dimensions_cm": [
+        204.0,
+        103.2,
+        113.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-006.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-007",
+      "pack": "maads.blr.modular",
+      "name": "MC Base Plinth 4m",
+      "type": "STREET_PROP",
+      "category": "MOD-STRUCTURE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STRUCTURE"
+      ],
+      "dimensions_cm": [
+        406.0,
+        66.0,
+        45.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-007.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-008",
+      "pack": "maads.blr.modular",
+      "name": "MC Beam 4m",
+      "type": "STREET_PROP",
+      "category": "MOD-STRUCTURE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STRUCTURE"
+      ],
+      "dimensions_cm": [
+        400.4,
+        23.8,
+        45.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-008.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-009",
+      "pack": "maads.blr.modular",
+      "name": "MC Column 300",
+      "type": "STREET_PROP",
+      "category": "MOD-STRUCTURE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STRUCTURE"
+      ],
+      "dimensions_cm": [
+        30.5,
+        30.5,
+        320.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-009.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-010",
+      "pack": "maads.blr.modular",
+      "name": "MC Door Glass",
+      "type": "STREET_PROP",
+      "category": "MOD-OPENING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-OPENING"
+      ],
+      "dimensions_cm": [
+        100.0,
+        6.5,
+        210.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-010.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-011",
+      "pack": "maads.blr.modular",
+      "name": "MC Door Metal",
+      "type": "STREET_PROP",
+      "category": "MOD-OPENING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-OPENING"
+      ],
+      "dimensions_cm": [
+        100.0,
+        13.0,
+        210.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-011.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-012",
+      "pack": "maads.blr.modular",
+      "name": "MC Door Wooden",
+      "type": "STREET_PROP",
+      "category": "MOD-OPENING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-OPENING"
+      ],
+      "dimensions_cm": [
+        100.0,
+        15.2,
+        210.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-012.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-013",
+      "pack": "maads.blr.modular",
+      "name": "MC Facade ACP",
+      "type": "STREET_PROP",
+      "category": "MOD-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-FACADE"
+      ],
+      "dimensions_cm": [
+        400.0,
+        5.0,
+        320.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-013.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-014",
+      "pack": "maads.blr.modular",
+      "name": "MC Facade BrickExposed",
+      "type": "STREET_PROP",
+      "category": "MOD-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-FACADE"
+      ],
+      "dimensions_cm": [
+        400.4,
+        11.4,
+        320.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-014.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-015",
+      "pack": "maads.blr.modular",
+      "name": "MC Facade GlassCurtain",
+      "type": "STREET_PROP",
+      "category": "MOD-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-FACADE"
+      ],
+      "dimensions_cm": [
+        406.0,
+        10.0,
+        326.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-015.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-016",
+      "pack": "maads.blr.modular",
+      "name": "MC Facade Jali",
+      "type": "STREET_PROP",
+      "category": "MOD-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-FACADE"
+      ],
+      "dimensions_cm": [
+        400.0,
+        8.0,
+        320.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-016.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-017",
+      "pack": "maads.blr.modular",
+      "name": "MC Facade PlasterBrokenBrick",
+      "type": "STREET_PROP",
+      "category": "MOD-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-FACADE"
+      ],
+      "dimensions_cm": [
+        400.5,
+        4.6,
+        320.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-017.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-018",
+      "pack": "maads.blr.modular",
+      "name": "MC Facade Plaster Blue",
+      "type": "STREET_PROP",
+      "category": "MOD-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-FACADE"
+      ],
+      "dimensions_cm": [
+        400.5,
+        3.5,
+        320.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-018.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-019",
+      "pack": "maads.blr.modular",
+      "name": "MC Facade Plaster Green",
+      "type": "STREET_PROP",
+      "category": "MOD-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-FACADE"
+      ],
+      "dimensions_cm": [
+        400.5,
+        3.5,
+        320.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-019.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-020",
+      "pack": "maads.blr.modular",
+      "name": "MC Facade Plaster OffWhite",
+      "type": "STREET_PROP",
+      "category": "MOD-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-FACADE"
+      ],
+      "dimensions_cm": [
+        400.5,
+        3.5,
+        320.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-020.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-021",
+      "pack": "maads.blr.modular",
+      "name": "MC Facade Plaster Yellow",
+      "type": "STREET_PROP",
+      "category": "MOD-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-FACADE"
+      ],
+      "dimensions_cm": [
+        400.5,
+        3.5,
+        320.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-021.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-022",
+      "pack": "maads.blr.modular",
+      "name": "MC Facade StoneCladding",
+      "type": "STREET_PROP",
+      "category": "MOD-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-FACADE"
+      ],
+      "dimensions_cm": [
+        400.3,
+        4.3,
+        320.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-022.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-023",
+      "pack": "maads.blr.modular",
+      "name": "MC Facade TexturedRough",
+      "type": "STREET_PROP",
+      "category": "MOD-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-FACADE"
+      ],
+      "dimensions_cm": [
+        401.2,
+        5.1,
+        320.6
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-023.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-024",
+      "pack": "maads.blr.modular",
+      "name": "MC Facade TileSmall",
+      "type": "STREET_PROP",
+      "category": "MOD-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-FACADE"
+      ],
+      "dimensions_cm": [
+        400.5,
+        2.5,
+        320.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-024.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-025",
+      "pack": "maads.blr.modular",
+      "name": "MC Facade VerticalFins",
+      "type": "STREET_PROP",
+      "category": "MOD-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-FACADE"
+      ],
+      "dimensions_cm": [
+        404.0,
+        30.0,
+        320.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-025.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-026",
+      "pack": "maads.blr.modular",
+      "name": "MC FloorSlab 4x6",
+      "type": "STREET_PROP",
+      "category": "MOD-STRUCTURE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STRUCTURE"
+      ],
+      "dimensions_cm": [
+        410.3,
+        660.3,
+        15.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-026.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-027",
+      "pack": "maads.blr.modular",
+      "name": "MC LiftShaft",
+      "type": "STREET_PROP",
+      "category": "MOD-STRUCTURE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STRUCTURE"
+      ],
+      "dimensions_cm": [
+        200.4,
+        201.1,
+        320.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-027.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-028",
+      "pack": "maads.blr.modular",
+      "name": "MC Parapet 4m",
+      "type": "STREET_PROP",
+      "category": "MOD-STRUCTURE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STRUCTURE"
+      ],
+      "dimensions_cm": [
+        408.0,
+        45.2,
+        106.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-028.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-029",
+      "pack": "maads.blr.modular",
+      "name": "MC Staircase DogLeg",
+      "type": "STREET_PROP",
+      "category": "MOD-STRUCTURE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STRUCTURE"
+      ],
+      "dimensions_cm": [
+        250.2,
+        391.3,
+        320.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-029.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-030",
+      "pack": "maads.blr.modular",
+      "name": "MC Wall BalconyDoor 4m",
+      "type": "STREET_PROP",
+      "category": "MOD-STRUCTURE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STRUCTURE"
+      ],
+      "dimensions_cm": [
+        400.6,
+        29.3,
+        320.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-030.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-031",
+      "pack": "maads.blr.modular",
+      "name": "MC Wall Door 4m",
+      "type": "STREET_PROP",
+      "category": "MOD-STRUCTURE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STRUCTURE"
+      ],
+      "dimensions_cm": [
+        400.6,
+        48.4,
+        320.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-031.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-032",
+      "pack": "maads.blr.modular",
+      "name": "MC Wall Plain 4m",
+      "type": "STREET_PROP",
+      "category": "MOD-STRUCTURE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STRUCTURE"
+      ],
+      "dimensions_cm": [
+        400.6,
+        23.6,
+        320.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-032.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-033",
+      "pack": "maads.blr.modular",
+      "name": "MC Wall Window 4m",
+      "type": "STREET_PROP",
+      "category": "MOD-STRUCTURE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STRUCTURE"
+      ],
+      "dimensions_cm": [
+        400.7,
+        35.4,
+        320.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-033.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-034",
+      "pack": "maads.blr.modular",
+      "name": "MC Window Casement",
+      "type": "STREET_PROP",
+      "category": "MOD-OPENING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-OPENING"
+      ],
+      "dimensions_cm": [
+        150.0,
+        6.0,
+        120.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-034.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-035",
+      "pack": "maads.blr.modular",
+      "name": "MC Window Fixed",
+      "type": "STREET_PROP",
+      "category": "MOD-OPENING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-OPENING"
+      ],
+      "dimensions_cm": [
+        150.0,
+        6.0,
+        120.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-035.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-036",
+      "pack": "maads.blr.modular",
+      "name": "MC Window Grill",
+      "type": "STREET_PROP",
+      "category": "MOD-OPENING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-OPENING"
+      ],
+      "dimensions_cm": [
+        150.0,
+        13.0,
+        120.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-036.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-037",
+      "pack": "maads.blr.modular",
+      "name": "MC Window Louver",
+      "type": "STREET_PROP",
+      "category": "MOD-OPENING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-OPENING"
+      ],
+      "dimensions_cm": [
+        60.0,
+        27.2,
+        45.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-037.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-038",
+      "pack": "maads.blr.modular",
+      "name": "MC Window Sliding",
+      "type": "STREET_PROP",
+      "category": "MOD-OPENING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-OPENING"
+      ],
+      "dimensions_cm": [
+        150.0,
+        8.5,
+        120.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-038.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-039",
+      "pack": "maads.blr.modular",
+      "name": "MC Awning FabricSolid",
+      "type": "STREET_PROP",
+      "category": "MOD-AWNING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-AWNING"
+      ],
+      "dimensions_cm": [
+        380.0,
+        122.1,
+        70.9
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-039.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-040",
+      "pack": "maads.blr.modular",
+      "name": "MC Awning MetalSheet",
+      "type": "STREET_PROP",
+      "category": "MOD-AWNING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-AWNING"
+      ],
+      "dimensions_cm": [
+        400.0,
+        142.4,
+        81.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-040.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-041",
+      "pack": "maads.blr.modular",
+      "name": "MC Awning Polycarbonate",
+      "type": "STREET_PROP",
+      "category": "MOD-AWNING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-AWNING"
+      ],
+      "dimensions_cm": [
+        400.0,
+        131.2,
+        55.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-041.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-042",
+      "pack": "maads.blr.modular",
+      "name": "MC Awning Retractable",
+      "type": "STREET_PROP",
+      "category": "MOD-AWNING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-AWNING"
+      ],
+      "dimensions_cm": [
+        390.0,
+        160.5,
+        53.9
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-042.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-043",
+      "pack": "maads.blr.modular",
+      "name": "MC Canopy FlatMS",
+      "type": "STREET_PROP",
+      "category": "MOD-AWNING",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-AWNING"
+      ],
+      "dimensions_cm": [
+        400.0,
+        220.0,
+        272.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-043.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-044",
+      "pack": "maads.blr.modular",
+      "name": "MC Prop BBMPBarricade",
+      "type": "STREET_PROP",
+      "category": "MOD-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STREETPROP"
+      ],
+      "dimensions_cm": [
+        195.0,
+        60.0,
+        110.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-044.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-045",
+      "pack": "maads.blr.modular",
+      "name": "MC Prop BenchPublic",
+      "type": "STREET_PROP",
+      "category": "MOD-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STREETPROP"
+      ],
+      "dimensions_cm": [
+        180.0,
+        51.0,
+        85.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-045.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-046",
+      "pack": "maads.blr.modular",
+      "name": "MC Prop BollardSteel",
+      "type": "STREET_PROP",
+      "category": "MOD-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STREETPROP"
+      ],
+      "dimensions_cm": [
+        14.4,
+        14.4,
+        90.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-046.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-047",
+      "pack": "maads.blr.modular",
+      "name": "MC Prop CycleStand",
+      "type": "STREET_PROP",
+      "category": "MOD-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STREETPROP"
+      ],
+      "dimensions_cm": [
+        204.0,
+        74.0,
+        77.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-047.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-048",
+      "pack": "maads.blr.modular",
+      "name": "MC Prop DustbinSegregated",
+      "type": "STREET_PROP",
+      "category": "MOD-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STREETPROP"
+      ],
+      "dimensions_cm": [
+        105.0,
+        50.0,
+        110.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-048.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-049",
+      "pack": "maads.blr.modular",
+      "name": "MC Prop TrafficCone",
+      "type": "STREET_PROP",
+      "category": "MOD-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STREETPROP"
+      ],
+      "dimensions_cm": [
+        40.0,
+        40.0,
+        75.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-049.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-050",
+      "pack": "maads.blr.modular",
+      "name": "MC Roof DishAntenna",
+      "type": "STREET_PROP",
+      "category": "MOD-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-ROOF"
+      ],
+      "dimensions_cm": [
+        70.0,
+        84.5,
+        150.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-050.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-051",
+      "pack": "maads.blr.modular",
+      "name": "MC Roof ParapetGrill",
+      "type": "STREET_PROP",
+      "category": "MOD-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-ROOF"
+      ],
+      "dimensions_cm": [
+        401.4,
+        15.5,
+        113.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-051.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-052",
+      "pack": "maads.blr.modular",
+      "name": "MC Roof Pergola",
+      "type": "STREET_PROP",
+      "category": "MOD-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-ROOF"
+      ],
+      "dimensions_cm": [
+        346.0,
+        360.0,
+        275.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-052.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-053",
+      "pack": "maads.blr.modular",
+      "name": "MC Roof ServiceRoom",
+      "type": "STREET_PROP",
+      "category": "MOD-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-ROOF"
+      ],
+      "dimensions_cm": [
+        360.3,
+        360.3,
+        275.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-053.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-054",
+      "pack": "maads.blr.modular",
+      "name": "MC Roof SolarPanel",
+      "type": "STREET_PROP",
+      "category": "MOD-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-ROOF"
+      ],
+      "dimensions_cm": [
+        207.2,
+        337.1,
+        181.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-054.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-055",
+      "pack": "maads.blr.modular",
+      "name": "MC Roof VentPipe",
+      "type": "STREET_PROP",
+      "category": "MOD-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-ROOF"
+      ],
+      "dimensions_cm": [
+        18.0,
+        18.0,
+        212.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-055.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-056",
+      "pack": "maads.blr.modular",
+      "name": "MC Sign Board bakery",
+      "type": "STREET_PROP",
+      "category": "MOD-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-SIGN"
+      ],
+      "dimensions_cm": [
+        380.0,
+        12.1,
+        80.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-056.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-057",
+      "pack": "maads.blr.modular",
+      "name": "MC Sign Board darshini",
+      "type": "STREET_PROP",
+      "category": "MOD-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-SIGN"
+      ],
+      "dimensions_cm": [
+        380.0,
+        12.1,
+        80.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-057.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-058",
+      "pack": "maads.blr.modular",
+      "name": "MC Sign Board hardware",
+      "type": "STREET_PROP",
+      "category": "MOD-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-SIGN"
+      ],
+      "dimensions_cm": [
+        380.0,
+        12.1,
+        80.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-058.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-059",
+      "pack": "maads.blr.modular",
+      "name": "MC Sign Board sweets",
+      "type": "STREET_PROP",
+      "category": "MOD-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-SIGN"
+      ],
+      "dimensions_cm": [
+        380.0,
+        12.1,
+        80.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-059.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-060",
+      "pack": "maads.blr.modular",
+      "name": "MC Sign BoxLED",
+      "type": "STREET_PROP",
+      "category": "MOD-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-SIGN"
+      ],
+      "dimensions_cm": [
+        300.0,
+        20.1,
+        75.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-060.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-061",
+      "pack": "maads.blr.modular",
+      "name": "MC Sign Hanging",
+      "type": "STREET_PROP",
+      "category": "MOD-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-SIGN"
+      ],
+      "dimensions_cm": [
+        4.0,
+        90.0,
+        63.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-061.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-062",
+      "pack": "maads.blr.modular",
+      "name": "MC Sign LEDScreen",
+      "type": "STREET_PROP",
+      "category": "MOD-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-SIGN"
+      ],
+      "dimensions_cm": [
+        310.0,
+        16.0,
+        180.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-062.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-063",
+      "pack": "maads.blr.modular",
+      "name": "MC Sign Pylon",
+      "type": "STREET_PROP",
+      "category": "MOD-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-SIGN"
+      ],
+      "dimensions_cm": [
+        100.0,
+        60.0,
+        380.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-063.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-064",
+      "pack": "maads.blr.modular",
+      "name": "MC Vendor FlowerStall",
+      "type": "STREET_PROP",
+      "category": "MOD-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STREETPROP"
+      ],
+      "dimensions_cm": [
+        248.3,
+        140.0,
+        218.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-064.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-065",
+      "pack": "maads.blr.modular",
+      "name": "MC Vendor FruitCart",
+      "type": "STREET_PROP",
+      "category": "MOD-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STREETPROP"
+      ],
+      "dimensions_cm": [
+        240.3,
+        122.0,
+        120.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-065.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-066",
+      "pack": "maads.blr.modular",
+      "name": "MC Vendor TeaStall",
+      "type": "STREET_PROP",
+      "category": "MOD-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STREETPROP"
+      ],
+      "dimensions_cm": [
+        248.3,
+        140.0,
+        218.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-066.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-067",
+      "pack": "maads.blr.modular",
+      "name": "MC Vendor TenderCoconut",
+      "type": "STREET_PROP",
+      "category": "MOD-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STREETPROP"
+      ],
+      "dimensions_cm": [
+        240.3,
+        122.0,
+        123.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-067.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-068",
+      "pack": "maads.blr.modular",
+      "name": "MC Vendor Umbrella",
+      "type": "STREET_PROP",
+      "category": "MOD-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-STREETPROP"
+      ],
+      "dimensions_cm": [
+        260.0,
+        260.0,
+        240.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-068.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-069",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal grime paan",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        70.0,
+        0.0,
+        70.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-069.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-070",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal grime rust streaks",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        60.0,
+        0.0,
+        100.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-070.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-071",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal grime wall base",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        400.0,
+        0.0,
+        100.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-071.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-072",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal grime window streaks",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        90.0,
+        0.0,
+        140.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-072.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-073",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal plate bbmp",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        35.0,
+        0.0,
+        15.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-073.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-074",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal plate bescom",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        30.0,
+        0.0,
+        15.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-074.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-075",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal plate bwssb",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        30.0,
+        0.0,
+        15.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-075.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-076",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal plate door",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        35.0,
+        0.0,
+        15.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-076.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-077",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal poster film",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        42.0,
+        0.0,
+        60.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-077.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-078",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal poster job",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        42.0,
+        0.0,
+        60.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-078.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-079",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal poster rent",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        42.0,
+        0.0,
+        60.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-079.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-080",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal poster tuition",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        42.0,
+        0.0,
+        60.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-080.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-081",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal poster wall",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        320.0,
+        0.0,
+        200.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-081.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-082",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal poster yoga",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        42.0,
+        0.0,
+        60.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-082.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-083",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal wall nobills",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        200.0,
+        0.0,
+        60.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-083.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-084",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal wall nogarbage",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        200.0,
+        0.0,
+        60.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-084.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-085",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal wall noparking",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        200.0,
+        0.0,
+        60.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-085.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-086",
+      "pack": "maads.blr.modular",
+      "name": "MC Decal wallart namma",
+      "type": "STREET_PROP",
+      "category": "MOD-DECAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "MOD-DECAL"
+      ],
+      "dimensions_cm": [
+        320.0,
+        0.0,
+        180.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-086.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-087",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 1000L Black",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-087.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-088",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 1000L BlackDusty",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-088.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-089",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 1000L Blue",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-089.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-090",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 1000L Cream",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-090.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-091",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 1000L Green",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-091.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-092",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 1000L Yellow",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-092.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-093",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 2000L Black",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-093.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-094",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 2000L BlackDusty",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-094.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-095",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 2000L Blue",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-095.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-096",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 2000L Cream",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-096.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-097",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 2000L Green",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-097.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-098",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 2000L Yellow",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-098.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-099",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 500L Black",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-099.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-100",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 500L BlackDusty",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-100.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-101",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 500L Blue",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-101.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-102",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 500L Cream",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-102.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-103",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 500L Green",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-103.png"
+    },
+    {
+      "id": "MCG-BLR-MOD-104",
+      "pack": "maads.blr.modular",
+      "name": "WT WaterTank 500L Yellow",
+      "type": "STREET_PROP",
+      "category": "PROP-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "PROP-ROOF"
+      ],
+      "dimensions_cm": [
+        202.0,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.modular/1.0.0/thumbnails/MCG-BLR-MOD-104.png"
+    },
+    {
+      "id": "MCG-BLR-NB-001",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 ACCage MS",
+      "type": "STREET_PROP",
+      "category": "B4-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-ROOF"
+      ],
+      "dimensions_cm": [
+        91.4,
+        35.5,
+        180.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-001.png"
+    },
+    {
+      "id": "MCG-BLR-NB-002",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 ACDrainPipe",
+      "type": "STREET_PROP",
+      "category": "B4-URBAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-URBAN"
+      ],
+      "dimensions_cm": [
+        50.0,
+        1.6,
+        300.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-002.png"
+    },
+    {
+      "id": "MCG-BLR-NB-003",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 ApartmentAboveShops G4",
+      "type": "STREET_PROP",
+      "category": "B4-VARIATION",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-VARIATION"
+      ],
+      "dimensions_cm": [
+        1300.1,
+        1090.6,
+        1830.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-003.png"
+    },
+    {
+      "id": "MCG-BLR-NB-004",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 BacklaneUnit",
+      "type": "STREET_PROP",
+      "category": "B4-TYPOLOGY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-TYPOLOGY"
+      ],
+      "dimensions_cm": [
+        600.3,
+        921.7,
+        774.1
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-004.png"
+    },
+    {
+      "id": "MCG-BLR-NB-005",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 CableCluster Pole",
+      "type": "STREET_PROP",
+      "category": "B4-URBAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-URBAN"
+      ],
+      "dimensions_cm": [
+        832.0,
+        47.6,
+        800.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-005.png"
+    },
+    {
+      "id": "MCG-BLR-NB-006",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 ClothesLine Balcony",
+      "type": "STREET_PROP",
+      "category": "B4-DETAIL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-DETAIL"
+      ],
+      "dimensions_cm": [
+        301.9,
+        73.0,
+        72.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-006.png"
+    },
+    {
+      "id": "MCG-BLR-NB-007",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 Food Chaat",
+      "type": "STREET_PROP",
+      "category": "B4-FOOD",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-FOOD"
+      ],
+      "dimensions_cm": [
+        380.0,
+        502.9,
+        420.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-007.png"
+    },
+    {
+      "id": "MCG-BLR-NB-008",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 Food Fish",
+      "type": "STREET_PROP",
+      "category": "B4-FOOD",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-FOOD"
+      ],
+      "dimensions_cm": [
+        380.0,
+        502.9,
+        420.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-008.png"
+    },
+    {
+      "id": "MCG-BLR-NB-009",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 Food IceCream",
+      "type": "STREET_PROP",
+      "category": "B4-FOOD",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-FOOD"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.2,
+        435.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-009.png"
+    },
+    {
+      "id": "MCG-BLR-NB-010",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 Food Juice",
+      "type": "STREET_PROP",
+      "category": "B4-FOOD",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-FOOD"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.2,
+        435.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-010.png"
+    },
+    {
+      "id": "MCG-BLR-NB-011",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 Food Meat",
+      "type": "STREET_PROP",
+      "category": "B4-FOOD",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-FOOD"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.2,
+        435.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-011.png"
+    },
+    {
+      "id": "MCG-BLR-NB-012",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 Food MilkBooth",
+      "type": "STREET_PROP",
+      "category": "B4-FOOD",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-FOOD"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.2,
+        435.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-012.png"
+    },
+    {
+      "id": "MCG-BLR-NB-013",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 Grill FoldingGate",
+      "type": "STREET_PROP",
+      "category": "B4-STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-STREET"
+      ],
+      "dimensions_cm": [
+        301.0,
+        6.0,
+        266.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-013.png"
+    },
+    {
+      "id": "MCG-BLR-NB-014",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 HangingSignBoard",
+      "type": "STREET_PROP",
+      "category": "B4-URBAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-URBAN"
+      ],
+      "dimensions_cm": [
+        90.0,
+        100.0,
+        74.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-014.png"
+    },
+    {
+      "id": "MCG-BLR-NB-015",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 LocalComplex 3Units",
+      "type": "STREET_PROP",
+      "category": "B4-VARIATION",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-VARIATION"
+      ],
+      "dimensions_cm": [
+        1100.2,
+        1040.9,
+        930.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-015.png"
+    },
+    {
+      "id": "MCG-BLR-NB-016",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 MeterBank BESCOM",
+      "type": "STREET_PROP",
+      "category": "B4-URBAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-URBAN"
+      ],
+      "dimensions_cm": [
+        92.0,
+        10.1,
+        200.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-016.png"
+    },
+    {
+      "id": "MCG-BLR-NB-017",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 MixedUse G3",
+      "type": "STREET_PROP",
+      "category": "B4-TYPOLOGY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-TYPOLOGY"
+      ],
+      "dimensions_cm": [
+        1100.2,
+        1040.8,
+        1530.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-017.png"
+    },
+    {
+      "id": "MCG-BLR-NB-018",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 NarrowPlot 4m",
+      "type": "STREET_PROP",
+      "category": "B4-TYPOLOGY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-TYPOLOGY"
+      ],
+      "dimensions_cm": [
+        500.3,
+        1140.9,
+        1530.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-018.png"
+    },
+    {
+      "id": "MCG-BLR-NB-019",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 NewspaperStand",
+      "type": "STREET_PROP",
+      "category": "B4-STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-STREET"
+      ],
+      "dimensions_cm": [
+        120.0,
+        82.0,
+        165.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-019.png"
+    },
+    {
+      "id": "MCG-BLR-NB-020",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 NoticeBoard Society",
+      "type": "STREET_PROP",
+      "category": "B4-URBAN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-URBAN"
+      ],
+      "dimensions_cm": [
+        120.0,
+        5.2,
+        190.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-020.png"
+    },
+    {
+      "id": "MCG-BLR-NB-021",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 OldHouseShop Tiled",
+      "type": "STREET_PROP",
+      "category": "B4-VARIATION",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-VARIATION"
+      ],
+      "dimensions_cm": [
+        800.2,
+        1102.1,
+        578.6
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-021.png"
+    },
+    {
+      "id": "MCG-BLR-NB-022",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 PGBuilding",
+      "type": "STREET_PROP",
+      "category": "B4-VARIATION",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-VARIATION"
+      ],
+      "dimensions_cm": [
+        900.2,
+        1040.9,
+        1830.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-022.png"
+    },
+    {
+      "id": "MCG-BLR-NB-023",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 RCCHouse 2000s",
+      "type": "STREET_PROP",
+      "category": "B4-VARIATION",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-VARIATION"
+      ],
+      "dimensions_cm": [
+        800.2,
+        1060.4,
+        1170.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-023.png"
+    },
+    {
+      "id": "MCG-BLR-NB-024",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 ServiceShed MSSheet",
+      "type": "STREET_PROP",
+      "category": "B4-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-ROOF"
+      ],
+      "dimensions_cm": [
+        290.0,
+        239.2,
+        227.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-024.png"
+    },
+    {
+      "id": "MCG-BLR-NB-025",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 ShopResidence G1",
+      "type": "STREET_PROP",
+      "category": "B4-TYPOLOGY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-TYPOLOGY"
+      ],
+      "dimensions_cm": [
+        700.2,
+        1040.9,
+        930.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-025.png"
+    },
+    {
+      "id": "MCG-BLR-NB-026",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 ShopResidence G2",
+      "type": "STREET_PROP",
+      "category": "B4-TYPOLOGY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-TYPOLOGY"
+      ],
+      "dimensions_cm": [
+        800.2,
+        1040.9,
+        1230.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-026.png"
+    },
+    {
+      "id": "MCG-BLR-NB-027",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 Shop Laundry",
+      "type": "STREET_PROP",
+      "category": "B4-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-SHOP"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.2,
+        435.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-027.png"
+    },
+    {
+      "id": "MCG-BLR-NB-028",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 Shop MobileRepair",
+      "type": "STREET_PROP",
+      "category": "B4-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-SHOP"
+      ],
+      "dimensions_cm": [
+        380.0,
+        502.9,
+        420.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-028.png"
+    },
+    {
+      "id": "MCG-BLR-NB-029",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 Shop PhotoStudio",
+      "type": "STREET_PROP",
+      "category": "B4-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-SHOP"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.2,
+        435.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-029.png"
+    },
+    {
+      "id": "MCG-BLR-NB-030",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 Shop Stationery",
+      "type": "STREET_PROP",
+      "category": "B4-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-SHOP"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.1,
+        435.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-030.png"
+    },
+    {
+      "id": "MCG-BLR-NB-031",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 Shop Tailor",
+      "type": "STREET_PROP",
+      "category": "B4-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-SHOP"
+      ],
+      "dimensions_cm": [
+        380.0,
+        502.9,
+        420.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-031.png"
+    },
+    {
+      "id": "MCG-BLR-NB-032",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 Shop Xerox",
+      "type": "STREET_PROP",
+      "category": "B4-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-SHOP"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.2,
+        435.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-032.png"
+    },
+    {
+      "id": "MCG-BLR-NB-033",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 SmallCommercial G2",
+      "type": "STREET_PROP",
+      "category": "B4-VARIATION",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-VARIATION"
+      ],
+      "dimensions_cm": [
+        1000.1,
+        1040.9,
+        1230.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-033.png"
+    },
+    {
+      "id": "MCG-BLR-NB-034",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 StandaloneShop",
+      "type": "STREET_PROP",
+      "category": "B4-VARIATION",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-VARIATION"
+      ],
+      "dimensions_cm": [
+        420.3,
+        700.4,
+        470.6
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-034.png"
+    },
+    {
+      "id": "MCG-BLR-NB-035",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 StoneSteps",
+      "type": "STREET_PROP",
+      "category": "B4-STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-STREET"
+      ],
+      "dimensions_cm": [
+        150.7,
+        105.4,
+        45.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-035.png"
+    },
+    {
+      "id": "MCG-BLR-NB-036",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 TinAwning Extension",
+      "type": "STREET_PROP",
+      "category": "B4-STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-STREET"
+      ],
+      "dimensions_cm": [
+        350.0,
+        198.5,
+        261.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-036.png"
+    },
+    {
+      "id": "MCG-BLR-NB-037",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 UtilityArea Washing",
+      "type": "STREET_PROP",
+      "category": "B4-DETAIL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-DETAIL"
+      ],
+      "dimensions_cm": [
+        301.0,
+        69.0,
+        141.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-037.png"
+    },
+    {
+      "id": "MCG-BLR-NB-038",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 WaterTank 1000L",
+      "type": "STREET_PROP",
+      "category": "B4-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-ROOF"
+      ],
+      "dimensions_cm": [
+        191.0,
+        161.6,
+        162.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-038.png"
+    },
+    {
+      "id": "MCG-BLR-NB-039",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 WaterTank 2000L",
+      "type": "STREET_PROP",
+      "category": "B4-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-ROOF"
+      ],
+      "dimensions_cm": [
+        211.2,
+        202.0,
+        202.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-039.png"
+    },
+    {
+      "id": "MCG-BLR-NB-040",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 WaterTank 500L",
+      "type": "STREET_PROP",
+      "category": "B4-ROOF",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-ROOF"
+      ],
+      "dimensions_cm": [
+        173.8,
+        127.3,
+        127.8
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-040.png"
+    },
+    {
+      "id": "MCG-BLR-NB-041",
+      "pack": "maads.blr.neighbourhood",
+      "name": "B4 WideFront 12m",
+      "type": "STREET_PROP",
+      "category": "B4-TYPOLOGY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B4-TYPOLOGY"
+      ],
+      "dimensions_cm": [
+        1300.1,
+        1065.6,
+        930.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-041.png"
+    },
+    {
+      "id": "MCG-BLR-NB-042",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 AKhataHouse G1",
+      "type": "STREET_PROP",
+      "category": "P2-RESIDENTIAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-RESIDENTIAL"
+      ],
+      "dimensions_cm": [
+        1000.2,
+        1360.4,
+        870.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-042.png"
+    },
+    {
+      "id": "MCG-BLR-NB-043",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Apartment G3",
+      "type": "STREET_PROP",
+      "category": "P2-RESIDENTIAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-RESIDENTIAL"
+      ],
+      "dimensions_cm": [
+        1300.1,
+        1560.6,
+        1470.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-043.png"
+    },
+    {
+      "id": "MCG-BLR-NB-044",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 AutoStandShelter",
+      "type": "STREET_PROP",
+      "category": "P2-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-STREETPROP"
+      ],
+      "dimensions_cm": [
+        840.0,
+        344.5,
+        320.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-044.png"
+    },
+    {
+      "id": "MCG-BLR-NB-045",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 BESCOMTransformer",
+      "type": "STREET_PROP",
+      "category": "P2-UTILITY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-UTILITY"
+      ],
+      "dimensions_cm": [
+        412.4,
+        242.4,
+        900.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-045.png"
+    },
+    {
+      "id": "MCG-BLR-NB-046",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 BMTCBusStop",
+      "type": "STREET_PROP",
+      "category": "P2-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-STREETPROP"
+      ],
+      "dimensions_cm": [
+        640.0,
+        222.8,
+        400.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-046.png"
+    },
+    {
+      "id": "MCG-BLR-NB-047",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Bollard",
+      "type": "STREET_PROP",
+      "category": "P2-ENV",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-ENV"
+      ],
+      "dimensions_cm": [
+        25.0,
+        25.0,
+        80.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-047.png"
+    },
+    {
+      "id": "MCG-BLR-NB-048",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Boundary GrillOnWall",
+      "type": "STREET_PROP",
+      "category": "P2-ENV",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-ENV"
+      ],
+      "dimensions_cm": [
+        400.3,
+        23.5,
+        182.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-048.png"
+    },
+    {
+      "id": "MCG-BLR-NB-049",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 CableTray Wall",
+      "type": "STREET_PROP",
+      "category": "P2-UTILITY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-UTILITY"
+      ],
+      "dimensions_cm": [
+        400.4,
+        30.0,
+        60.6
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-049.png"
+    },
+    {
+      "id": "MCG-BLR-NB-050",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 CommercialBlock G3",
+      "type": "STREET_PROP",
+      "category": "P2-TYPOLOGY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-TYPOLOGY"
+      ],
+      "dimensions_cm": [
+        1240.0,
+        1560.0,
+        1820.1
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-050.png"
+    },
+    {
+      "id": "MCG-BLR-NB-051",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 CompactApartment G6",
+      "type": "STREET_PROP",
+      "category": "P2-RESIDENTIAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-RESIDENTIAL"
+      ],
+      "dimensions_cm": [
+        1300.1,
+        1686.6,
+        2370.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-051.png"
+    },
+    {
+      "id": "MCG-BLR-NB-052",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 CompactIT G6",
+      "type": "STREET_PROP",
+      "category": "P2-TYPOLOGY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-TYPOLOGY"
+      ],
+      "dimensions_cm": [
+        1240.0,
+        1760.0,
+        2900.1
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-052.png"
+    },
+    {
+      "id": "MCG-BLR-NB-053",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 CompoundWall 4m",
+      "type": "STREET_PROP",
+      "category": "P2-ENV",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-ENV"
+      ],
+      "dimensions_cm": [
+        406.0,
+        33.0,
+        158.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-053.png"
+    },
+    {
+      "id": "MCG-BLR-NB-054",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 CycleStand",
+      "type": "STREET_PROP",
+      "category": "P2-ENV",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-ENV"
+      ],
+      "dimensions_cm": [
+        124.0,
+        74.0,
+        77.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-054.png"
+    },
+    {
+      "id": "MCG-BLR-NB-055",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 DGGenerator",
+      "type": "STREET_PROP",
+      "category": "P2-UTILITY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-UTILITY"
+      ],
+      "dimensions_cm": [
+        240.0,
+        121.0,
+        225.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-055.png"
+    },
+    {
+      "id": "MCG-BLR-NB-056",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 DrainGrate",
+      "type": "STREET_PROP",
+      "category": "P2-UTILITY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-UTILITY"
+      ],
+      "dimensions_cm": [
+        200.0,
+        60.0,
+        50.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-056.png"
+    },
+    {
+      "id": "MCG-BLR-NB-057",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 ElectricPanel",
+      "type": "STREET_PROP",
+      "category": "P2-UTILITY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-UTILITY"
+      ],
+      "dimensions_cm": [
+        140.0,
+        70.0,
+        180.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-057.png"
+    },
+    {
+      "id": "MCG-BLR-NB-058",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 EntryGate MS",
+      "type": "STREET_PROP",
+      "category": "P2-ENV",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-ENV"
+      ],
+      "dimensions_cm": [
+        450.0,
+        50.0,
+        220.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-058.png"
+    },
+    {
+      "id": "MCG-BLR-NB-059",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 GatedApartment Block",
+      "type": "STREET_PROP",
+      "category": "P2-RESIDENTIAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-RESIDENTIAL"
+      ],
+      "dimensions_cm": [
+        2800.1,
+        1367.7,
+        2070.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-059.png"
+    },
+    {
+      "id": "MCG-BLR-NB-060",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 GlassCommercial G5",
+      "type": "STREET_PROP",
+      "category": "P2-TYPOLOGY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-TYPOLOGY"
+      ],
+      "dimensions_cm": [
+        1440.0,
+        1560.0,
+        2540.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-060.png"
+    },
+    {
+      "id": "MCG-BLR-NB-061",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 IndependentShop G1",
+      "type": "STREET_PROP",
+      "category": "P2-TYPOLOGY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-TYPOLOGY"
+      ],
+      "dimensions_cm": [
+        700.2,
+        1040.9,
+        930.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-061.png"
+    },
+    {
+      "id": "MCG-BLR-NB-062",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 JunctionBox",
+      "type": "STREET_PROP",
+      "category": "P2-UTILITY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-UTILITY"
+      ],
+      "dimensions_cm": [
+        70.0,
+        35.0,
+        110.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-062.png"
+    },
+    {
+      "id": "MCG-BLR-NB-063",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Manhole",
+      "type": "STREET_PROP",
+      "category": "P2-UTILITY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-UTILITY"
+      ],
+      "dimensions_cm": [
+        84.0,
+        84.0,
+        3.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-063.png"
+    },
+    {
+      "id": "MCG-BLR-NB-064",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 MetroFeederStop",
+      "type": "STREET_PROP",
+      "category": "P2-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-STREETPROP"
+      ],
+      "dimensions_cm": [
+        440.0,
+        202.8,
+        400.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-064.png"
+    },
+    {
+      "id": "MCG-BLR-NB-065",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 MixedUse G2",
+      "type": "STREET_PROP",
+      "category": "P2-TYPOLOGY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-TYPOLOGY"
+      ],
+      "dimensions_cm": [
+        1000.2,
+        1040.9,
+        1230.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-065.png"
+    },
+    {
+      "id": "MCG-BLR-NB-066",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 NewspaperStand",
+      "type": "STREET_PROP",
+      "category": "P2-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-STREETPROP"
+      ],
+      "dimensions_cm": [
+        180.0,
+        170.0,
+        220.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-066.png"
+    },
+    {
+      "id": "MCG-BLR-NB-067",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 OfficeRetail G4",
+      "type": "STREET_PROP",
+      "category": "P2-TYPOLOGY",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-TYPOLOGY"
+      ],
+      "dimensions_cm": [
+        1240.0,
+        1560.0,
+        2180.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-067.png"
+    },
+    {
+      "id": "MCG-BLR-NB-068",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 PGBuilding",
+      "type": "STREET_PROP",
+      "category": "P2-RESIDENTIAL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-RESIDENTIAL"
+      ],
+      "dimensions_cm": [
+        900.2,
+        1055.0,
+        1830.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-068.png"
+    },
+    {
+      "id": "MCG-BLR-NB-069",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 PedestrianRailing",
+      "type": "STREET_PROP",
+      "category": "P2-ENV",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-ENV"
+      ],
+      "dimensions_cm": [
+        306.0,
+        6.0,
+        100.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-069.png"
+    },
+    {
+      "id": "MCG-BLR-NB-070",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Seating Concrete",
+      "type": "STREET_PROP",
+      "category": "P2-ENV",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-ENV"
+      ],
+      "dimensions_cm": [
+        200.0,
+        50.0,
+        48.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-070.png"
+    },
+    {
+      "id": "MCG-BLR-NB-071",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop AutoParts",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.2,
+        435.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-071.png"
+    },
+    {
+      "id": "MCG-BLR-NB-072",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop Bakery",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.2,
+        435.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-072.png"
+    },
+    {
+      "id": "MCG-BLR-NB-073",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop Books",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.2,
+        435.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-073.png"
+    },
+    {
+      "id": "MCG-BLR-NB-074",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop Cafe",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        380.0,
+        502.9,
+        420.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-074.png"
+    },
+    {
+      "id": "MCG-BLR-NB-075",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop CloudKitchen",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        380.0,
+        502.9,
+        420.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-075.png"
+    },
+    {
+      "id": "MCG-BLR-NB-076",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop Darshini",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.2,
+        435.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-076.png"
+    },
+    {
+      "id": "MCG-BLR-NB-077",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop Electronics",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.2,
+        435.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-077.png"
+    },
+    {
+      "id": "MCG-BLR-NB-078",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop Hardware",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        380.0,
+        502.9,
+        420.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-078.png"
+    },
+    {
+      "id": "MCG-BLR-NB-079",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop PetVet",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        380.0,
+        502.9,
+        420.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-079.png"
+    },
+    {
+      "id": "MCG-BLR-NB-080",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop Pharmacy",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        380.0,
+        502.9,
+        420.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-080.png"
+    },
+    {
+      "id": "MCG-BLR-NB-081",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop Salon",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.2,
+        435.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-081.png"
+    },
+    {
+      "id": "MCG-BLR-NB-082",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop Sports",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.2,
+        435.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-082.png"
+    },
+    {
+      "id": "MCG-BLR-NB-083",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop Supermarket",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.1,
+        435.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-083.png"
+    },
+    {
+      "id": "MCG-BLR-NB-084",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop TeaPoint",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.1,
+        435.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-084.png"
+    },
+    {
+      "id": "MCG-BLR-NB-085",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Shop Textiles",
+      "type": "STREET_PROP",
+      "category": "P2-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SHOP"
+      ],
+      "dimensions_cm": [
+        370.0,
+        495.1,
+        435.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-085.png"
+    },
+    {
+      "id": "MCG-BLR-NB-086",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Sign BusStop",
+      "type": "STREET_PROP",
+      "category": "P2-SIGNAGE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SIGNAGE"
+      ],
+      "dimensions_cm": [
+        60.0,
+        7.0,
+        295.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-086.png"
+    },
+    {
+      "id": "MCG-BLR-NB-087",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Sign Direction",
+      "type": "STREET_PROP",
+      "category": "P2-SIGNAGE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SIGNAGE"
+      ],
+      "dimensions_cm": [
+        300.0,
+        10.0,
+        420.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-087.png"
+    },
+    {
+      "id": "MCG-BLR-NB-088",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Sign Metro",
+      "type": "STREET_PROP",
+      "category": "P2-SIGNAGE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SIGNAGE"
+      ],
+      "dimensions_cm": [
+        60.0,
+        7.0,
+        280.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-088.png"
+    },
+    {
+      "id": "MCG-BLR-NB-089",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Sign NoParking",
+      "type": "STREET_PROP",
+      "category": "P2-SIGNAGE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SIGNAGE"
+      ],
+      "dimensions_cm": [
+        60.0,
+        7.0,
+        280.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-089.png"
+    },
+    {
+      "id": "MCG-BLR-NB-090",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Sign Speed40",
+      "type": "STREET_PROP",
+      "category": "P2-SIGNAGE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SIGNAGE"
+      ],
+      "dimensions_cm": [
+        60.0,
+        7.0,
+        280.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-090.png"
+    },
+    {
+      "id": "MCG-BLR-NB-091",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Sign Warning",
+      "type": "STREET_PROP",
+      "category": "P2-SIGNAGE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-SIGNAGE"
+      ],
+      "dimensions_cm": [
+        70.0,
+        7.0,
+        282.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-091.png"
+    },
+    {
+      "id": "MCG-BLR-NB-092",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Style Classic1990s",
+      "type": "STREET_PROP",
+      "category": "P2-STYLE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-STYLE"
+      ],
+      "dimensions_cm": [
+        900.2,
+        1040.8,
+        1230.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-092.png"
+    },
+    {
+      "id": "MCG-BLR-NB-093",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Style Contemporary",
+      "type": "STREET_PROP",
+      "category": "P2-STYLE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-STYLE"
+      ],
+      "dimensions_cm": [
+        1040.0,
+        1560.0,
+        1820.1
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-093.png"
+    },
+    {
+      "id": "MCG-BLR-NB-094",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Style GlassCorporate",
+      "type": "STREET_PROP",
+      "category": "P2-STYLE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-STYLE"
+      ],
+      "dimensions_cm": [
+        1240.0,
+        1560.0,
+        2180.1
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-094.png"
+    },
+    {
+      "id": "MCG-BLR-NB-095",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Style ITCorridor",
+      "type": "STREET_PROP",
+      "category": "P2-STYLE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-STYLE"
+      ],
+      "dimensions_cm": [
+        1640.0,
+        1960.0,
+        3260.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-095.png"
+    },
+    {
+      "id": "MCG-BLR-NB-096",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Style Modern2010s",
+      "type": "STREET_PROP",
+      "category": "P2-STYLE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-STYLE"
+      ],
+      "dimensions_cm": [
+        1040.0,
+        1560.0,
+        1820.1
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-096.png"
+    },
+    {
+      "id": "MCG-BLR-NB-097",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 Style OldBengaluru",
+      "type": "STREET_PROP",
+      "category": "P2-STYLE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-STYLE"
+      ],
+      "dimensions_cm": [
+        900.2,
+        1102.1,
+        878.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-097.png"
+    },
+    {
+      "id": "MCG-BLR-NB-098",
+      "pack": "maads.blr.neighbourhood",
+      "name": "P2 TeaStall Kadai",
+      "type": "STREET_PROP",
+      "category": "P2-STREETPROP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "P2-STREETPROP"
+      ],
+      "dimensions_cm": [
+        260.0,
+        220.0,
+        232.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.neighbourhood/1.0.0/thumbnails/MCG-BLR-NB-098.png"
     },
     {
       "id": "MCG-BLR-FL-001",
@@ -467,7 +6284,1014 @@
       ],
       "version": 1,
       "thumbnail": "PACKS/maads.blr.flyover/1.0.0/thumbnails/MCG-BLR-FL-014.png"
+    },
+    {
+      "id": "MCG-BLR-CM-001",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Atrium GlassRoof",
+      "type": "STREET_PROP",
+      "category": "B3-MALL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-MALL"
+      ],
+      "dimensions_cm": [
+        1612.0,
+        1260.0,
+        1286.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-001.png"
+    },
+    {
+      "id": "MCG-BLR-CM-002",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Bench Modern",
+      "type": "STREET_PROP",
+      "category": "B3-PLAZA",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-PLAZA"
+      ],
+      "dimensions_cm": [
+        200.0,
+        50.0,
+        47.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-002.png"
+    },
+    {
+      "id": "MCG-BLR-CM-003",
+      "pack": "maads.blr.commercial",
+      "name": "B3 BikeRack",
+      "type": "STREET_PROP",
+      "category": "B3-PLAZA",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-PLAZA"
+      ],
+      "dimensions_cm": [
+        255.0,
+        65.0,
+        82.5
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-003.png"
+    },
+    {
+      "id": "MCG-BLR-CM-004",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Bollard Steel",
+      "type": "STREET_PROP",
+      "category": "B3-PLAZA",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-PLAZA"
+      ],
+      "dimensions_cm": [
+        16.2,
+        16.2,
+        90.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-004.png"
+    },
+    {
+      "id": "MCG-BLR-CM-005",
+      "pack": "maads.blr.commercial",
+      "name": "B3 CashCounter",
+      "type": "STREET_PROP",
+      "category": "B3-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-INTERIOR"
+      ],
+      "dimensions_cm": [
+        250.0,
+        80.0,
+        138.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-005.png"
+    },
+    {
+      "id": "MCG-BLR-CM-006",
+      "pack": "maads.blr.commercial",
+      "name": "B3 CorporateTower G8",
+      "type": "STREET_PROP",
+      "category": "B3-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-PRESET"
+      ],
+      "dimensions_cm": [
+        1840.0,
+        1960.0,
+        3980.1
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-006.png"
+    },
+    {
+      "id": "MCG-BLR-CM-007",
+      "pack": "maads.blr.commercial",
+      "name": "B3 DisplayRack Double",
+      "type": "STREET_PROP",
+      "category": "B3-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-INTERIOR"
+      ],
+      "dimensions_cm": [
+        200.0,
+        60.0,
+        180.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-007.png"
+    },
+    {
+      "id": "MCG-BLR-CM-008",
+      "pack": "maads.blr.commercial",
+      "name": "B3 EntryPortal",
+      "type": "STREET_PROP",
+      "category": "B3-ADDON",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-ADDON"
+      ],
+      "dimensions_cm": [
+        800.0,
+        100.0,
+        600.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-008.png"
+    },
+    {
+      "id": "MCG-BLR-CM-009",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Facade ACP",
+      "type": "STREET_PROP",
+      "category": "B3-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-FACADE"
+      ],
+      "dimensions_cm": [
+        397.0,
+        8.0,
+        358.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-009.png"
+    },
+    {
+      "id": "MCG-BLR-CM-010",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Facade GlassCurtain",
+      "type": "STREET_PROP",
+      "category": "B3-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-FACADE"
+      ],
+      "dimensions_cm": [
+        408.0,
+        12.0,
+        360.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-010.png"
+    },
+    {
+      "id": "MCG-BLR-CM-011",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Facade HPLWood",
+      "type": "STREET_PROP",
+      "category": "B3-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-FACADE"
+      ],
+      "dimensions_cm": [
+        398.0,
+        4.0,
+        360.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-011.png"
+    },
+    {
+      "id": "MCG-BLR-CM-012",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Facade LEDMedia",
+      "type": "STREET_PROP",
+      "category": "B3-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-FACADE"
+      ],
+      "dimensions_cm": [
+        400.0,
+        10.0,
+        360.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-012.png"
+    },
+    {
+      "id": "MCG-BLR-CM-013",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Facade Louvers",
+      "type": "STREET_PROP",
+      "category": "B3-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-FACADE"
+      ],
+      "dimensions_cm": [
+        400.0,
+        30.0,
+        346.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-013.png"
+    },
+    {
+      "id": "MCG-BLR-CM-014",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Facade Perforated",
+      "type": "STREET_PROP",
+      "category": "B3-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-FACADE"
+      ],
+      "dimensions_cm": [
+        400.0,
+        25.0,
+        360.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-014.png"
+    },
+    {
+      "id": "MCG-BLR-CM-015",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Facade Stone",
+      "type": "STREET_PROP",
+      "category": "B3-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-FACADE"
+      ],
+      "dimensions_cm": [
+        400.4,
+        5.5,
+        360.3
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-015.png"
+    },
+    {
+      "id": "MCG-BLR-CM-016",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Facade VerticalFins",
+      "type": "STREET_PROP",
+      "category": "B3-FACADE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-FACADE"
+      ],
+      "dimensions_cm": [
+        405.0,
+        45.0,
+        360.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-016.png"
+    },
+    {
+      "id": "MCG-BLR-CM-017",
+      "pack": "maads.blr.commercial",
+      "name": "B3 FittingRoom",
+      "type": "STREET_PROP",
+      "category": "B3-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-INTERIOR"
+      ],
+      "dimensions_cm": [
+        125.0,
+        150.0,
+        230.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-017.png"
+    },
+    {
+      "id": "MCG-BLR-CM-018",
+      "pack": "maads.blr.commercial",
+      "name": "B3 FoodCourtSeating",
+      "type": "STREET_PROP",
+      "category": "B3-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-INTERIOR"
+      ],
+      "dimensions_cm": [
+        200.0,
+        200.0,
+        75.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-018.png"
+    },
+    {
+      "id": "MCG-BLR-CM-019",
+      "pack": "maads.blr.commercial",
+      "name": "B3 FoodCourt Interior",
+      "type": "STREET_PROP",
+      "category": "B3-MALL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-MALL"
+      ],
+      "dimensions_cm": [
+        2400.0,
+        1600.0,
+        425.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-019.png"
+    },
+    {
+      "id": "MCG-BLR-CM-020",
+      "pack": "maads.blr.commercial",
+      "name": "B3 GlassCanopy Entrance",
+      "type": "STREET_PROP",
+      "category": "B3-ADDON",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-ADDON"
+      ],
+      "dimensions_cm": [
+        600.0,
+        251.1,
+        161.7
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-020.png"
+    },
+    {
+      "id": "MCG-BLR-CM-021",
+      "pack": "maads.blr.commercial",
+      "name": "B3 HighStreet Block",
+      "type": "STREET_PROP",
+      "category": "B3-RETAILSTREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-RETAILSTREET"
+      ],
+      "dimensions_cm": [
+        2440.0,
+        1560.0,
+        1820.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-021.png"
+    },
+    {
+      "id": "MCG-BLR-CM-022",
+      "pack": "maads.blr.commercial",
+      "name": "B3 ITBusiness G5",
+      "type": "STREET_PROP",
+      "category": "B3-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-PRESET"
+      ],
+      "dimensions_cm": [
+        1640.0,
+        1960.0,
+        2540.1
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-022.png"
+    },
+    {
+      "id": "MCG-BLR-CM-023",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Kiosk Island",
+      "type": "STREET_PROP",
+      "category": "B3-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-INTERIOR"
+      ],
+      "dimensions_cm": [
+        340.0,
+        241.2,
+        290.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-023.png"
+    },
+    {
+      "id": "MCG-BLR-CM-024",
+      "pack": "maads.blr.commercial",
+      "name": "B3 LightPole Modern",
+      "type": "STREET_PROP",
+      "category": "B3-PLAZA",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-PLAZA"
+      ],
+      "dimensions_cm": [
+        168.0,
+        30.0,
+        800.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-024.png"
+    },
+    {
+      "id": "MCG-BLR-CM-025",
+      "pack": "maads.blr.commercial",
+      "name": "B3 MallFacade Modular",
+      "type": "STREET_PROP",
+      "category": "B3-MALL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-MALL"
+      ],
+      "dimensions_cm": [
+        400.0,
+        15.0,
+        498.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-025.png"
+    },
+    {
+      "id": "MCG-BLR-CM-026",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Mall MultiStorey",
+      "type": "STREET_PROP",
+      "category": "B3-MALL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-MALL"
+      ],
+      "dimensions_cm": [
+        5299.0,
+        4000.0,
+        2150.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-026.png"
+    },
+    {
+      "id": "MCG-BLR-CM-027",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Mall Neighbourhood",
+      "type": "STREET_PROP",
+      "category": "B3-MALL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-MALL"
+      ],
+      "dimensions_cm": [
+        3299.0,
+        3000.0,
+        1150.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-027.png"
+    },
+    {
+      "id": "MCG-BLR-CM-028",
+      "pack": "maads.blr.commercial",
+      "name": "B3 MixedUse G4",
+      "type": "STREET_PROP",
+      "category": "B3-RETAILSTREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-RETAILSTREET"
+      ],
+      "dimensions_cm": [
+        1240.0,
+        1560.0,
+        2180.1
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-028.png"
+    },
+    {
+      "id": "MCG-BLR-CM-029",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Multiplex Front",
+      "type": "STREET_PROP",
+      "category": "B3-MALL",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-MALL"
+      ],
+      "dimensions_cm": [
+        2400.0,
+        2400.0,
+        1800.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-029.png"
+    },
+    {
+      "id": "MCG-BLR-CM-030",
+      "pack": "maads.blr.commercial",
+      "name": "B3 OfficeBlock G4",
+      "type": "STREET_PROP",
+      "category": "B3-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-PRESET"
+      ],
+      "dimensions_cm": [
+        1440.0,
+        1560.0,
+        2180.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-030.png"
+    },
+    {
+      "id": "MCG-BLR-CM-031",
+      "pack": "maads.blr.commercial",
+      "name": "B3 PlazaPaving 10m",
+      "type": "STREET_PROP",
+      "category": "B3-PLAZA",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-PLAZA"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        1000.0,
+        10.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-031.png"
+    },
+    {
+      "id": "MCG-BLR-CM-032",
+      "pack": "maads.blr.commercial",
+      "name": "B3 RetailBlock G3",
+      "type": "STREET_PROP",
+      "category": "B3-RETAILSTREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-RETAILSTREET"
+      ],
+      "dimensions_cm": [
+        1440.0,
+        1560.0,
+        1820.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-032.png"
+    },
+    {
+      "id": "MCG-BLR-CM-033",
+      "pack": "maads.blr.commercial",
+      "name": "B3 RetailBuilding G2",
+      "type": "STREET_PROP",
+      "category": "B3-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-PRESET"
+      ],
+      "dimensions_cm": [
+        1240.0,
+        1560.0,
+        1460.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-033.png"
+    },
+    {
+      "id": "MCG-BLR-CM-034",
+      "pack": "maads.blr.commercial",
+      "name": "B3 RetailFloor Layout",
+      "type": "STREET_PROP",
+      "category": "B3-INTERIOR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-INTERIOR"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        800.0,
+        350.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-034.png"
+    },
+    {
+      "id": "MCG-BLR-CM-035",
+      "pack": "maads.blr.commercial",
+      "name": "B3 RooftopPlant",
+      "type": "STREET_PROP",
+      "category": "B3-ADDON",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-ADDON"
+      ],
+      "dimensions_cm": [
+        750.0,
+        360.0,
+        220.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-035.png"
+    },
+    {
+      "id": "MCG-BLR-CM-036",
+      "pack": "maads.blr.commercial",
+      "name": "B3 ServiceCore",
+      "type": "STREET_PROP",
+      "category": "B3-ADDON",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-ADDON"
+      ],
+      "dimensions_cm": [
+        600.4,
+        602.2,
+        3060.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-036.png"
+    },
+    {
+      "id": "MCG-BLR-CM-037",
+      "pack": "maads.blr.commercial",
+      "name": "B3 ShopOffice G2",
+      "type": "STREET_PROP",
+      "category": "B3-RETAILSTREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-RETAILSTREET"
+      ],
+      "dimensions_cm": [
+        1040.0,
+        1560.0,
+        1460.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-037.png"
+    },
+    {
+      "id": "MCG-BLR-CM-038",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Showroom Apparel",
+      "type": "STREET_PROP",
+      "category": "B3-SHOWROOM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-SHOWROOM"
+      ],
+      "dimensions_cm": [
+        1640.0,
+        1442.2,
+        770.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-038.png"
+    },
+    {
+      "id": "MCG-BLR-CM-039",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Showroom Auto",
+      "type": "STREET_PROP",
+      "category": "B3-SHOWROOM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-SHOWROOM"
+      ],
+      "dimensions_cm": [
+        1640.0,
+        1442.2,
+        770.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-039.png"
+    },
+    {
+      "id": "MCG-BLR-CM-040",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Showroom Electronics",
+      "type": "STREET_PROP",
+      "category": "B3-SHOWROOM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-SHOWROOM"
+      ],
+      "dimensions_cm": [
+        1640.0,
+        1442.2,
+        770.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-040.png"
+    },
+    {
+      "id": "MCG-BLR-CM-041",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Showroom Furniture",
+      "type": "STREET_PROP",
+      "category": "B3-SHOWROOM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-SHOWROOM"
+      ],
+      "dimensions_cm": [
+        1640.0,
+        1442.2,
+        770.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-041.png"
+    },
+    {
+      "id": "MCG-BLR-CM-042",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Showroom G3",
+      "type": "STREET_PROP",
+      "category": "B3-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-PRESET"
+      ],
+      "dimensions_cm": [
+        1440.0,
+        1560.0,
+        1820.1
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-042.png"
+    },
+    {
+      "id": "MCG-BLR-CM-043",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Showroom Lifestyle",
+      "type": "STREET_PROP",
+      "category": "B3-SHOWROOM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-SHOWROOM"
+      ],
+      "dimensions_cm": [
+        1640.0,
+        1442.2,
+        770.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-043.png"
+    },
+    {
+      "id": "MCG-BLR-CM-044",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Showroom Sports",
+      "type": "STREET_PROP",
+      "category": "B3-SHOWROOM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-SHOWROOM"
+      ],
+      "dimensions_cm": [
+        1640.0,
+        1442.2,
+        770.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-044.png"
+    },
+    {
+      "id": "MCG-BLR-CM-045",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Sign BoxLED",
+      "type": "STREET_PROP",
+      "category": "B3-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-SIGN"
+      ],
+      "dimensions_cm": [
+        400.0,
+        26.2,
+        100.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-045.png"
+    },
+    {
+      "id": "MCG-BLR-CM-046",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Sign ChannelLetters",
+      "type": "STREET_PROP",
+      "category": "B3-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-SIGN"
+      ],
+      "dimensions_cm": [
+        400.0,
+        20.0,
+        63.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-046.png"
+    },
+    {
+      "id": "MCG-BLR-CM-047",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Sign DigitalScreen",
+      "type": "STREET_PROP",
+      "category": "B3-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-SIGN"
+      ],
+      "dimensions_cm": [
+        620.0,
+        81.0,
+        920.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-047.png"
+    },
+    {
+      "id": "MCG-BLR-CM-048",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Sign Directory",
+      "type": "STREET_PROP",
+      "category": "B3-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-SIGN"
+      ],
+      "dimensions_cm": [
+        90.0,
+        31.0,
+        200.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-048.png"
+    },
+    {
+      "id": "MCG-BLR-CM-049",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Sign FacadeLogo",
+      "type": "STREET_PROP",
+      "category": "B3-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-SIGN"
+      ],
+      "dimensions_cm": [
+        190.0,
+        22.0,
+        190.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-049.png"
+    },
+    {
+      "id": "MCG-BLR-CM-050",
+      "pack": "maads.blr.commercial",
+      "name": "B3 Sign Pylon",
+      "type": "STREET_PROP",
+      "category": "B3-SIGN",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-SIGN"
+      ],
+      "dimensions_cm": [
+        100.0,
+        61.2,
+        500.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-050.png"
+    },
+    {
+      "id": "MCG-BLR-CM-051",
+      "pack": "maads.blr.commercial",
+      "name": "B3 SkyBridge",
+      "type": "STREET_PROP",
+      "category": "B3-ADDON",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-ADDON"
+      ],
+      "dimensions_cm": [
+        1200.0,
+        320.0,
+        320.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-051.png"
+    },
+    {
+      "id": "MCG-BLR-CM-052",
+      "pack": "maads.blr.commercial",
+      "name": "B3 TechPark Campus",
+      "type": "STREET_PROP",
+      "category": "B3-PRESET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-PRESET"
+      ],
+      "dimensions_cm": [
+        4800.0,
+        3400.0,
+        2900.2
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-052.png"
+    },
+    {
+      "id": "MCG-BLR-CM-053",
+      "pack": "maads.blr.commercial",
+      "name": "B3 TrashBin Segregated",
+      "type": "STREET_PROP",
+      "category": "B3-PLAZA",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "B3-PLAZA"
+      ],
+      "dimensions_cm": [
+        95.0,
+        41.0,
+        90.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.commercial/1.0.0/thumbnails/MCG-BLR-CM-053.png"
     }
   ],
-  "generated": "2026-11-30T15:41:21+00:00"
+  "generated": "2026-11-30T16:52:32+00:00"
 }

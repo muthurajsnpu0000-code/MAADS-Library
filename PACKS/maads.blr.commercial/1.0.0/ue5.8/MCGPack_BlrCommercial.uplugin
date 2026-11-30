@@ -1,0 +1,17 @@
+﻿{
+    "Description":  "MAADS City Generator content pack maads.blr.commercial. Content only, no code.",
+    "CreatedBy":  "MAADS",
+    "Version":  1,
+    "Category":  "MAADS",
+    "FileVersion":  3,
+    "CanContainContent":  true,
+    "Plugins":  [
+                    {
+                        "Name":  "MAADSCityGenerator",
+                        "Enabled":  true
+                    }
+                ],
+    "FriendlyName":  "MCG Pack - Bengaluru Modern Retail, Malls \u0026 Offices",
+    "VersionName":  "1.0.0",
+    "Installed":  false
+}
