@@ -109,17 +109,18 @@
     },
     {
       "id": "maads.blr.vehicles",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "min_mcg": "0.1.0",
       "status": "published",
-      "name": "Bengaluru Vehicles - rigged cars (CC-BY)",
+      "name": "Bengaluru Vehicles - rigged cars and bikes (CC-BY)",
       "city": "Bengaluru",
       "categories": [
-        "VEHICLE-CAR"
+        "VEHICLE-CAR",
+        "VEHICLE-BIKE"
       ],
       "licence": "Sketchfab-CC-BY",
-      "manifest": "MANIFEST/packs/maads.blr.vehicles/1.0.0/pack.json",
-      "size_bytes": 93415614
+      "manifest": "MANIFEST/packs/maads.blr.vehicles/1.1.0/pack.json",
+      "size_bytes": 240638869
     }
   ],
   "assets": [
@@ -23168,7 +23169,7 @@
         141.3
       ],
       "version": 1,
-      "thumbnail": "PACKS/maads.blr.vehicles/1.0.0/thumbnails/MCG-BLR-VH-001.png"
+      "thumbnail": "PACKS/maads.blr.vehicles/1.1.0/thumbnails/MCG-BLR-VH-001.png"
     },
     {
       "id": "MCG-BLR-VH-002",
@@ -23187,7 +23188,7 @@
         172.1
       ],
       "version": 1,
-      "thumbnail": "PACKS/maads.blr.vehicles/1.0.0/thumbnails/MCG-BLR-VH-002.png"
+      "thumbnail": "PACKS/maads.blr.vehicles/1.1.0/thumbnails/MCG-BLR-VH-002.png"
     },
     {
       "id": "MCG-BLR-VH-003",
@@ -23206,8 +23207,84 @@
         184.4
       ],
       "version": 1,
-      "thumbnail": "PACKS/maads.blr.vehicles/1.0.0/thumbnails/MCG-BLR-VH-003.png"
+      "thumbnail": "PACKS/maads.blr.vehicles/1.1.0/thumbnails/MCG-BLR-VH-003.png"
+    },
+    {
+      "id": "MCG-BLR-VH-004",
+      "pack": "maads.blr.vehicles",
+      "name": "Maruti Suzuki Wagon R 2013",
+      "type": "VEHICLE",
+      "category": "VEHICLE-CAR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "VEHICLE-CAR"
+      ],
+      "dimensions_cm": [
+        405.2,
+        165.2,
+        166.6
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.vehicles/1.1.0/thumbnails/MCG-BLR-VH-004.png"
+    },
+    {
+      "id": "MCG-BLR-VH-005",
+      "pack": "maads.blr.vehicles",
+      "name": "Maruti Suzuki Ertiga 2022",
+      "type": "VEHICLE",
+      "category": "VEHICLE-CAR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "VEHICLE-CAR"
+      ],
+      "dimensions_cm": [
+        460.9,
+        212.5,
+        188.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.vehicles/1.1.0/thumbnails/MCG-BLR-VH-005.png"
+    },
+    {
+      "id": "MCG-BLR-VH-006",
+      "pack": "maads.blr.vehicles",
+      "name": "Maruti Suzuki Swift Dzire 2022",
+      "type": "VEHICLE",
+      "category": "VEHICLE-CAR",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "VEHICLE-CAR"
+      ],
+      "dimensions_cm": [
+        415.3,
+        191.9,
+        145.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.vehicles/1.1.0/thumbnails/MCG-BLR-VH-006.png"
+    },
+    {
+      "id": "MCG-BLR-VH-007",
+      "pack": "maads.blr.vehicles",
+      "name": "Royal Enfield Classic 350",
+      "type": "VEHICLE",
+      "category": "VEHICLE-BIKE",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "VEHICLE-BIKE"
+      ],
+      "dimensions_cm": [
+        191.3,
+        63.4,
+        102.4
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.vehicles/1.1.0/thumbnails/MCG-BLR-VH-007.png"
     }
   ],
-  "generated": "2026-11-30T17:16:34+00:00"
+  "generated": "2026-12-01T13:00:19+00:00"
 }
