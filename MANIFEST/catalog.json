@@ -109,6 +109,18 @@
       "licence": "Sketchfab-CC-BY",
       "manifest": "MANIFEST/packs/maads.blr.vehicles/1.1.0/pack.json",
       "size_bytes": 240638869
+    },
+    {
+      "id": "maads.blr.highstreet",
+      "version": "1.0.0",
+      "min_mcg": "0.1.0",
+      "status": "published",
+      "name": "Bengaluru High Street - shops, malls, gyms",
+      "city": "Bengaluru",
+      "categories": [],
+      "licence": "MAADS-Original+PolyHaven-CC0",
+      "manifest": "MANIFEST/packs/maads.blr.highstreet/1.0.0/pack.json",
+      "size_bytes": 263320970
     }
   ],
   "assets": [
@@ -23006,7 +23018,691 @@
       ],
       "version": 1,
       "thumbnail": "PACKS/maads.blr.vehicles/1.1.0/thumbnails/MCG-BLR-VH-007.png"
+    },
+    {
+      "id": "MCG-BLR-HS-001",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S01 - 1 shop, G+2",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        765.0,
+        1660.0,
+        1481.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-001.png"
+    },
+    {
+      "id": "MCG-BLR-HS-002",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S02 - 2 shops, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1165.0,
+        1760.0,
+        1801.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-002.png"
+    },
+    {
+      "id": "MCG-BLR-HS-003",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S03 - 2 shops, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1165.0,
+        1760.0,
+        1801.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-003.png"
+    },
+    {
+      "id": "MCG-BLR-HS-004",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S04 - 3 shops, G+2",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1565.0,
+        1860.0,
+        1481.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-004.png"
+    },
+    {
+      "id": "MCG-BLR-HS-005",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S05 - 1 shop, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        765.0,
+        1660.0,
+        1801.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-005.png"
+    },
+    {
+      "id": "MCG-BLR-HS-006",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S06 - 2 shops, G+2",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1165.0,
+        1660.0,
+        1481.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-006.png"
+    },
+    {
+      "id": "MCG-BLR-HS-007",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S07 - 3 shops, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1565.0,
+        1860.0,
+        1801.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-007.png"
+    },
+    {
+      "id": "MCG-BLR-HS-008",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S08 - 2 shops, G+4",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1165.0,
+        1760.0,
+        2121.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-008.png"
+    },
+    {
+      "id": "MCG-BLR-HS-009",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S09 - 1 shop, G+1",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        765.0,
+        1560.0,
+        1161.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-009.png"
+    },
+    {
+      "id": "MCG-BLR-HS-010",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S10 - 2 shops, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1165.0,
+        1860.0,
+        1801.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-010.png"
+    },
+    {
+      "id": "MCG-BLR-HS-011",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S11 - 3 shops, G+4",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1565.0,
+        1960.0,
+        2121.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-011.png"
+    },
+    {
+      "id": "MCG-BLR-HS-012",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S12 - 2 shops, G+2",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1165.0,
+        1660.0,
+        1481.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-012.png"
+    },
+    {
+      "id": "MCG-BLR-HS-013",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S13 - 1 shop, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        765.0,
+        1760.0,
+        1801.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-013.png"
+    },
+    {
+      "id": "MCG-BLR-HS-014",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S14 - 2 shops, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1165.0,
+        1760.0,
+        1801.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-014.png"
+    },
+    {
+      "id": "MCG-BLR-HS-015",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S15 - 3 shops, G+2",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1565.0,
+        1760.0,
+        1481.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-015.png"
+    },
+    {
+      "id": "MCG-BLR-HS-016",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S16 - 2 shops, G+1",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1165.0,
+        1660.0,
+        1161.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-016.png"
+    },
+    {
+      "id": "MCG-BLR-HS-017",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S17 - 1 shop, G+4",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        765.0,
+        1760.0,
+        2121.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-017.png"
+    },
+    {
+      "id": "MCG-BLR-HS-018",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S18 - 3 shops, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1565.0,
+        1860.0,
+        1801.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-018.png"
+    },
+    {
+      "id": "MCG-BLR-HS-019",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S19 - 2 shops, G+4",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1165.0,
+        1860.0,
+        2121.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-019.png"
+    },
+    {
+      "id": "MCG-BLR-HS-020",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S20 - 4 shops, G+2",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1965.0,
+        1860.0,
+        1481.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-020.png"
+    },
+    {
+      "id": "MCG-BLR-HS-021",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S21 - 2 shops, G+2",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1165.0,
+        1660.0,
+        1481.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-021.png"
+    },
+    {
+      "id": "MCG-BLR-HS-022",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S22 - 1 shop, G+2",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        765.0,
+        1660.0,
+        1481.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-022.png"
+    },
+    {
+      "id": "MCG-BLR-HS-023",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S23 - 4 shops, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1965.0,
+        1960.0,
+        1801.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-023.png"
+    },
+    {
+      "id": "MCG-BLR-HS-024",
+      "pack": "maads.blr.highstreet",
+      "name": "Shops S24 - 2 shops, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM-SHOP",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM-SHOP"
+      ],
+      "dimensions_cm": [
+        1165.0,
+        1760.0,
+        1801.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-024.png"
+    },
+    {
+      "id": "MCG-BLR-HS-025",
+      "pack": "maads.blr.highstreet",
+      "name": "Gym over showroom, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM"
+      ],
+      "dimensions_cm": [
+        1800.0,
+        2370.0,
+        2047.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-025.png"
+    },
+    {
+      "id": "MCG-BLR-HS-026",
+      "pack": "maads.blr.highstreet",
+      "name": "Glass electronics showroom, G+2",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM"
+      ],
+      "dimensions_cm": [
+        1400.0,
+        2370.0,
+        1747.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-026.png"
+    },
+    {
+      "id": "MCG-BLR-HS-027",
+      "pack": "maads.blr.highstreet",
+      "name": "Small mall, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM"
+      ],
+      "dimensions_cm": [
+        2600.0,
+        3070.0,
+        2187.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-027.png"
+    },
+    {
+      "id": "MCG-BLR-HS-028",
+      "pack": "maads.blr.highstreet",
+      "name": "Fitness tower, G+4",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM"
+      ],
+      "dimensions_cm": [
+        1400.0,
+        2270.0,
+        2347.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-028.png"
+    },
+    {
+      "id": "MCG-BLR-HS-029",
+      "pack": "maads.blr.highstreet",
+      "name": "Furniture house, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM"
+      ],
+      "dimensions_cm": [
+        1800.0,
+        2570.0,
+        2047.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-029.png"
+    },
+    {
+      "id": "MCG-BLR-HS-030",
+      "pack": "maads.blr.highstreet",
+      "name": "Big mall with cinema, G+4",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM"
+      ],
+      "dimensions_cm": [
+        4438.0,
+        4070.0,
+        2787.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-030.png"
+    },
+    {
+      "id": "MCG-BLR-HS-031",
+      "pack": "maads.blr.highstreet",
+      "name": "Silk house, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM"
+      ],
+      "dimensions_cm": [
+        1800.0,
+        2470.0,
+        2097.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-031.png"
+    },
+    {
+      "id": "MCG-BLR-HS-032",
+      "pack": "maads.blr.highstreet",
+      "name": "Office glass block with cafe, G+5",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM"
+      ],
+      "dimensions_cm": [
+        1800.0,
+        2570.0,
+        2717.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-032.png"
+    },
+    {
+      "id": "MCG-BLR-HS-033",
+      "pack": "maads.blr.highstreet",
+      "name": "Yoga and gym studio, G+2",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM"
+      ],
+      "dimensions_cm": [
+        1400.0,
+        2270.0,
+        1627.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-033.png"
+    },
+    {
+      "id": "MCG-BLR-HS-034",
+      "pack": "maads.blr.highstreet",
+      "name": "Corner plaza mall, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM"
+      ],
+      "dimensions_cm": [
+        3238.0,
+        3270.0,
+        2187.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-034.png"
+    },
+    {
+      "id": "MCG-BLR-HS-035",
+      "pack": "maads.blr.highstreet",
+      "name": "High-street block, G+2",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM"
+      ],
+      "dimensions_cm": [
+        2600.0,
+        2470.0,
+        1707.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-035.png"
+    },
+    {
+      "id": "MCG-BLR-HS-036",
+      "pack": "maads.blr.highstreet",
+      "name": "Glass corner showroom, G+3",
+      "type": "COMPLETE_BUILDING",
+      "category": "BLD-COM",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "BLD-COM"
+      ],
+      "dimensions_cm": [
+        2038.0,
+        2470.0,
+        2147.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.highstreet/1.0.0/thumbnails/MCG-BLR-HS-036.png"
     }
   ],
-  "generated": "2026-12-03T04:52:14+00:00"
+  "generated": "2026-12-03T08:44:56+00:00"
 }
