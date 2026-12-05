@@ -1,0 +1,1062 @@
+{
+ "schema": "maads.blender/1",
+ "packs": [
+  {
+   "id": "maads.blr.highstreet",
+   "name": "Bengaluru High Street - shops, malls, gyms",
+   "licence": "MAADS original models; Poly Haven CC0 textures",
+   "buildings": [
+    {
+     "id": "M01",
+     "title": "Gym over showroom, G+3",
+     "size_m": [
+      18.0,
+      23.7,
+      20.47
+     ],
+     "file": "blender/hs/M01.blend",
+     "thumb": "blender/thumbs/HS_M01.png"
+    },
+    {
+     "id": "M02",
+     "title": "Glass electronics showroom, G+2",
+     "size_m": [
+      14.0,
+      23.7,
+      17.47
+     ],
+     "file": "blender/hs/M02.blend",
+     "thumb": "blender/thumbs/HS_M02.png"
+    },
+    {
+     "id": "M03",
+     "title": "Small mall, G+3",
+     "size_m": [
+      26.0,
+      30.7,
+      21.87
+     ],
+     "file": "blender/hs/M03.blend",
+     "thumb": "blender/thumbs/HS_M03.png"
+    },
+    {
+     "id": "M04",
+     "title": "Fitness tower, G+4",
+     "size_m": [
+      14.0,
+      22.7,
+      23.47
+     ],
+     "file": "blender/hs/M04.blend",
+     "thumb": "blender/thumbs/HS_M04.png"
+    },
+    {
+     "id": "M05",
+     "title": "Furniture house, G+3",
+     "size_m": [
+      18.0,
+      25.7,
+      20.47
+     ],
+     "file": "blender/hs/M05.blend",
+     "thumb": "blender/thumbs/HS_M05.png"
+    },
+    {
+     "id": "M06",
+     "title": "Big mall with cinema, G+4",
+     "size_m": [
+      44.38,
+      40.7,
+      27.87
+     ],
+     "file": "blender/hs/M06.blend",
+     "thumb": "blender/thumbs/HS_M06.png"
+    },
+    {
+     "id": "M07",
+     "title": "Silk house, G+3",
+     "size_m": [
+      18.0,
+      24.7,
+      20.97
+     ],
+     "file": "blender/hs/M07.blend",
+     "thumb": "blender/thumbs/HS_M07.png"
+    },
+    {
+     "id": "M08",
+     "title": "Office glass block with cafe, G+5",
+     "size_m": [
+      18.0,
+      25.7,
+      27.17
+     ],
+     "file": "blender/hs/M08.blend",
+     "thumb": "blender/thumbs/HS_M08.png"
+    },
+    {
+     "id": "M09",
+     "title": "Yoga and gym studio, G+2",
+     "size_m": [
+      14.0,
+      22.7,
+      16.27
+     ],
+     "file": "blender/hs/M09.blend",
+     "thumb": "blender/thumbs/HS_M09.png"
+    },
+    {
+     "id": "M10",
+     "title": "Corner plaza mall, G+3",
+     "size_m": [
+      32.38,
+      32.7,
+      21.87
+     ],
+     "file": "blender/hs/M10.blend",
+     "thumb": "blender/thumbs/HS_M10.png"
+    },
+    {
+     "id": "M11",
+     "title": "High-street block, G+2",
+     "size_m": [
+      26.0,
+      24.7,
+      17.07
+     ],
+     "file": "blender/hs/M11.blend",
+     "thumb": "blender/thumbs/HS_M11.png"
+    },
+    {
+     "id": "M12",
+     "title": "Glass corner showroom, G+3",
+     "size_m": [
+      20.38,
+      24.7,
+      21.47
+     ],
+     "file": "blender/hs/M12.blend",
+     "thumb": "blender/thumbs/HS_M12.png"
+    },
+    {
+     "id": "S01",
+     "title": "Shops S01 - 1 shop, G+2",
+     "size_m": [
+      7.65,
+      16.6,
+      14.81
+     ],
+     "file": "blender/hs/S01.blend",
+     "thumb": "blender/thumbs/HS_S01.png"
+    },
+    {
+     "id": "S02",
+     "title": "Shops S02 - 2 shops, G+3",
+     "size_m": [
+      11.65,
+      17.6,
+      18.01
+     ],
+     "file": "blender/hs/S02.blend",
+     "thumb": "blender/thumbs/HS_S02.png"
+    },
+    {
+     "id": "S03",
+     "title": "Shops S03 - 2 shops, G+3",
+     "size_m": [
+      11.65,
+      17.6,
+      18.01
+     ],
+     "file": "blender/hs/S03.blend",
+     "thumb": "blender/thumbs/HS_S03.png"
+    },
+    {
+     "id": "S04",
+     "title": "Shops S04 - 3 shops, G+2",
+     "size_m": [
+      15.65,
+      18.6,
+      14.81
+     ],
+     "file": "blender/hs/S04.blend",
+     "thumb": "blender/thumbs/HS_S04.png"
+    },
+    {
+     "id": "S05",
+     "title": "Shops S05 - 1 shop, G+3",
+     "size_m": [
+      7.65,
+      16.6,
+      18.01
+     ],
+     "file": "blender/hs/S05.blend",
+     "thumb": "blender/thumbs/HS_S05.png"
+    },
+    {
+     "id": "S06",
+     "title": "Shops S06 - 2 shops, G+2",
+     "size_m": [
+      11.65,
+      16.6,
+      14.81
+     ],
+     "file": "blender/hs/S06.blend",
+     "thumb": "blender/thumbs/HS_S06.png"
+    },
+    {
+     "id": "S07",
+     "title": "Shops S07 - 3 shops, G+3",
+     "size_m": [
+      15.65,
+      18.6,
+      18.01
+     ],
+     "file": "blender/hs/S07.blend",
+     "thumb": "blender/thumbs/HS_S07.png"
+    },
+    {
+     "id": "S08",
+     "title": "Shops S08 - 2 shops, G+4",
+     "size_m": [
+      11.65,
+      17.6,
+      21.21
+     ],
+     "file": "blender/hs/S08.blend",
+     "thumb": "blender/thumbs/HS_S08.png"
+    },
+    {
+     "id": "S09",
+     "title": "Shops S09 - 1 shop, G+1",
+     "size_m": [
+      7.65,
+      15.6,
+      11.61
+     ],
+     "file": "blender/hs/S09.blend",
+     "thumb": "blender/thumbs/HS_S09.png"
+    },
+    {
+     "id": "S10",
+     "title": "Shops S10 - 2 shops, G+3",
+     "size_m": [
+      11.65,
+      18.6,
+      18.01
+     ],
+     "file": "blender/hs/S10.blend",
+     "thumb": "blender/thumbs/HS_S10.png"
+    },
+    {
+     "id": "S11",
+     "title": "Shops S11 - 3 shops, G+4",
+     "size_m": [
+      15.65,
+      19.6,
+      21.21
+     ],
+     "file": "blender/hs/S11.blend",
+     "thumb": "blender/thumbs/HS_S11.png"
+    },
+    {
+     "id": "S12",
+     "title": "Shops S12 - 2 shops, G+2",
+     "size_m": [
+      11.65,
+      16.6,
+      14.81
+     ],
+     "file": "blender/hs/S12.blend",
+     "thumb": "blender/thumbs/HS_S12.png"
+    },
+    {
+     "id": "S13",
+     "title": "Shops S13 - 1 shop, G+3",
+     "size_m": [
+      7.65,
+      17.6,
+      18.01
+     ],
+     "file": "blender/hs/S13.blend",
+     "thumb": "blender/thumbs/HS_S13.png"
+    },
+    {
+     "id": "S14",
+     "title": "Shops S14 - 2 shops, G+3",
+     "size_m": [
+      11.65,
+      17.6,
+      18.01
+     ],
+     "file": "blender/hs/S14.blend",
+     "thumb": "blender/thumbs/HS_S14.png"
+    },
+    {
+     "id": "S15",
+     "title": "Shops S15 - 3 shops, G+2",
+     "size_m": [
+      15.65,
+      17.6,
+      14.81
+     ],
+     "file": "blender/hs/S15.blend",
+     "thumb": "blender/thumbs/HS_S15.png"
+    },
+    {
+     "id": "S16",
+     "title": "Shops S16 - 2 shops, G+1",
+     "size_m": [
+      11.65,
+      16.6,
+      11.61
+     ],
+     "file": "blender/hs/S16.blend",
+     "thumb": "blender/thumbs/HS_S16.png"
+    },
+    {
+     "id": "S17",
+     "title": "Shops S17 - 1 shop, G+4",
+     "size_m": [
+      7.65,
+      17.6,
+      21.21
+     ],
+     "file": "blender/hs/S17.blend",
+     "thumb": "blender/thumbs/HS_S17.png"
+    },
+    {
+     "id": "S18",
+     "title": "Shops S18 - 3 shops, G+3",
+     "size_m": [
+      15.65,
+      18.6,
+      18.01
+     ],
+     "file": "blender/hs/S18.blend",
+     "thumb": "blender/thumbs/HS_S18.png"
+    },
+    {
+     "id": "S19",
+     "title": "Shops S19 - 2 shops, G+4",
+     "size_m": [
+      11.65,
+      18.6,
+      21.21
+     ],
+     "file": "blender/hs/S19.blend",
+     "thumb": "blender/thumbs/HS_S19.png"
+    },
+    {
+     "id": "S20",
+     "title": "Shops S20 - 4 shops, G+2",
+     "size_m": [
+      19.65,
+      18.6,
+      14.81
+     ],
+     "file": "blender/hs/S20.blend",
+     "thumb": "blender/thumbs/HS_S20.png"
+    },
+    {
+     "id": "S21",
+     "title": "Shops S21 - 2 shops, G+2",
+     "size_m": [
+      11.65,
+      16.6,
+      14.81
+     ],
+     "file": "blender/hs/S21.blend",
+     "thumb": "blender/thumbs/HS_S21.png"
+    },
+    {
+     "id": "S22",
+     "title": "Shops S22 - 1 shop, G+2",
+     "size_m": [
+      7.65,
+      16.6,
+      14.81
+     ],
+     "file": "blender/hs/S22.blend",
+     "thumb": "blender/thumbs/HS_S22.png"
+    },
+    {
+     "id": "S23",
+     "title": "Shops S23 - 4 shops, G+3",
+     "size_m": [
+      19.65,
+      19.6,
+      18.01
+     ],
+     "file": "blender/hs/S23.blend",
+     "thumb": "blender/thumbs/HS_S23.png"
+    },
+    {
+     "id": "S24",
+     "title": "Shops S24 - 2 shops, G+3",
+     "size_m": [
+      11.65,
+      17.6,
+      18.01
+     ],
+     "file": "blender/hs/S24.blend",
+     "thumb": "blender/thumbs/HS_S24.png"
+    }
+   ]
+  },
+  {
+   "id": "maads.blr.vijayanagar",
+   "name": "Bengaluru Vijayanagar - shops round the metro",
+   "licence": "MAADS original models; Poly Haven CC0 textures",
+   "buildings": [
+    {
+     "id": "V01",
+     "title": "Vijayanagar V01 - glass clothing showroom",
+     "size_m": [
+      13.0,
+      22.8,
+      16.52
+     ],
+     "file": "blender/vij/V01.blend",
+     "thumb": "blender/thumbs/VIJ_V01.png"
+    },
+    {
+     "id": "V02",
+     "title": "Vijayanagar V02 - red-white-blue bands",
+     "size_m": [
+      14.0,
+      22.8,
+      14.77
+     ],
+     "file": "blender/vij/V02.blend",
+     "thumb": "blender/thumbs/VIJ_V02.png"
+    },
+    {
+     "id": "V03",
+     "title": "Vijayanagar V03 - maroon co-operative bank",
+     "size_m": [
+      14.0,
+      23.8,
+      12.37
+     ],
+     "file": "blender/vij/V03.blend",
+     "thumb": "blender/thumbs/VIJ_V03.png"
+    },
+    {
+     "id": "V04",
+     "title": "Vijayanagar V04 - institute with brown slab bands",
+     "size_m": [
+      14.0,
+      23.8,
+      18.07
+     ],
+     "file": "blender/vij/V04.blend",
+     "thumb": "blender/thumbs/VIJ_V04.png"
+    },
+    {
+     "id": "V05",
+     "title": "Vijayanagar V05 - white-framed green glass",
+     "size_m": [
+      15.0,
+      22.8,
+      17.87
+     ],
+     "file": "blender/vij/V05.blend",
+     "thumb": "blender/thumbs/VIJ_V05.png"
+    },
+    {
+     "id": "V06",
+     "title": "Vijayanagar V06 - blue-grey ACP phone store",
+     "size_m": [
+      11.0,
+      22.8,
+      15.27
+     ],
+     "file": "blender/vij/V06.blend",
+     "thumb": "blender/thumbs/VIJ_V06.png"
+    },
+    {
+     "id": "V07",
+     "title": "Vijayanagar V07 - bank over semi-basement",
+     "size_m": [
+      13.0,
+      23.8,
+      16.52
+     ],
+     "file": "blender/vij/V07.blend",
+     "thumb": "blender/thumbs/VIJ_V07.png"
+    },
+    {
+     "id": "V08",
+     "title": "Vijayanagar V08 - suiting showroom with slanted orange",
+     "size_m": [
+      13.0,
+      23.8,
+      18.67
+     ],
+     "file": "blender/vij/V08.blend",
+     "thumb": "blender/thumbs/VIJ_V08.png"
+    },
+    {
+     "id": "V09",
+     "title": "Vijayanagar V09 - cream and pink handloom block",
+     "size_m": [
+      15.0,
+      21.8,
+      22.91
+     ],
+     "file": "blender/vij/V09.blend",
+     "thumb": "blender/thumbs/VIJ_V09.png"
+    },
+    {
+     "id": "V10",
+     "title": "Vijayanagar V10 - silk boutique",
+     "size_m": [
+      11.0,
+      22.8,
+      16.22
+     ],
+     "file": "blender/vij/V10.blend",
+     "thumb": "blender/thumbs/VIJ_V10.png"
+    },
+    {
+     "id": "V11",
+     "title": "Vijayanagar V11 - white ACP with dark slots",
+     "size_m": [
+      13.0,
+      22.8,
+      18.67
+     ],
+     "file": "blender/vij/V11.blend",
+     "thumb": "blender/thumbs/VIJ_V11.png"
+    },
+    {
+     "id": "V12",
+     "title": "Vijayanagar V12 - stone-clad arcade",
+     "size_m": [
+      15.0,
+      21.8,
+      14.97
+     ],
+     "file": "blender/vij/V12.blend",
+     "thumb": "blender/thumbs/VIJ_V12.png"
+    },
+    {
+     "id": "V13",
+     "title": "Vijayanagar V13 - frame under construction",
+     "size_m": [
+      15.0,
+      22.8,
+      15.4
+     ],
+     "file": "blender/vij/V13.blend",
+     "thumb": "blender/thumbs/VIJ_V13.png"
+    },
+    {
+     "id": "V14",
+     "title": "Vijayanagar V14 - arcade with the big arch",
+     "size_m": [
+      17.0,
+      23.8,
+      15.77
+     ],
+     "file": "blender/vij/V14.blend",
+     "thumb": "blender/thumbs/VIJ_V14.png"
+    },
+    {
+     "id": "V15",
+     "title": "Vijayanagar V15 - blue hospital",
+     "size_m": [
+      17.0,
+      23.8,
+      18.57
+     ],
+     "file": "blender/vij/V15.blend",
+     "thumb": "blender/thumbs/VIJ_V15.png"
+    },
+    {
+     "id": "V16",
+     "title": "Vijayanagar V16 - pillared veg hotel",
+     "size_m": [
+      17.0,
+      23.8,
+      11.97
+     ],
+     "file": "blender/vij/V16.blend",
+     "thumb": "blender/thumbs/VIJ_V16.png"
+    },
+    {
+     "id": "V17",
+     "title": "Vijayanagar V17 - garment shed",
+     "size_m": [
+      15.0,
+      19.8,
+      6.1
+     ],
+     "file": "blender/vij/V17.blend",
+     "thumb": "blender/thumbs/VIJ_V17.png"
+    },
+    {
+     "id": "V18",
+     "title": "Vijayanagar V18 - small textile shop",
+     "size_m": [
+      9.0,
+      17.8,
+      5.8
+     ],
+     "file": "blender/vij/V18.blend",
+     "thumb": "blender/thumbs/VIJ_V18.png"
+    },
+    {
+     "id": "V19",
+     "title": "Vijayanagar V19 - white block over a pharmacy",
+     "size_m": [
+      12.0,
+      20.8,
+      14.47
+     ],
+     "file": "blender/vij/V19.blend",
+     "thumb": "blender/thumbs/VIJ_V19.png"
+    },
+    {
+     "id": "V20",
+     "title": "Vijayanagar V20 - old two-storey row with sweets",
+     "size_m": [
+      15.0,
+      20.8,
+      11.57
+     ],
+     "file": "blender/vij/V20.blend",
+     "thumb": "blender/thumbs/VIJ_V20.png"
+    },
+    {
+     "id": "V21",
+     "title": "Vijayanagar V21 - plain white block with shutters",
+     "size_m": [
+      13.0,
+      21.8,
+      14.77
+     ],
+     "file": "blender/vij/V21.blend",
+     "thumb": "blender/thumbs/VIJ_V21.png"
+    },
+    {
+     "id": "V22",
+     "title": "Vijayanagar V22 - saree showroom with brick band",
+     "size_m": [
+      17.0,
+      22.8,
+      14.77
+     ],
+     "file": "blender/vij/V22.blend",
+     "thumb": "blender/thumbs/VIJ_V22.png"
+    },
+    {
+     "id": "V23",
+     "title": "Vijayanagar V23 - black grill with orange frames",
+     "size_m": [
+      14.0,
+      22.8,
+      19.17
+     ],
+     "file": "blender/vij/V23.blend",
+     "thumb": "blender/thumbs/VIJ_V23.png"
+    },
+    {
+     "id": "V24",
+     "title": "Vijayanagar V24 - old cream textile block",
+     "size_m": [
+      14.0,
+      21.8,
+      15.07
+     ],
+     "file": "blender/vij/V24.blend",
+     "thumb": "blender/thumbs/VIJ_V24.png"
+    },
+    {
+     "id": "V25",
+     "title": "Vijayanagar V25 - cream block",
+     "size_m": [
+      12.0,
+      21.8,
+      15.07
+     ],
+     "file": "blender/vij/V25.blend",
+     "thumb": "blender/thumbs/VIJ_V25.png"
+    },
+    {
+     "id": "V26",
+     "title": "Vijayanagar V26 - old block with iron balconies",
+     "size_m": [
+      16.0,
+      20.8,
+      14.67
+     ],
+     "file": "blender/vij/V26.blend",
+     "thumb": "blender/thumbs/VIJ_V26.png"
+    },
+    {
+     "id": "V27",
+     "title": "Vijayanagar V27 - saree shop with slanted blue boards",
+     "size_m": [
+      13.0,
+      20.8,
+      11.47
+     ],
+     "file": "blender/vij/V27.blend",
+     "thumb": "blender/thumbs/VIJ_V27.png"
+    },
+    {
+     "id": "V28",
+     "title": "Vijayanagar V28 - brown veg kitchen",
+     "size_m": [
+      15.0,
+      21.8,
+      12.07
+     ],
+     "file": "blender/vij/V28.blend",
+     "thumb": "blender/thumbs/VIJ_V28.png"
+    },
+    {
+     "id": "V29",
+     "title": "Vijayanagar V29 - white imitation jewellery front",
+     "size_m": [
+      14.0,
+      20.8,
+      11.77
+     ],
+     "file": "blender/vij/V29.blend",
+     "thumb": "blender/thumbs/VIJ_V29.png"
+    },
+    {
+     "id": "V30",
+     "title": "Vijayanagar V30 - maroon fashion jewellery",
+     "size_m": [
+      13.0,
+      20.8,
+      14.47
+     ],
+     "file": "blender/vij/V30.blend",
+     "thumb": "blender/thumbs/VIJ_V30.png"
+    },
+    {
+     "id": "V31",
+     "title": "Vijayanagar V31 - mustard block with bag and toy stalls",
+     "size_m": [
+      15.0,
+      20.8,
+      11.27
+     ],
+     "file": "blender/vij/V31.blend",
+     "thumb": "blender/thumbs/VIJ_V31.png"
+    },
+    {
+     "id": "V32",
+     "title": "Vijayanagar V32 - black photo studio front",
+     "size_m": [
+      16.0,
+      21.8,
+      14.67
+     ],
+     "file": "blender/vij/V32.blend",
+     "thumb": "blender/thumbs/VIJ_V32.png"
+    },
+    {
+     "id": "V33",
+     "title": "Vijayanagar V33 - yellow bands and red boards",
+     "size_m": [
+      14.0,
+      20.0,
+      11.37
+     ],
+     "file": "blender/vij/V33.blend",
+     "thumb": "blender/thumbs/VIJ_V33.png"
+    },
+    {
+     "id": "V34",
+     "title": "Vijayanagar V34 - gold covering with red railing",
+     "size_m": [
+      14.0,
+      20.8,
+      11.67
+     ],
+     "file": "blender/vij/V34.blend",
+     "thumb": "blender/thumbs/VIJ_V34.png"
+    },
+    {
+     "id": "V35",
+     "title": "Vijayanagar V35 - long two-storey row with orange grilles",
+     "size_m": [
+      23.0,
+      20.0,
+      11.17
+     ],
+     "file": "blender/vij/V35.blend",
+     "thumb": "blender/thumbs/VIJ_V35.png"
+    },
+    {
+     "id": "V36",
+     "title": "Vijayanagar V36 - textile house with sarees hung above",
+     "size_m": [
+      11.0,
+      20.0,
+      11.37
+     ],
+     "file": "blender/vij/V36.blend",
+     "thumb": "blender/thumbs/VIJ_V36.png"
+    },
+    {
+     "id": "V37",
+     "title": "Vijayanagar V37 - fancy store with stocked window bay",
+     "size_m": [
+      11.0,
+      20.0,
+      14.47
+     ],
+     "file": "blender/vij/V37.blend",
+     "thumb": "blender/thumbs/VIJ_V37.png"
+    },
+    {
+     "id": "V38",
+     "title": "Vijayanagar V38 - old house with arched balcony grille",
+     "size_m": [
+      14.0,
+      20.8,
+      14.27
+     ],
+     "file": "blender/vij/V38.blend",
+     "thumb": "blender/thumbs/VIJ_V38.png"
+    },
+    {
+     "id": "V39",
+     "title": "Vijayanagar V39 - orange textile block",
+     "size_m": [
+      12.0,
+      20.0,
+      11.37
+     ],
+     "file": "blender/vij/V39.blend",
+     "thumb": "blender/thumbs/VIJ_V39.png"
+    },
+    {
+     "id": "V40",
+     "title": "Vijayanagar V40 - narrow market row",
+     "size_m": [
+      20.0,
+      20.0,
+      11.07
+     ],
+     "file": "blender/vij/V40.blend",
+     "thumb": "blender/thumbs/VIJ_V40.png"
+    },
+    {
+     "id": "V41",
+     "title": "Vijayanagar V41 - white and turquoise boutique",
+     "size_m": [
+      13.0,
+      20.8,
+      11.97
+     ],
+     "file": "blender/vij/V41.blend",
+     "thumb": "blender/thumbs/VIJ_V41.png"
+    },
+    {
+     "id": "V42",
+     "title": "Vijayanagar V42 - five small shops in a row",
+     "size_m": [
+      19.0,
+      16.8,
+      5.7
+     ],
+     "file": "blender/vij/V42.blend",
+     "thumb": "blender/thumbs/VIJ_V42.png"
+    },
+    {
+     "id": "V43",
+     "title": "Vijayanagar V43 - bank with red fins",
+     "size_m": [
+      15.0,
+      21.8,
+      15.57
+     ],
+     "file": "blender/vij/V43.blend",
+     "thumb": "blender/thumbs/VIJ_V43.png"
+    },
+    {
+     "id": "V44",
+     "title": "Vijayanagar V44 - yellow columns and green awning",
+     "size_m": [
+      14.0,
+      20.0,
+      11.37
+     ],
+     "file": "blender/vij/V44.blend",
+     "thumb": "blender/thumbs/VIJ_V44.png"
+    },
+    {
+     "id": "V45",
+     "title": "Vijayanagar V45 - veg restaurant under a timber and glass block",
+     "size_m": [
+      15.0,
+      21.8,
+      19.37
+     ],
+     "file": "blender/vij/V45.blend",
+     "thumb": "blender/thumbs/VIJ_V45.png"
+    },
+    {
+     "id": "V46",
+     "title": "Vijayanagar V46 - orange block with bay windows",
+     "size_m": [
+      14.0,
+      20.8,
+      14.57
+     ],
+     "file": "blender/vij/V46.blend",
+     "thumb": "blender/thumbs/VIJ_V46.png"
+    },
+    {
+     "id": "V47",
+     "title": "Vijayanagar V47 - entrance pavilion to the underground market",
+     "size_m": [
+      19.0,
+      17.8,
+      7.3
+     ],
+     "file": "blender/vij/V47.blend",
+     "thumb": "blender/thumbs/VIJ_V47.png"
+    },
+    {
+     "id": "V48",
+     "title": "Vijayanagar V48 - old jeweller under a balcony",
+     "size_m": [
+      12.0,
+      20.0,
+      11.37
+     ],
+     "file": "blender/vij/V48.blend",
+     "thumb": "blender/thumbs/VIJ_V48.png"
+    },
+    {
+     "id": "V49",
+     "title": "Vijayanagar V49 - white block with blue windows",
+     "size_m": [
+      15.0,
+      20.8,
+      14.67
+     ],
+     "file": "blender/vij/V49.blend",
+     "thumb": "blender/thumbs/VIJ_V49.png"
+    },
+    {
+     "id": "V50",
+     "title": "Vijayanagar V50 - silk showroom with red signs",
+     "size_m": [
+      14.0,
+      21.8,
+      15.27
+     ],
+     "file": "blender/vij/V50.blend",
+     "thumb": "blender/thumbs/VIJ_V50.png"
+    },
+    {
+     "id": "V51",
+     "title": "Vijayanagar V51 - blue glass academy block",
+     "size_m": [
+      15.0,
+      21.8,
+      18.37
+     ],
+     "file": "blender/vij/V51.blend",
+     "thumb": "blender/thumbs/VIJ_V51.png"
+    },
+    {
+     "id": "V52",
+     "title": "Vijayanagar V52 - coffee works and small shops",
+     "size_m": [
+      17.0,
+      20.0,
+      11.27
+     ],
+     "file": "blender/vij/V52.blend",
+     "thumb": "blender/thumbs/VIJ_V52.png"
+    },
+    {
+     "id": "V53",
+     "title": "Vijayanagar V53 - tower with pharmacy and cotton shop",
+     "size_m": [
+      18.0,
+      22.8,
+      16.07
+     ],
+     "file": "blender/vij/V53.blend",
+     "thumb": "blender/thumbs/VIJ_V53.png"
+    },
+    {
+     "id": "V54",
+     "title": "Vijayanagar V54 - shoe store with railed shutters",
+     "size_m": [
+      15.0,
+      20.8,
+      12.27
+     ],
+     "file": "blender/vij/V54.blend",
+     "thumb": "blender/thumbs/VIJ_V54.png"
+    },
+    {
+     "id": "V55",
+     "title": "Vijayanagar V55 - photocopy stall under a white block",
+     "size_m": [
+      14.0,
+      20.8,
+      14.57
+     ],
+     "file": "blender/vij/V55.blend",
+     "thumb": "blender/thumbs/VIJ_V55.png"
+    }
+   ]
+  }
+ ],
+ "textures": [
+  "asphalt_01_diffuse_1k.jpg",
+  "asphalt_01_nor_gl_1k.jpg",
+  "asphalt_01_rough_1k.jpg",
+  "concrete_pavers_diffuse_1k.jpg",
+  "concrete_pavers_nor_gl_1k.jpg",
+  "concrete_pavers_rough_1k.jpg",
+  "concrete_wall_008_diffuse_1k.jpg",
+  "concrete_wall_008_nor_gl_1k.jpg",
+  "concrete_wall_008_rough_1k.jpg",
+  "corrugated_iron_Diffuse_1k.jpg",
+  "corrugated_iron_Rough_1k.jpg",
+  "corrugated_iron_nor_gl_1k.jpg",
+  "floor_tiles_08_diffuse_1k.jpg",
+  "floor_tiles_08_nor_gl_1k.jpg",
+  "floor_tiles_08_rough_1k.jpg",
+  "granite_tile_diffuse_1k.jpg",
+  "granite_tile_nor_gl_1k.jpg",
+  "granite_tile_rough_1k.jpg",
+  "laminate_floor_02_diffuse_1k.jpg",
+  "laminate_floor_02_nor_gl_1k.jpg",
+  "laminate_floor_02_rough_1k.jpg",
+  "marble_tiles_diffuse_1k.jpg",
+  "marble_tiles_nor_gl_1k.jpg",
+  "marble_tiles_rough_1k.jpg",
+  "metal_grate_rusty_diffuse_1k.jpg",
+  "metal_grate_rusty_nor_gl_1k.jpg",
+  "metal_grate_rusty_rough_1k.jpg",
+  "metal_plate_02_diffuse_1k.jpg",
+  "metal_plate_02_nor_gl_1k.jpg",
+  "metal_plate_02_rough_1k.jpg",
+  "painted_plaster_wall_diffuse_1k.jpg",
+  "painted_plaster_wall_nor_gl_1k.jpg",
+  "painted_plaster_wall_rough_1k.jpg",
+  "stone_tile_wall_Diffuse_1k.jpg",
+  "stone_tiles_02_diffuse_1k.jpg",
+  "stone_tiles_02_nor_gl_1k.jpg",
+  "stone_tiles_02_rough_1k.jpg",
+  "wood_plank_wall_Diffuse_1k.jpg",
+  "wood_plank_wall_Rough_1k.jpg",
+  "wood_plank_wall_nor_gl_1k.jpg"
+ ]
+}
