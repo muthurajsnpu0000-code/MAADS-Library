@@ -127,6 +127,18 @@
       "licence": "MAADS-Original+PolyHaven-CC0",
       "manifest": "MANIFEST/packs/maads.blr.vijayanagar/1.0.0/pack.json",
       "size_bytes": 124511651
+    },
+    {
+      "id": "maads.blr.streetkit",
+      "version": "1.0.0",
+      "min_mcg": "0.1.0",
+      "status": "published",
+      "name": "Bengaluru Street Kit - footpaths, rounded corners, road markings",
+      "city": "Bengaluru",
+      "categories": [],
+      "licence": "MAADS-Original+PolyHaven-CC0",
+      "manifest": "MANIFEST/packs/maads.blr.streetkit/1.0.0/pack.json",
+      "size_bytes": 3505999
     }
   ],
   "assets": [
@@ -9686,7 +9698,311 @@
       ],
       "version": 1,
       "thumbnail": "PACKS/maads.blr.vijayanagar/1.0.0/thumbnails/MCG-BLR-VIJP-055.png"
+    },
+    {
+      "id": "MCG-BLR-ST-001",
+      "pack": "maads.blr.streetkit",
+      "name": "Footpath straight 1 m",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        100.0,
+        215.0,
+        32.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-001.png"
+    },
+    {
+      "id": "MCG-BLR-ST-002",
+      "pack": "maads.blr.streetkit",
+      "name": "Footpath straight 2 m",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        200.0,
+        215.0,
+        33.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-002.png"
+    },
+    {
+      "id": "MCG-BLR-ST-003",
+      "pack": "maads.blr.streetkit",
+      "name": "Footpath straight 4 m",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        400.0,
+        215.0,
+        34.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-003.png"
+    },
+    {
+      "id": "MCG-BLR-ST-004",
+      "pack": "maads.blr.streetkit",
+      "name": "Footpath straight 8 m",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        800.0,
+        215.0,
+        33.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-004.png"
+    },
+    {
+      "id": "MCG-BLR-ST-005",
+      "pack": "maads.blr.streetkit",
+      "name": "Footpath rounded corner - kerb radius 3 m",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        300.0,
+        300.0,
+        34.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-005.png"
+    },
+    {
+      "id": "MCG-BLR-ST-006",
+      "pack": "maads.blr.streetkit",
+      "name": "Footpath rounded corner - kerb radius 4 m",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        400.0,
+        400.0,
+        34.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-006.png"
+    },
+    {
+      "id": "MCG-BLR-ST-007",
+      "pack": "maads.blr.streetkit",
+      "name": "Footpath rounded corner - kerb radius 5 m",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        500.0,
+        500.0,
+        34.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-007.png"
+    },
+    {
+      "id": "MCG-BLR-ST-008",
+      "pack": "maads.blr.streetkit",
+      "name": "Road edge line - curve for 3 m corner",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        345.0,
+        345.0,
+        1.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-008.png"
+    },
+    {
+      "id": "MCG-BLR-ST-009",
+      "pack": "maads.blr.streetkit",
+      "name": "Road edge line - curve for 4 m corner",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        445.0,
+        445.0,
+        1.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-009.png"
+    },
+    {
+      "id": "MCG-BLR-ST-010",
+      "pack": "maads.blr.streetkit",
+      "name": "Road edge line - curve for 5 m corner",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        545.0,
+        545.0,
+        1.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-010.png"
+    },
+    {
+      "id": "MCG-BLR-ST-011",
+      "pack": "maads.blr.streetkit",
+      "name": "Road edge line 4 m",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        350.0,
+        15.0,
+        0.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-011.png"
+    },
+    {
+      "id": "MCG-BLR-ST-012",
+      "pack": "maads.blr.streetkit",
+      "name": "Road edge line 8 m",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        800.0,
+        15.0,
+        0.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-012.png"
+    },
+    {
+      "id": "MCG-BLR-ST-013",
+      "pack": "maads.blr.streetkit",
+      "name": "Zebra crossing + stop line, 7 m road",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        700.0,
+        380.0,
+        0.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-013.png"
+    },
+    {
+      "id": "MCG-BLR-ST-014",
+      "pack": "maads.blr.streetkit",
+      "name": "Zebra crossing + stop line, 10 m road",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        975.0,
+        380.0,
+        0.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-014.png"
+    },
+    {
+      "id": "MCG-BLR-ST-015",
+      "pack": "maads.blr.streetkit",
+      "name": "Speed breaker black/yellow, 7 m road",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        700.0,
+        370.0,
+        9.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-015.png"
+    },
+    {
+      "id": "MCG-BLR-ST-016",
+      "pack": "maads.blr.streetkit",
+      "name": "Speed breaker black/yellow, 10 m road",
+      "type": "STREET_PROP",
+      "category": "STREET",
+      "city": "Bengaluru",
+      "tags": [
+        "Bengaluru",
+        "STREET"
+      ],
+      "dimensions_cm": [
+        1000.0,
+        370.0,
+        9.0
+      ],
+      "version": 1,
+      "thumbnail": "PACKS/maads.blr.streetkit/1.0.0/thumbnails/MCG-BLR-ST-016.png"
     }
   ],
-  "generated": "2026-12-17T16:00:23+00:00"
+  "generated": "2026-12-17T16:52:32+00:00"
 }

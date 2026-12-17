@@ -1,0 +1,463 @@
+{
+  "schema": "maads.pack/1",
+  "id": "maads.blr.streetkit",
+  "version": "1.0.0",
+  "min_mcg": "0.1.0",
+  "name": "Bengaluru Street Kit - footpaths, rounded corners, road markings",
+  "changelog": "First release: footpath straights 1-8 m, rounded corners (kerb radius 3/4/5 m) with black-yellow kerbs, matching curved edge lines, zebra crossings, speed breakers.",
+  "licence": {
+    "id": "MAADS-Original+PolyHaven-CC0",
+    "redistributable": true
+  },
+  "assets": [
+    "MCG-BLR-ST-001",
+    "MCG-BLR-ST-002",
+    "MCG-BLR-ST-003",
+    "MCG-BLR-ST-004",
+    "MCG-BLR-ST-005",
+    "MCG-BLR-ST-006",
+    "MCG-BLR-ST-007",
+    "MCG-BLR-ST-008",
+    "MCG-BLR-ST-009",
+    "MCG-BLR-ST-010",
+    "MCG-BLR-ST-011",
+    "MCG-BLR-ST-012",
+    "MCG-BLR-ST-013",
+    "MCG-BLR-ST-014",
+    "MCG-BLR-ST-015",
+    "MCG-BLR-ST-016"
+  ],
+  "depends": [],
+  "payloads": {
+    "ue5.8": {
+      "mount": "/MCGPack_BlrStreetKit",
+      "files": [
+        {
+          "path": "CREDITS.md",
+          "size": 115,
+          "sha256": "528a50cf0bd2756f11f0a4098ba681a475a52adbf3c20881bd7692a326a6ead1"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_FP_C3.uasset",
+          "size": 3997,
+          "sha256": "48d877b96730f3cc79eabff9503e1c1dec58c656fb6d1a77dec36da8f0308154"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_FP_C3_Shell.uasset",
+          "size": 4194,
+          "sha256": "7a1d25bd61b57c9e261e305083cb4317469cca807feb42b55bbd61730324632d"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_FP_C4.uasset",
+          "size": 3997,
+          "sha256": "eb08add746d9a895b9267f642f99eaa8274f0dda22289e3119104380217f5a26"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_FP_C4_Shell.uasset",
+          "size": 4194,
+          "sha256": "3e6bc50e28928fd4347ca247f96242a350c075052b838320161dacdf4b2253fa"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_FP_C5.uasset",
+          "size": 3997,
+          "sha256": "8eb4db0d91b38363048ffc11bad56c2befa0261b602fda829eaaec0a048f75a2"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_FP_C5_Shell.uasset",
+          "size": 4194,
+          "sha256": "8ddd08d3245392525b820f3e83b144c9b09578788d46cb0c1ca659a7a7e6ca8d"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_FP_S1.uasset",
+          "size": 3957,
+          "sha256": "0d68256e7353cacae3f7286588974be764dd0ee72e6a4e47330de09904220912"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_FP_S1_Shell.uasset",
+          "size": 4048,
+          "sha256": "affc9b1894c28c24d7c0e218ddd9cf9e955e6a5b13c4f7cb56140e80d0d245a6"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_FP_S2.uasset",
+          "size": 3957,
+          "sha256": "16b3fdb15be2064d5a9ed65cf5f8dbb427060bfa2d45d27bd9eae684d05db854"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_FP_S2_Shell.uasset",
+          "size": 4154,
+          "sha256": "d09b43be3320e5206b6032082881e1bc7edf1479e11f2ac3114de88e1c084f3f"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_FP_S4.uasset",
+          "size": 3957,
+          "sha256": "c233ccee376ea74ce96d0e4ded265558c9f01fd358559a24f03ffc4561838fea"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_FP_S4_Shell.uasset",
+          "size": 4154,
+          "sha256": "b2670edb90d041468a4d35371f8e462af785d48c3fc75fa1f0d1ca9bd9aa9b07"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_FP_S8.uasset",
+          "size": 3957,
+          "sha256": "48cc10bca95b751a80d701e0f6a99aa4b5268037e3eaae88da0e441c00012eca"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_FP_S8_Shell.uasset",
+          "size": 4154,
+          "sha256": "89614b081e951ee67adcc22c798fbb137c9f71f77691680cc9a62526785dbceb"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Arc3.uasset",
+          "size": 4007,
+          "sha256": "e2785b993a57788f40f470ab0bff5b7d0d6984ab570dde6b7b54736a7902766a"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Arc3_Shell.uasset",
+          "size": 3792,
+          "sha256": "2fe9e53a9ba35e17426deff5884f399395bd4cbf66e61481b54184ea1ad743f3"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Arc4.uasset",
+          "size": 4007,
+          "sha256": "edcee5838f7d046dc0e8bda0e578a739afe29209cfcf0f4ecbd53700480ed28f"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Arc4_Shell.uasset",
+          "size": 3792,
+          "sha256": "671d4146b2f9a77d55822312f9fd4cfe4d5e8c41952090162e5129b4c716b441"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Arc5.uasset",
+          "size": 4007,
+          "sha256": "fb17731fe953a25beee7ba37a59b53fd54bac039c925a903ac8c07f88b82ea4d"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Arc5_Shell.uasset",
+          "size": 3792,
+          "sha256": "e62e505ce55c3c88ce74b3b0c37135fc135b86bba20375a6d6a2eb5d33ed9fe6"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Edge4.uasset",
+          "size": 3977,
+          "sha256": "1e75772132002515e0fbb36e8e502ae848417624ba427c86a534d3ffc310677f"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Edge4_Shell.uasset",
+          "size": 3766,
+          "sha256": "16c96c7c4b25cf64c8e4d7483a5808bfd523d558dc4acc08d3e10674992c1b15"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Edge8.uasset",
+          "size": 3977,
+          "sha256": "0c64287792ee1c31dcd0c142cd903ebe5237734926e7fdf0905da871352cef59"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Edge8_Shell.uasset",
+          "size": 3766,
+          "sha256": "121eb7407e0c3cdbd1e491acbcd9a917a40ef1b741fe5d82d9cddfa2eabdde60"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Hump10.uasset",
+          "size": 4029,
+          "sha256": "d06bc30d1330cab029388cba2867ae587630f890fd2d61d838f8fe9ca0c638c8"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Hump10_Shell.uasset",
+          "size": 3931,
+          "sha256": "7124e238cd67f37ea23a1b3d9c7ced347368bf70f388393f0bfd043e482a31b9"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Hump7.uasset",
+          "size": 4015,
+          "sha256": "efb6e3101d3c3e27b046c3099953007ca31ff103822406acced926768b4fdd8b"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Hump7_Shell.uasset",
+          "size": 3913,
+          "sha256": "6563c804e23c114a6157cfed9be93a4133f2140480d908e15fbc9df02fa992e6"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Zebra10.uasset",
+          "size": 4037,
+          "sha256": "f58fb537c0f05b2a7143fb2951a28b7b3a4b19243a0174111454de64cf055ae9"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Zebra10_Shell.uasset",
+          "size": 3834,
+          "sha256": "6ff8838898b54545172ab6e0fef5f2b55861f8dd1026e72550fbce3fc4cfeab6"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Zebra7.uasset",
+          "size": 4025,
+          "sha256": "a20e162bb9f86842bc5f4ec94e8a6df7919843fd2cd75d6c7c8c223ec93b48dc"
+        },
+        {
+          "path": "Content/Definitions/MCGDef_ST_RD_Zebra7_Shell.uasset",
+          "size": 3818,
+          "sha256": "7e6c79a38fd090e6cd8a664426e5a94da54439e608f2d6ebfe623e72c78a2386"
+        },
+        {
+          "path": "Content/Materials/MI_BLRH2_Concrete_DrainSlab.uasset",
+          "size": 7029,
+          "sha256": "323117f8edf0038394dfb027e03f56b1c48dbc77d3d36f123d5b838a48b36ce0"
+        },
+        {
+          "path": "Content/Materials/MI_BLRH2_Concrete_KerbBlack.uasset",
+          "size": 7029,
+          "sha256": "ee4bca40754f0e64d2e92cadae77e1001ae4a24975b2e2d6fb7fd0fa7ebf7a46"
+        },
+        {
+          "path": "Content/Materials/MI_BLRH2_Concrete_KerbYellow.uasset",
+          "size": 7035,
+          "sha256": "0243aedf3a13a8a789c2391ea0f613dbdd61a4a0ed1a26bc9ca4213b5eb64a59"
+        },
+        {
+          "path": "Content/Materials/MI_BLRH2_Concrete_PaintBlack.uasset",
+          "size": 7035,
+          "sha256": "b187e57f18e5776f847aa5594d3f061a7c6d7f4f37e9261639b762d3a38c3826"
+        },
+        {
+          "path": "Content/Materials/MI_BLRH2_Concrete_PaintWhite.uasset",
+          "size": 7035,
+          "sha256": "fa492413edcfcf978b34536663661d5d0a2820aeb567f88a49cbc60e9b75a3d0"
+        },
+        {
+          "path": "Content/Materials/MI_BLRH2_Concrete_PaintYellow.uasset",
+          "size": 7041,
+          "sha256": "81e5fa88e4fbca1d56d64ec38e430b06e0202e25c9553e19f7ee21c80438963e"
+        },
+        {
+          "path": "Content/Materials/MI_BLRH2_Concrete_Tactile.uasset",
+          "size": 7017,
+          "sha256": "5a6ff7da32ce0961ce4cb2d18d21dbeb39a0cbbfc069b2f5ad8ebb84eb2474d0"
+        },
+        {
+          "path": "Content/Materials/MI_BLRH2_Paving_FootPaver.uasset",
+          "size": 7437,
+          "sha256": "e73ef44632e92ef50e9190830af3a526ae0bf53e0762cd0af2c0dc3f363f7ef0"
+        },
+        {
+          "path": "Content/Materials/M_BLRH2_Flat.uasset",
+          "size": 7811,
+          "sha256": "551f267de9c3ce92ee3bc3036071fb8d12fbceb43dd87fad83f222f0eeeb5795"
+        },
+        {
+          "path": "Content/Materials/M_BLRH2_Tex2.uasset",
+          "size": 16573,
+          "sha256": "b4cdb8b647c21da76b63ceea341fefd7c712f9b437f818bfd8bf482d8a1d3135"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_FP_C3.uasset",
+          "size": 115290,
+          "sha256": "cc1b041af5c8a770a947c0875626f6f288c4e60c830a79c1d1785d4d5d184ee0"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_FP_C4.uasset",
+          "size": 114219,
+          "sha256": "b147493e5e5b93b141cd536188b027ec9b3894e391be55cb7efcdfb9bf6115c6"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_FP_C5.uasset",
+          "size": 113270,
+          "sha256": "979ee1c89b2cf9b53f67890a72a0eb6d6eec0abcf0713c198afaf40186af74f2"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_FP_S1.uasset",
+          "size": 17535,
+          "sha256": "4c1a2f9389cde6e8e81254c6ed60ff92dfdaa6e925408604c1c208528dc1f3ab"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_FP_S2.uasset",
+          "size": 19474,
+          "sha256": "8d008539f58bbaa59a4258d02cb07bd4f57046d607d974b2cbcc58c253c9e729"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_FP_S4.uasset",
+          "size": 20860,
+          "sha256": "37f5b6318d867df12bc6864183bcee532e4409992a250f2b29715f12a02dcb64"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_FP_S8.uasset",
+          "size": 23259,
+          "sha256": "1dd31fa90e75a464bd5bffcd97fdb07c1dccd37bb3f2ee640d57b343a9f4d115"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_RD_Arc3.uasset",
+          "size": 19864,
+          "sha256": "a3a5859a0a3176301e5b60006b0d0f9e63052df8b3f6dc79b4ffc8c38ee934fa"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_RD_Arc4.uasset",
+          "size": 20251,
+          "sha256": "ba84d4f017991ce422fc925282e730ed573313988853058e19a4eccf6cc3e7f7"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_RD_Arc5.uasset",
+          "size": 20384,
+          "sha256": "03ea2c6ecf938f47a23b3f05a31aa0a2fc61df7f7d18f076ac5b5973236167fe"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_RD_Edge4.uasset",
+          "size": 12801,
+          "sha256": "c44b0a510e339483f210364667ab9511a20070dab28e132338f09bc7918f35f0"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_RD_Edge8.uasset",
+          "size": 13538,
+          "sha256": "98777b30480ff6beb2d6d2b536ea2984150d9bedb384fdf1e3c225b181227297"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_RD_Hump10.uasset",
+          "size": 17293,
+          "sha256": "d843c4c3b995e05ecc9f805d7537acf10e808577e96bbfac8db4c1b29bf38086"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_RD_Hump7.uasset",
+          "size": 16056,
+          "sha256": "8ed9a812362b5b6ba54db5491b458636a7ca0593d535d7cd7cd662471c27d286"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_RD_Zebra10.uasset",
+          "size": 21152,
+          "sha256": "a27b6a7081e531f9487064797c1436fd83bb188fb4e6ea63838c7d183051a237"
+        },
+        {
+          "path": "Content/Meshes/SM_BLRH2_RD_Zebra7.uasset",
+          "size": 18370,
+          "sha256": "9519041fbe62c206247076964e455501a67db22e8182ff87a4f98502886a33ac"
+        },
+        {
+          "path": "Content/Textures/T_concrete_pavers_diffuse_1k.uasset",
+          "size": 279311,
+          "sha256": "4942012a8460677e51e5a5aba49405bd0167b31276f478b4b67d3ceea9317fe6"
+        },
+        {
+          "path": "Content/Textures/T_concrete_pavers_nor_gl_1k.uasset",
+          "size": 323516,
+          "sha256": "56c5cab209a217cb32c5ebe10d787a071788f93947bd2d39c5a4f2a86957b73c"
+        },
+        {
+          "path": "Content/Textures/T_concrete_pavers_rough_1k.uasset",
+          "size": 92417,
+          "sha256": "8fa949c3b56f4867c7147b8c12082ecf793c47ecad2333184db4574deb134d0b"
+        },
+        {
+          "path": "Content/Textures/T_concrete_wall_008_diffuse_1k.uasset",
+          "size": 216828,
+          "sha256": "058f81ab1a338d065db923a5fccdfc6b030029c5d07a46d4211c1f76e553b2b9"
+        },
+        {
+          "path": "Content/Textures/T_concrete_wall_008_nor_gl_1k.uasset",
+          "size": 106483,
+          "sha256": "f28eac19a2cece6dca665309cfc8b89c4fbe3a8b8c77d4b135004a8af397a115"
+        },
+        {
+          "path": "Content/Textures/T_concrete_wall_008_rough_1k.uasset",
+          "size": 75624,
+          "sha256": "5199fde5dbfc0e2c0a9939cacb9109bb2dd796849c4ae3035f8f014e721309b8"
+        },
+        {
+          "path": "Content/Textures/T_painted_plaster_wall_diffuse_1k.uasset",
+          "size": 271693,
+          "sha256": "f31215647760bc18d5de942e03f151b9a3bf99220fc6edbd945afcd2223fa9d6"
+        },
+        {
+          "path": "Content/Textures/T_painted_plaster_wall_nor_gl_1k.uasset",
+          "size": 297731,
+          "sha256": "6a79c762aba1b4860d2f2900dde3de6cac17d12d61e5654690f06179c9915377"
+        },
+        {
+          "path": "Content/Textures/T_painted_plaster_wall_rough_1k.uasset",
+          "size": 77259,
+          "sha256": "512cd09bb713fd6e70efff35cf87889895c1ccae365da8523e3ba8e0987e1830"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_FP_C3.uasset",
+          "size": 58863,
+          "sha256": "ad91d4fafca65f801960d3c040e2c0bbd943cd3ac7f10dcda2414eccb4e21720"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_FP_C4.uasset",
+          "size": 58867,
+          "sha256": "c0c641dcede9d67488b9cb34fd5d44adeeee42351aeac02441de68fca961edbb"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_FP_C5.uasset",
+          "size": 58864,
+          "sha256": "e0e4b84eacb6b6919e9520cf748324aad4f42402408dcf8d53c58040506c3c27"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_FP_S1.uasset",
+          "size": 82016,
+          "sha256": "9cb8e5ce5f87998a5c965a20e139d1a9d84d2cef6edd1d1c457c59d4b4bdbbb6"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_FP_S2.uasset",
+          "size": 58864,
+          "sha256": "63fa094bfb78c287931bebdba1910d5a06fa3f2a3eb8f737ba315b0736f4a115"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_FP_S4.uasset",
+          "size": 58864,
+          "sha256": "7b21042620e1e4faa191a755f27a5a3adfa1b87a9267e33dc76085220f9541fc"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_FP_S8.uasset",
+          "size": 58864,
+          "sha256": "e4fcd1321f68033ec4f3c675e45f94768468252cd1cf3b16b0239d3e05e0d2e2"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_RD_Arc3.uasset",
+          "size": 64443,
+          "sha256": "3aa1b03e8b9e4f820affdb156b26a1ce0527ca30bfb861058e2dc6e1595b6cfe"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_RD_Arc4.uasset",
+          "size": 58915,
+          "sha256": "a6b5ef7e92571e9acbde869462ae2be0d6ec28128dc0ba36985ec271a977997f"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_RD_Arc5.uasset",
+          "size": 58917,
+          "sha256": "6f9149639ab679daa20bdb25387800481f1e89adef262bc48f28106d3bfac05a"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_RD_Edge4.uasset",
+          "size": 58946,
+          "sha256": "992757da3062249b4bcdade6ea741f7b68decc705d627147e367dbac1299291f"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_RD_Edge8.uasset",
+          "size": 58942,
+          "sha256": "8090248a90b0bdae6759412dd8edc8788bf4dfaec60c9113335171ab93ad04ab"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_RD_Hump10.uasset",
+          "size": 60265,
+          "sha256": "fc2432335b8e3fa46820455e679931505b5d7f08ce13952915cb84c9e631d429"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_RD_Hump7.uasset",
+          "size": 58944,
+          "sha256": "2cfd83f6186e39f7986e6569aa4f64705ab051cf9f78166c6ccc257bd1c7f2d4"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_RD_Zebra10.uasset",
+          "size": 58997,
+          "sha256": "9acfdf2a437a9c1f9ff18631299d6814f4ed2c8de97ce3ecf3cc1e43a3846116"
+        },
+        {
+          "path": "Content/Thumbnails/T_ST_RD_Zebra7.uasset",
+          "size": 58971,
+          "sha256": "66b491725b8a5140d89d0b6ccf46ff7f69c97afc8b45c5327b655180a2f599f6"
+        },
+        {
+          "path": "MCGPack_BlrStreetKit.uplugin",
+          "size": 426,
+          "sha256": "cb93258f87d5a077cae0a8ae54784f29cdb535c8111477d9538957f891f0498b"
+        }
+      ]
+    }
+  }
+}
