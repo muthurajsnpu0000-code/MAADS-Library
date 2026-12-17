@@ -1,0 +1,7 @@
+{
+    "FileVersion": 3, "Version": 1, "VersionName": "1.0.0",
+    "FriendlyName": "MCG Pack - Bengaluru Vijayanagar",
+    "Description": "MAADS City Generator content pack maads.blr.vijayanagar: 55 buildings round Vijayanagar metro. Content only, no code.",
+    "Category": "MAADS", "CreatedBy": "MAADS", "CanContainContent": true, "Installed": false,
+    "Plugins": [ { "Name": "MAADSCityGenerator", "Enabled": true } ]
+}

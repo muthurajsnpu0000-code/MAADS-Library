@@ -1,0 +1,7 @@
+{
+    "FileVersion": 3, "Version": 1, "VersionName": "1.0.0",
+    "FriendlyName": "MCG Pack - Bengaluru Houses, Modern Homes and Apartments",
+    "Description": "MAADS City Generator content pack maads.blr.housesv2. Content only, no code.",
+    "Category": "MAADS", "CreatedBy": "MAADS", "CanContainContent": true, "Installed": false,
+    "Plugins": [ { "Name": "MAADSCityGenerator", "Enabled": true } ]
+}
